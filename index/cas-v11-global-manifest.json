@@ -2,11 +2,11 @@
   "schema": "awesome-os-cas-v11-manifest-v1",
   "abiMagic": "0x33564742",
   "version": "v11",
-  "generatedAt": "2026-11-29T14:51:27.858Z",
+  "generatedAt": "2026-11-29T23:34:45.986Z",
   "totalRepos": 62,
   "totalAssets": 882,
-  "uniqueBlobs": 870,
-  "totalBytes": 2553455292,
+  "uniqueBlobs": 869,
+  "totalBytes": 2553455577,
   "skippedLarge": 0,
   "entries": [
     {
@@ -4204,9 +4204,9 @@
       "filename": "holo-v11-max-5os-manifest.json",
       "target": "any",
       "executable": false,
-      "sha512": "018f8d41a8dec4e3bb42741dfbff7d2335e1fcd798d3bf7ad476402a9d89299847f406eac94baafe2532344e16ecc9c003b4e985bcbfc3aeebc208008066eca8",
-      "size": 318672,
-      "blobPath": "v11/files/01/018f8d41a8dec4e3bb42741dfbff7d2335e1fcd798d3bf7ad476402a9d89299847f406eac94baafe2532344e16ecc9c003b4e985bcbfc3aeebc208008066eca8",
+      "sha512": "342091dccdd2cb657cad909dc3030a61c380de27050d3a03b2be53e28683b73c4c13b2c13ce2d2b7830d980cd516dc1419c367823c9e303ff2f1df3db4a03c7b",
+      "size": 318004,
+      "blobPath": "v11/files/34/342091dccdd2cb657cad909dc3030a61c380de27050d3a03b2be53e28683b73c4c13b2c13ce2d2b7830d980cd516dc1419c367823c9e303ff2f1df3db4a03c7b",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/holo-v11-max-5os-manifest.json"
     },
     {
@@ -4240,9 +4240,9 @@
       "filename": "libada-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "1b479e334b42fffec3adb80b9028e0150ac65006f994220b99ace35ee273b5c9a908d504c62d9b3db3af08c9eedaefcb48dec020b71a7cbf9ffea56083019cb8",
+      "sha512": "8421502cc8d302c245b715408afe55e0e128934b5533e3f3460c4b58c575dc5327cbc45cbf0604efb71000dc0634187a776e2f39b4c633a017ccb2942de9b62f",
       "size": 982152,
-      "blobPath": "v11/files/1b/1b479e334b42fffec3adb80b9028e0150ac65006f994220b99ace35ee273b5c9a908d504c62d9b3db3af08c9eedaefcb48dec020b71a7cbf9ffea56083019cb8-exec",
+      "blobPath": "v11/files/84/8421502cc8d302c245b715408afe55e0e128934b5533e3f3460c4b58c575dc5327cbc45cbf0604efb71000dc0634187a776e2f39b4c633a017ccb2942de9b62f-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libada-macos-arm64.dylib"
     },
     {
@@ -4624,9 +4624,9 @@
       "filename": "libbrotli-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "0c869e356c412c392d7793b78aeec1d90290db244d503d938ad4091180338008d6de03aa45b1355b8b7b762f0f535053582d388e9e4022d2d69dd2fd22c26706",
+      "sha512": "39f673043f0f6bf6e81ff7d91bef205a0a6300251f5211fbd951f9c7f6d4a8f48326832b3c61539a867a7e65c75f6132762886552b40dd2ca6b4f841ec12c72d",
       "size": 856264,
-      "blobPath": "v11/files/0c/0c869e356c412c392d7793b78aeec1d90290db244d503d938ad4091180338008d6de03aa45b1355b8b7b762f0f535053582d388e9e4022d2d69dd2fd22c26706-exec",
+      "blobPath": "v11/files/39/39f673043f0f6bf6e81ff7d91bef205a0a6300251f5211fbd951f9c7f6d4a8f48326832b3c61539a867a7e65c75f6132762886552b40dd2ca6b4f841ec12c72d-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libbrotli-macos-arm64.dylib"
     },
     {
@@ -4636,9 +4636,9 @@
       "filename": "libbrotli-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "99f1fedf305be03ca6057284ab8f91f561764ffaf045d795dfe7e292468e4cd89d68837d569e8bfa1fdf8947067cecaac86a78f7133a787716bdf25f17f9f197",
+      "sha512": "15a5c37d7ff9f5ccb8b42c8f99cb8b7ad7b639bbdf1c152a278d2735f76e7acdb1bdfe3196daad0677096cfa553d036a2c849ddf7fc9f2608d80650a85225268",
       "size": 1265365,
-      "blobPath": "v11/files/99/99f1fedf305be03ca6057284ab8f91f561764ffaf045d795dfe7e292468e4cd89d68837d569e8bfa1fdf8947067cecaac86a78f7133a787716bdf25f17f9f197-exec",
+      "blobPath": "v11/files/15/15a5c37d7ff9f5ccb8b42c8f99cb8b7ad7b639bbdf1c152a278d2735f76e7acdb1bdfe3196daad0677096cfa553d036a2c849ddf7fc9f2608d80650a85225268-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libbrotli-wasm32-wasi.wasm"
     },
     {
@@ -5200,9 +5200,9 @@
       "filename": "libdeflate-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "ffdecbd03c55be1971dca20614bb592c4b1cb0f9203046e54b2beebc36991e3507f988cb6d727cf6cadf608ba421501b50ee61b46e6fc51590cd2d7f66650536",
+      "sha512": "287b0bd94cc963e265f4ca2df199ec06734d071aa15a6cb8c6bc18e460b755823607f88d58fcedeea9fb9ac178e096c63d9f860d46f6d13c580ac38c01167335",
       "size": 170574,
-      "blobPath": "v11/files/ff/ffdecbd03c55be1971dca20614bb592c4b1cb0f9203046e54b2beebc36991e3507f988cb6d727cf6cadf608ba421501b50ee61b46e6fc51590cd2d7f66650536-exec",
+      "blobPath": "v11/files/28/287b0bd94cc963e265f4ca2df199ec06734d071aa15a6cb8c6bc18e460b755823607f88d58fcedeea9fb9ac178e096c63d9f860d46f6d13c580ac38c01167335-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libdeflate-wasm32-wasi.wasm"
     },
     {
@@ -5260,9 +5260,9 @@
       "filename": "libexpat-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "a58e2e2c518f8e815bd5a97b56f607bb3eaba46a9bcbf152e8efd89eb1cfbba203c73c8de86bb73f0058d7e69517dc042fe373c94a122d84232cc4074db2bc1d",
+      "sha512": "c6a162af3bf9d11221a8d172311d8048d1ed7c57d76cf81b4e0d317baed6da196cc09ee71455ff271f08d3c2e72a10c3c3087c3d07be8d8fd2ea76e680113d11",
       "size": 223048,
-      "blobPath": "v11/files/a5/a58e2e2c518f8e815bd5a97b56f607bb3eaba46a9bcbf152e8efd89eb1cfbba203c73c8de86bb73f0058d7e69517dc042fe373c94a122d84232cc4074db2bc1d-exec",
+      "blobPath": "v11/files/c6/c6a162af3bf9d11221a8d172311d8048d1ed7c57d76cf81b4e0d317baed6da196cc09ee71455ff271f08d3c2e72a10c3c3087c3d07be8d8fd2ea76e680113d11-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libexpat-macos-arm64.dylib"
     },
     {
@@ -5272,9 +5272,9 @@
       "filename": "libexpat-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "78accb8bf7db399fbfc43896f0d0c4492ab4fb5952470155f97f6c994b1cd67f0736cd9348b22e1e55e8df5506cf6604edfcbcb334610fb1135bc09a8b1ac976",
+      "sha512": "55259c5649987a39eed84b557b3e3925aa829d6b2fce03fcdeca6ea62036938e5a0e809a39783cbd0109864ce5ee8611ca6dc2ff0591014194f82d0308ef5404",
       "size": 1026989,
-      "blobPath": "v11/files/78/78accb8bf7db399fbfc43896f0d0c4492ab4fb5952470155f97f6c994b1cd67f0736cd9348b22e1e55e8df5506cf6604edfcbcb334610fb1135bc09a8b1ac976-exec",
+      "blobPath": "v11/files/55/55259c5649987a39eed84b557b3e3925aa829d6b2fce03fcdeca6ea62036938e5a0e809a39783cbd0109864ce5ee8611ca6dc2ff0591014194f82d0308ef5404-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libexpat-wasm32-wasi.wasm"
     },
     {
@@ -6172,9 +6172,9 @@
       "filename": "liblz4-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "49014415482c1dacf6cebb40f85188de8faf7a01732f51863fc399ea5be24861f84b383332b1a6f485434e9fc29e9759629a601b772affe9e0a1c72d760e766c",
+      "sha512": "bcadff674b9fddd363a55052a81656555d58c83ec8e90946d974ea4833349dcf5983da18c12c57e7efe17e60f8467cdc632a3f117710c13f4c31e7498036ac53",
       "size": 203160,
-      "blobPath": "v11/files/49/49014415482c1dacf6cebb40f85188de8faf7a01732f51863fc399ea5be24861f84b383332b1a6f485434e9fc29e9759629a601b772affe9e0a1c72d760e766c-exec",
+      "blobPath": "v11/files/bc/bcadff674b9fddd363a55052a81656555d58c83ec8e90946d974ea4833349dcf5983da18c12c57e7efe17e60f8467cdc632a3f117710c13f4c31e7498036ac53-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/liblz4-macos-arm64.dylib"
     },
     {
@@ -6184,9 +6184,9 @@
       "filename": "liblz4-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "93c64199102ba0613bc6540160163a373b17ff7d84b3dc2ea97fe106a8ac385ff1d359dec993e20355c14df98a73a4723b5a4ff18bd33e495df4844f93c6da98",
+      "sha512": "ce63eba72b8dabd3bba3674f16a0645643f3880dc8546be40e01be209106e3740959a682aaaa5eed03845e84562bf51dff6a52246e720029efc8c8b18a37c6de",
       "size": 486929,
-      "blobPath": "v11/files/93/93c64199102ba0613bc6540160163a373b17ff7d84b3dc2ea97fe106a8ac385ff1d359dec993e20355c14df98a73a4723b5a4ff18bd33e495df4844f93c6da98-exec",
+      "blobPath": "v11/files/ce/ce63eba72b8dabd3bba3674f16a0645643f3880dc8546be40e01be209106e3740959a682aaaa5eed03845e84562bf51dff6a52246e720029efc8c8b18a37c6de-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/liblz4-wasm32-wasi.wasm"
     },
     {
@@ -6400,9 +6400,9 @@
       "filename": "libmd4c-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "61b17df3191185f9bf336a3b1616dd051b3634365b1dbb1ded8e0a5ed2262d8d770216e1e67d4b75c805839c44a3953a726b52f4b4d6c2c483c6373a6c628ee1",
+      "sha512": "657aa6765f4d2eaace6565e4966abbc02121b551a93c04ea04355fd2687717ac19c2d13736f7d14dc4ee31cfe064fa00951a255727c75dd9943ff08636d9fa1e",
       "size": 190408,
-      "blobPath": "v11/files/61/61b17df3191185f9bf336a3b1616dd051b3634365b1dbb1ded8e0a5ed2262d8d770216e1e67d4b75c805839c44a3953a726b52f4b4d6c2c483c6373a6c628ee1-exec",
+      "blobPath": "v11/files/65/657aa6765f4d2eaace6565e4966abbc02121b551a93c04ea04355fd2687717ac19c2d13736f7d14dc4ee31cfe064fa00951a255727c75dd9943ff08636d9fa1e-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libmd4c-macos-arm64.dylib"
     },
     {
@@ -6412,9 +6412,9 @@
       "filename": "libmd4c-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "724f5d0573767f9945074d7965bdb07b08a0e14ec136fe74610c1e73aedba53f455c6030cfcab8099aaa9f2e790f4a1834b3adc1a3199a2174c093d42a12d97f",
+      "sha512": "15326598b4c5ea6d8136b80870821ad1d08175efeddbd5643695a84015adb5ad027f25c8ee0afd6bf855c703080ebfe1e7b6dd11e2be960e8cfcf5c7fe8569e4",
       "size": 895967,
-      "blobPath": "v11/files/72/724f5d0573767f9945074d7965bdb07b08a0e14ec136fe74610c1e73aedba53f455c6030cfcab8099aaa9f2e790f4a1834b3adc1a3199a2174c093d42a12d97f-exec",
+      "blobPath": "v11/files/15/15326598b4c5ea6d8136b80870821ad1d08175efeddbd5643695a84015adb5ad027f25c8ee0afd6bf855c703080ebfe1e7b6dd11e2be960e8cfcf5c7fe8569e4-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libmd4c-wasm32-wasi.wasm"
     },
     {
@@ -6472,9 +6472,9 @@
       "filename": "libmimalloc-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "d9451e341c24bbc566dad1546842d56cdae71fb9097f8c5ea39e5569fcabd00db91ae41f9ecf21dd3b8e25859759352d80096e05e77bc37f78bcc02dc423e1e4",
+      "sha512": "5e7a82e45f2c304edc5a9cd3ad8c72c99bf44ed409c378132a3126bc86b37387c70ea0aee5e5fe542794f518ba3082c97155316ecbd70f7861d2046b2a21371e",
       "size": 371088,
-      "blobPath": "v11/files/d9/d9451e341c24bbc566dad1546842d56cdae71fb9097f8c5ea39e5569fcabd00db91ae41f9ecf21dd3b8e25859759352d80096e05e77bc37f78bcc02dc423e1e4-exec",
+      "blobPath": "v11/files/5e/5e7a82e45f2c304edc5a9cd3ad8c72c99bf44ed409c378132a3126bc86b37387c70ea0aee5e5fe542794f518ba3082c97155316ecbd70f7861d2046b2a21371e-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libmimalloc-macos-arm64.dylib"
     },
     {
@@ -7576,9 +7576,9 @@
       "filename": "libsimdjson-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "795ae3dc8ddc074e1acd3ba82274912516c58d52ecdbb011195ef558a6b386030dcba6ce39984eb42ecfb53dcd2705bf0ca9f45bc6127b55e50bfa3eaaee83d6",
+      "sha512": "770a7c885b1e550db2fa382f0353b40d836a2fc691398f45364819dd8de5ab9b3c7aa7ee90cf731138de3ad5e6e10a06c7a994365554ae1a1b1112425cb1af48",
       "size": 484464,
-      "blobPath": "v11/files/79/795ae3dc8ddc074e1acd3ba82274912516c58d52ecdbb011195ef558a6b386030dcba6ce39984eb42ecfb53dcd2705bf0ca9f45bc6127b55e50bfa3eaaee83d6-exec",
+      "blobPath": "v11/files/77/770a7c885b1e550db2fa382f0353b40d836a2fc691398f45364819dd8de5ab9b3c7aa7ee90cf731138de3ad5e6e10a06c7a994365554ae1a1b1112425cb1af48-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libsimdjson-macos-arm64.dylib"
     },
     {
@@ -7636,9 +7636,9 @@
       "filename": "libsimdutf-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "b84bdc9b504e7da35ec9cca3f9a331ac97ebf3c712ddfb0dfb27ed76e155acb66388658efcfc71a5e8eedede0c2bc433ba23515e81d5ea8254fad1196a14f364",
+      "sha512": "587a230c6e34e5034f1108caea88102f4350afe56f4dc060d395371d624fcfe81cdf454e39ef0fe2a0ce656d2f10f5f9187ab985e1c85fde9a9f024de9bae2dc",
       "size": 654768,
-      "blobPath": "v11/files/b8/b84bdc9b504e7da35ec9cca3f9a331ac97ebf3c712ddfb0dfb27ed76e155acb66388658efcfc71a5e8eedede0c2bc433ba23515e81d5ea8254fad1196a14f364-exec",
+      "blobPath": "v11/files/58/587a230c6e34e5034f1108caea88102f4350afe56f4dc060d395371d624fcfe81cdf454e39ef0fe2a0ce656d2f10f5f9187ab985e1c85fde9a9f024de9bae2dc-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libsimdutf-macos-arm64.dylib"
     },
     {
@@ -7840,9 +7840,9 @@
       "filename": "libsqlite3-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "d3aa966b6205f68b24de58d39a7b936a3ea963035d3d8a36b7e92e62ef6e2247e304579e4c7992edadda4e61d3c54ffd8d5b775106967fd5338658d4a7462d43",
+      "sha512": "fd6a760b20b5bb2cdf5fc215da0c8af97e766fce6be6072a0f92c373457105bf8ea26b90ed54546f4a30f554d28f717c9f5032eda6a034520874f85f7b64ba69",
       "size": 1645552,
-      "blobPath": "v11/files/d3/d3aa966b6205f68b24de58d39a7b936a3ea963035d3d8a36b7e92e62ef6e2247e304579e4c7992edadda4e61d3c54ffd8d5b775106967fd5338658d4a7462d43-exec",
+      "blobPath": "v11/files/fd/fd6a760b20b5bb2cdf5fc215da0c8af97e766fce6be6072a0f92c373457105bf8ea26b90ed54546f4a30f554d28f717c9f5032eda6a034520874f85f7b64ba69-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libsqlite3-macos-arm64.dylib"
     },
     {
@@ -7852,9 +7852,9 @@
       "filename": "libsqlite3-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "18d315670d0b529b9d57a29d4ebaca12495d7691d883b502d3d8afbdbc1a0bcf994314871e33476dadb67f3bedf2267e35eda89ef29fd8e8375c329b86092281",
+      "sha512": "067847da215b78e8da6aa7ff83c7e8d4210382bde6cb71f4697a2a3044a927adaa4d2089293c33e4631b1cbf0513991eaa0cf0556f029d8b06735af52b5ffddb",
       "size": 4267382,
-      "blobPath": "v11/files/18/18d315670d0b529b9d57a29d4ebaca12495d7691d883b502d3d8afbdbc1a0bcf994314871e33476dadb67f3bedf2267e35eda89ef29fd8e8375c329b86092281-exec",
+      "blobPath": "v11/files/06/067847da215b78e8da6aa7ff83c7e8d4210382bde6cb71f4697a2a3044a927adaa4d2089293c33e4631b1cbf0513991eaa0cf0556f029d8b06735af52b5ffddb-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libsqlite3-wasm32-wasi.wasm"
     },
     {
@@ -8332,9 +8332,9 @@
       "filename": "libwebp-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "71497adb0708d575eed64aa09ed9377b26214a946bb40d2a73327bbf2df5babba9329f2d254605700b01d7384c32131a5296319a3a7ddec978d02b0d9c0f0765",
+      "sha512": "993021f3fdfd699f225e4d4e398207566560654ce83c24a1dd67d977a1372c52d77c9c0cf1bae6b96c674cb4f9196349d7a12a1c2d72957606a1d37b3b3e893a",
       "size": 564248,
-      "blobPath": "v11/files/71/71497adb0708d575eed64aa09ed9377b26214a946bb40d2a73327bbf2df5babba9329f2d254605700b01d7384c32131a5296319a3a7ddec978d02b0d9c0f0765-exec",
+      "blobPath": "v11/files/99/993021f3fdfd699f225e4d4e398207566560654ce83c24a1dd67d977a1372c52d77c9c0cf1bae6b96c674cb4f9196349d7a12a1c2d72957606a1d37b3b3e893a-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libwebp-macos-arm64.dylib"
     },
     {
@@ -8344,9 +8344,9 @@
       "filename": "libwebp-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "7e7402ebf21c00bc401c491d951169fd1726c1f157ebbcbb67dbc1add42959a06f87c71f7d4d8994ce2d2989846e23dfd3480430d231b7e37e2fddb2d8d19da8",
+      "sha512": "522f36568139bddebdd45736dacd147fe9274a4194148ec0cdd7e16a5b27aea46998acfdc42a99275cf4d98cb8ffd1ae115bb9ff99f13e2114f5da436a47e921",
       "size": 1183309,
-      "blobPath": "v11/files/7e/7e7402ebf21c00bc401c491d951169fd1726c1f157ebbcbb67dbc1add42959a06f87c71f7d4d8994ce2d2989846e23dfd3480430d231b7e37e2fddb2d8d19da8-exec",
+      "blobPath": "v11/files/52/522f36568139bddebdd45736dacd147fe9274a4194148ec0cdd7e16a5b27aea46998acfdc42a99275cf4d98cb8ffd1ae115bb9ff99f13e2114f5da436a47e921-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libwebp-wasm32-wasi.wasm"
     },
     {
@@ -8740,9 +8740,9 @@
       "filename": "libyaml-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "9cfb663799955247bf5800dfb35e70975f4bb2a53ed7f5077ed5a9ca6628b55a2188dfb4e7a2c3f174ff24a5bf5f9c29c95ab47cf0cc36a542bc8fcfb379737f",
+      "sha512": "5b6e1e47f2021214dba9cb58e2921614c2cd89c1f256278af6a0aa0cd96209bc0e7bf2214659da1ab2e9e7dc6cace4e2925e512437aadea6ee0c93b4a05ea1cd",
       "size": 147800,
-      "blobPath": "v11/files/9c/9cfb663799955247bf5800dfb35e70975f4bb2a53ed7f5077ed5a9ca6628b55a2188dfb4e7a2c3f174ff24a5bf5f9c29c95ab47cf0cc36a542bc8fcfb379737f-exec",
+      "blobPath": "v11/files/5b/5b6e1e47f2021214dba9cb58e2921614c2cd89c1f256278af6a0aa0cd96209bc0e7bf2214659da1ab2e9e7dc6cace4e2925e512437aadea6ee0c93b4a05ea1cd-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libyaml-macos-arm64.dylib"
     },
     {
@@ -8752,9 +8752,9 @@
       "filename": "libyaml-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "4a574c7dabdef8e14c7bfca75dfb32235e610372b64b10c1fc7be191e9b96ebdebe7e7e90e001175c4eeba82bb534aa33fa11d0e5a2d5f11bc5bc449afa42385",
+      "sha512": "469043d6165318c0fecf7d3ef3cb3a9e4a50d81db19ca490ba73d3c9d04b930392ddb95a6dd55124c05df818a12020b4aa60a598dbdcc763f52d4bea28cc73e7",
       "size": 838130,
-      "blobPath": "v11/files/4a/4a574c7dabdef8e14c7bfca75dfb32235e610372b64b10c1fc7be191e9b96ebdebe7e7e90e001175c4eeba82bb534aa33fa11d0e5a2d5f11bc5bc449afa42385-exec",
+      "blobPath": "v11/files/46/469043d6165318c0fecf7d3ef3cb3a9e4a50d81db19ca490ba73d3c9d04b930392ddb95a6dd55124c05df818a12020b4aa60a598dbdcc763f52d4bea28cc73e7-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libyaml-wasm32-wasi.wasm"
     },
     {
@@ -8812,9 +8812,9 @@
       "filename": "libz-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "6dd04a3bdb85b653a70b40cf397aca654581944c7a423c37fd8ee863027def890a3475dcc1e547a26ce3df4dc6a103a1d67a0a85f94ed03e9f5c986edc3d3650",
+      "sha512": "5d90e2099f41c7fc584bb02133604e17c60ca07281b2a6cffaf5ffaab1935dbe4b15ee471eb7695e32458187d94e9165b5aa22e6e8ce6a9fc20d304815dd485a",
       "size": 134904,
-      "blobPath": "v11/files/6d/6dd04a3bdb85b653a70b40cf397aca654581944c7a423c37fd8ee863027def890a3475dcc1e547a26ce3df4dc6a103a1d67a0a85f94ed03e9f5c986edc3d3650-exec",
+      "blobPath": "v11/files/5d/5d90e2099f41c7fc584bb02133604e17c60ca07281b2a6cffaf5ffaab1935dbe4b15ee471eb7695e32458187d94e9165b5aa22e6e8ce6a9fc20d304815dd485a-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libz-macos-arm64.dylib"
     },
     {
@@ -8824,9 +8824,9 @@
       "filename": "libz-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "815fa5725b8e0eb85968166ce3fb7b1a5584b569bc79106eecae69a1fdb3bfdb84549869580ce2e80dfb366bbd6c8d8cbe24c394b5536d6b567d192713774821",
+      "sha512": "51d2328e35e2eb75c9ea93c5fc2f8329d08448ddc90514911021ca83aea56cd15e2b8c96407ba70335a125d43a1e0ab9d5a9a31b0d9791d49cb593b56c480239",
       "size": 899853,
-      "blobPath": "v11/files/81/815fa5725b8e0eb85968166ce3fb7b1a5584b569bc79106eecae69a1fdb3bfdb84549869580ce2e80dfb366bbd6c8d8cbe24c394b5536d6b567d192713774821-exec",
+      "blobPath": "v11/files/51/51d2328e35e2eb75c9ea93c5fc2f8329d08448ddc90514911021ca83aea56cd15e2b8c96407ba70335a125d43a1e0ab9d5a9a31b0d9791d49cb593b56c480239-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libz-wasm32-wasi.wasm"
     },
     {
@@ -8968,9 +8968,9 @@
       "filename": "libzstd-macos-arm64.dylib",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "bd83b5f0b804b15fff683b38c2b002516912c64be0472efcf140f2b939ea457e6df9c8eca3e5167565c851b79a75607a1bd8510fd668500e852fb608c938cecf",
+      "sha512": "fdee0c186731fceef626591f28972c6f332ffe3771479158b165f455490e492a7a846f76ce5dc1ce48400c4167cf1e60aa77ba057a311493e2e06d1599c27499",
       "size": 584136,
-      "blobPath": "v11/files/bd/bd83b5f0b804b15fff683b38c2b002516912c64be0472efcf140f2b939ea457e6df9c8eca3e5167565c851b79a75607a1bd8510fd668500e852fb608c938cecf-exec",
+      "blobPath": "v11/files/fd/fdee0c186731fceef626591f28972c6f332ffe3771479158b165f455490e492a7a846f76ce5dc1ce48400c4167cf1e60aa77ba057a311493e2e06d1599c27499-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libzstd-macos-arm64.dylib"
     },
     {
@@ -8980,9 +8980,9 @@
       "filename": "libzstd-wasm32-wasi.wasm",
       "target": "wasm32-wasi",
       "executable": true,
-      "sha512": "fc3612fcf2eb6f1e81b342ae641748b568669b80b5c83151f96c88ea5809c08e4d8598ac963c4bfd5377984e383d9fc410ea46f8991737fb05228f6553384730",
+      "sha512": "50e0e0a2377200bdb8bc5420b6fc2d1b757174705f82acab779c95768c31a249825915571ebcbf13dce590c768922c45575e10063f70cd08ae62d724cfc4f2b7",
       "size": 1920522,
-      "blobPath": "v11/files/fc/fc3612fcf2eb6f1e81b342ae641748b568669b80b5c83151f96c88ea5809c08e4d8598ac963c4bfd5377984e383d9fc410ea46f8991737fb05228f6553384730-exec",
+      "blobPath": "v11/files/50/50e0e0a2377200bdb8bc5420b6fc2d1b757174705f82acab779c95768c31a249825915571ebcbf13dce590c768922c45575e10063f70cd08ae62d724cfc4f2b7-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libzstd-wasm32-wasi.wasm"
     },
     {
@@ -9016,9 +9016,9 @@
       "filename": "limine-linux-arm64",
       "target": "linux-arm64",
       "executable": true,
-      "sha512": "2b7e62c06fe17252eec4186d121cce5a43eed60a1b88417b698171ffc1260c730a76444883d60f8f2465856bd2678c0cc7b4babd8bb3ceb2fee846bf13e8cfb6",
+      "sha512": "241a917dab29e89aa97193b608b2cd459042a0749a5d8384389bbb31e5ef8254ad699e0c694fe8b89a8f71ff0c8bcc30b54c9691a5550b981c5e2782e208a462",
       "size": 9984,
-      "blobPath": "v11/files/2b/2b7e62c06fe17252eec4186d121cce5a43eed60a1b88417b698171ffc1260c730a76444883d60f8f2465856bd2678c0cc7b4babd8bb3ceb2fee846bf13e8cfb6-exec",
+      "blobPath": "v11/files/24/241a917dab29e89aa97193b608b2cd459042a0749a5d8384389bbb31e5ef8254ad699e0c694fe8b89a8f71ff0c8bcc30b54c9691a5550b981c5e2782e208a462-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/limine-linux-arm64"
     },
     {
@@ -9028,9 +9028,9 @@
       "filename": "limine-linux-x64",
       "target": "linux-x64",
       "executable": true,
-      "sha512": "09d678f698b2ca501dc8c936ba614fab42548c477eeb530e4d650a76bef3ec567c2e91586c879544c19da7d51b1f1c453f4e951f3a848657608729fac9379c40",
+      "sha512": "7150256f744dc592cfd3572fd17c30f42bbcb0fc3279a6ca999a6336e2c775541308fc4ff49bdc25829dbceaef71f551610d63846833adc9f2807971683c8142",
       "size": 10224,
-      "blobPath": "v11/files/09/09d678f698b2ca501dc8c936ba614fab42548c477eeb530e4d650a76bef3ec567c2e91586c879544c19da7d51b1f1c453f4e951f3a848657608729fac9379c40-exec",
+      "blobPath": "v11/files/71/7150256f744dc592cfd3572fd17c30f42bbcb0fc3279a6ca999a6336e2c775541308fc4ff49bdc25829dbceaef71f551610d63846833adc9f2807971683c8142-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/limine-linux-x64"
     },
     {
@@ -9040,9 +9040,9 @@
       "filename": "limine-macos-arm64",
       "target": "macos-arm64",
       "executable": true,
-      "sha512": "c04f074a65403aa2cc3b779682426e8ab31084032701cde95e2aae4de0659db461f992ed223c3ac1d2abeb7479ae82532ff5a68967715b333855edff2642968f",
-      "size": 51728,
-      "blobPath": "v11/files/c0/c04f074a65403aa2cc3b779682426e8ab31084032701cde95e2aae4de0659db461f992ed223c3ac1d2abeb7479ae82532ff5a68967715b333855edff2642968f-exec",
+      "sha512": "85d6c09be700d595e7a8e652ab8955f92b211d63a2eed331e8139b0f6701311e85b151ae4a571ab9419b9f1ad699912c0b92f62545ceb53aee035e78e78d88fa",
+      "size": 51776,
+      "blobPath": "v11/files/85/85d6c09be700d595e7a8e652ab8955f92b211d63a2eed331e8139b0f6701311e85b151ae4a571ab9419b9f1ad699912c0b92f62545ceb53aee035e78e78d88fa-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/limine-macos-arm64"
     },
     {
@@ -9052,9 +9052,9 @@
       "filename": "limine-receipt.json",
       "target": "any",
       "executable": false,
-      "sha512": "a1068405c64386d88108d598bde15220ae3901830472549d0a81c59ae90f173db880a17544c8791b3c70be882924b37853e12a2412eacadb98c6ca3d43f6179d",
-      "size": 1077,
-      "blobPath": "v11/files/a1/a1068405c64386d88108d598bde15220ae3901830472549d0a81c59ae90f173db880a17544c8791b3c70be882924b37853e12a2412eacadb98c6ca3d43f6179d",
+      "sha512": "19397afb528d4aeef4de4e89867f2e3adffe6fa6f4660a2ae3591e55aaa975ac5ccd0a254fdf825d5b78b5b155a42724834ca766172dbf17bb186d7c5cea9639",
+      "size": 1688,
+      "blobPath": "v11/files/19/19397afb528d4aeef4de4e89867f2e3adffe6fa6f4660a2ae3591e55aaa975ac5ccd0a254fdf825d5b78b5b155a42724834ca766172dbf17bb186d7c5cea9639",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/limine-receipt.json"
     },
     {
@@ -9064,9 +9064,9 @@
       "filename": "limine-win64.exe",
       "target": "win64",
       "executable": true,
-      "sha512": "ec67bfefc8e38b871dd1d8c3964949dd6a84e9f0ce52716c4f5be200978659e07a867f5e4971fb9684b64e3247a8c80d074d603bc4bbabf1a02929ce35ccbe07",
+      "sha512": "f2507e5574cbc95cce5750258116b340f3a8dc03971580789096bbf0646c69fc188c28697edbcf8683cd3ea5938ccc53c479d591f7ebe24b9155b7d955dc363e",
       "size": 25600,
-      "blobPath": "v11/files/ec/ec67bfefc8e38b871dd1d8c3964949dd6a84e9f0ce52716c4f5be200978659e07a867f5e4971fb9684b64e3247a8c80d074d603bc4bbabf1a02929ce35ccbe07-exec",
+      "blobPath": "v11/files/f2/f2507e5574cbc95cce5750258116b340f3a8dc03971580789096bbf0646c69fc188c28697edbcf8683cd3ea5938ccc53c479d591f7ebe24b9155b7d955dc363e-exec",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/limine-win64.exe"
     },
     {
@@ -9208,9 +9208,9 @@
       "filename": "SHA512SUMS-ada.txt",
       "target": "any",
       "executable": false,
-      "sha512": "9bec670d999928238b5e2e18c090c55bc1742e99605dcd103872fea19be9ab8a991670f526d56a83a71f803d13747d944a864a7d95138b1bcf144971d8e05adf",
+      "sha512": "3932fbfe1bc1da5599c8562ad190ccd3118e31f083ee2b439b774a0e2026952f899c42be7fc257ab2025cbbb0e1f5783ab47a3530fc45ed4f867dfb1f2b5a72e",
       "size": 753,
-      "blobPath": "v11/files/9b/9bec670d999928238b5e2e18c090c55bc1742e99605dcd103872fea19be9ab8a991670f526d56a83a71f803d13747d944a864a7d95138b1bcf144971d8e05adf",
+      "blobPath": "v11/files/39/3932fbfe1bc1da5599c8562ad190ccd3118e31f083ee2b439b774a0e2026952f899c42be7fc257ab2025cbbb0e1f5783ab47a3530fc45ed4f867dfb1f2b5a72e",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-ada.txt"
     },
     {
@@ -9220,9 +9220,9 @@
       "filename": "SHA512SUMS-brotli.txt",
       "target": "any",
       "executable": false,
-      "sha512": "9d9676c384edaad85f7eeb76ecc6fb9b2408921633c60b735291225a7931585a24cd6b4edd23e64f487b48ee22ffd3410182dd61c8fbf9b23a551788ad2c6be8",
+      "sha512": "e3e78775f0c516f8e22a91a7fbc268b496af170b55934407ccc8724e11e631a392e3e5bc57b6805704a61aa3444bf08de37c11cfc6dd6ffa0e489a134a2ba9a0",
       "size": 925,
-      "blobPath": "v11/files/9d/9d9676c384edaad85f7eeb76ecc6fb9b2408921633c60b735291225a7931585a24cd6b4edd23e64f487b48ee22ffd3410182dd61c8fbf9b23a551788ad2c6be8",
+      "blobPath": "v11/files/e3/e3e78775f0c516f8e22a91a7fbc268b496af170b55934407ccc8724e11e631a392e3e5bc57b6805704a61aa3444bf08de37c11cfc6dd6ffa0e489a134a2ba9a0",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-brotli.txt"
     },
     {
@@ -9316,9 +9316,9 @@
       "filename": "SHA512SUMS-expat.txt",
       "target": "any",
       "executable": false,
-      "sha512": "73e8d510486f8d5db98aa1940e9b51eac5bb92620eba541d2c6f0b3f6e9a7973d477cbf317d2189df474c7d3204e16c4c310a0d7abd33eb9aa7981d90425b002",
+      "sha512": "24a3e0e73162d0d96b71d80e49ced3dfcb6ca972ed6c956f5a1c9a198fbb1053f90aba3a5f5fd7149ace99d23621b00d962925e4145b15cc16f4219ec402c256",
       "size": 919,
-      "blobPath": "v11/files/73/73e8d510486f8d5db98aa1940e9b51eac5bb92620eba541d2c6f0b3f6e9a7973d477cbf317d2189df474c7d3204e16c4c310a0d7abd33eb9aa7981d90425b002",
+      "blobPath": "v11/files/24/24a3e0e73162d0d96b71d80e49ced3dfcb6ca972ed6c956f5a1c9a198fbb1053f90aba3a5f5fd7149ace99d23621b00d962925e4145b15cc16f4219ec402c256",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-expat.txt"
     },
     {
@@ -9448,9 +9448,9 @@
       "filename": "SHA512SUMS-libdeflate.txt",
       "target": "any",
       "executable": false,
-      "sha512": "e7dccca5006d2b48c6e3f6521d30b34314716c1daa545ea835f54fa07f095ee47928b4e69027a513b2996bd86daa53c4ae188b2004754e056c5af0279871490c",
+      "sha512": "50cd364636306f3ba7f3ff083d3ae9c8734286eb42e80ef10a40b42b1cbc2a4bae9be480207acf80bf38e4f138b72da7add1fb2eede2b2461f9c952ffa146668",
       "size": 931,
-      "blobPath": "v11/files/e7/e7dccca5006d2b48c6e3f6521d30b34314716c1daa545ea835f54fa07f095ee47928b4e69027a513b2996bd86daa53c4ae188b2004754e056c5af0279871490c",
+      "blobPath": "v11/files/50/50cd364636306f3ba7f3ff083d3ae9c8734286eb42e80ef10a40b42b1cbc2a4bae9be480207acf80bf38e4f138b72da7add1fb2eede2b2461f9c952ffa146668",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-libdeflate.txt"
     },
     {
@@ -9544,9 +9544,9 @@
       "filename": "SHA512SUMS-libwebp.txt",
       "target": "any",
       "executable": false,
-      "sha512": "7ba4e3cafa77577972f92192b24dafa0ae6e67eb3f7584dbdf6a1fc2c26d9c8f1d22f59efa747b25d4b9c998c63f230a723a309bf406467c3934d08829b8739d",
+      "sha512": "fa0cad481f2b43ef9226f863de69e887d548b55e492ab9954ea334a2bdbaee5952ab21f135ce3188763c27fe2f790722f20df21737ce0395416ccc935e15837b",
       "size": 913,
-      "blobPath": "v11/files/7b/7ba4e3cafa77577972f92192b24dafa0ae6e67eb3f7584dbdf6a1fc2c26d9c8f1d22f59efa747b25d4b9c998c63f230a723a309bf406467c3934d08829b8739d",
+      "blobPath": "v11/files/fa/fa0cad481f2b43ef9226f863de69e887d548b55e492ab9954ea334a2bdbaee5952ab21f135ce3188763c27fe2f790722f20df21737ce0395416ccc935e15837b",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-libwebp.txt"
     },
     {
@@ -9580,9 +9580,9 @@
       "filename": "SHA512SUMS-libyaml.txt",
       "target": "any",
       "executable": false,
-      "sha512": "5922baa78de4775f67f2043437826144b7d79087e3d8a76c540c2272748171794537d35c94c45eb3763c445220327c9ce1af07e9bfeaea8191dca61f5e85787a",
+      "sha512": "2243135da4dd876446205bf2452ec8c7c96b9351118f34844f8d1ca1a0ae090f779c6e9836c99f5a9247f9adc81dd693e3a55e67e9509c8136cbb5cd32abd3d0",
       "size": 913,
-      "blobPath": "v11/files/59/5922baa78de4775f67f2043437826144b7d79087e3d8a76c540c2272748171794537d35c94c45eb3763c445220327c9ce1af07e9bfeaea8191dca61f5e85787a",
+      "blobPath": "v11/files/22/2243135da4dd876446205bf2452ec8c7c96b9351118f34844f8d1ca1a0ae090f779c6e9836c99f5a9247f9adc81dd693e3a55e67e9509c8136cbb5cd32abd3d0",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-libyaml.txt"
     },
     {
@@ -9592,9 +9592,9 @@
       "filename": "SHA512SUMS-limine.txt",
       "target": "any",
       "executable": false,
-      "sha512": "8f2f4972ba83a35e04eceeabfc25beeadc6d6d3d92e19e6f4a713eb0d3291e54dd043d4da0d8a5a7b3b2c7e972524bcf864bde835b03df4b8a34f495875afed5",
+      "sha512": "df1afe3c36f497236601e8e132f3d5d09de604cb4828b7b282e6407c7c0a1279e218068dd821c396b9535ca6a528373032239b4c03f2dc86eb730975d4fde779",
       "size": 592,
-      "blobPath": "v11/files/8f/8f2f4972ba83a35e04eceeabfc25beeadc6d6d3d92e19e6f4a713eb0d3291e54dd043d4da0d8a5a7b3b2c7e972524bcf864bde835b03df4b8a34f495875afed5",
+      "blobPath": "v11/files/df/df1afe3c36f497236601e8e132f3d5d09de604cb4828b7b282e6407c7c0a1279e218068dd821c396b9535ca6a528373032239b4c03f2dc86eb730975d4fde779",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-limine.txt"
     },
     {
@@ -9616,9 +9616,9 @@
       "filename": "SHA512SUMS-lz4.txt",
       "target": "any",
       "executable": false,
-      "sha512": "7b3fbf892dccd56e2e8904eee0ebb2a564d8f0196f43bdc77ba37e6e0118142c16b166cfa7e374ac4206cd2297dc8d2320ca8bb7c3abf595d46ba0cfaea3f18c",
+      "sha512": "1f3608a665e166d14fd84984270825854bc3f88f17983625b956d1b37267a65a22af6bfe402a06e425bf20f9a42726016df3521b623beec18752187d2481d0c7",
       "size": 907,
-      "blobPath": "v11/files/7b/7b3fbf892dccd56e2e8904eee0ebb2a564d8f0196f43bdc77ba37e6e0118142c16b166cfa7e374ac4206cd2297dc8d2320ca8bb7c3abf595d46ba0cfaea3f18c",
+      "blobPath": "v11/files/1f/1f3608a665e166d14fd84984270825854bc3f88f17983625b956d1b37267a65a22af6bfe402a06e425bf20f9a42726016df3521b623beec18752187d2481d0c7",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-lz4.txt"
     },
     {
@@ -9652,9 +9652,9 @@
       "filename": "SHA512SUMS-md4c.txt",
       "target": "any",
       "executable": false,
-      "sha512": "1237b4f262418f599509020fc7c25937f6cb946a0bc476e1d5ebd9788d9610b01ac9ee46dd4bb1ed042f2a59618fd2c8b697e77ee4d38023eb7a73933e2ef237",
+      "sha512": "eba11b93277c85517589b54377ab05c2fb4e213f9f371033cc9a7a933c961c7d240f2bdb302cfb04a3f1faffa97024714e0dbe567c8438e89295bd17f6c07e3b",
       "size": 913,
-      "blobPath": "v11/files/12/1237b4f262418f599509020fc7c25937f6cb946a0bc476e1d5ebd9788d9610b01ac9ee46dd4bb1ed042f2a59618fd2c8b697e77ee4d38023eb7a73933e2ef237",
+      "blobPath": "v11/files/eb/eba11b93277c85517589b54377ab05c2fb4e213f9f371033cc9a7a933c961c7d240f2bdb302cfb04a3f1faffa97024714e0dbe567c8438e89295bd17f6c07e3b",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-md4c.txt"
     },
     {
@@ -9676,9 +9676,9 @@
       "filename": "SHA512SUMS-mimalloc.txt",
       "target": "any",
       "executable": false,
-      "sha512": "c055e0c45da013fa176c0b25ac6ea859dc663affd6dbb6c529350f54dbddf1f5867a2b658bdb0f9e3ac475d4a290afd8c3a990166c7a40ccb510f61642830bec",
+      "sha512": "c7adf33662d87586a62a87f1f40a8719b60a95ea611c41137891cf93d8d49bb9086d9ab10561148e3937288a60238e263342a3c49685472e386c789a1d6fdc1a",
       "size": 778,
-      "blobPath": "v11/files/c0/c055e0c45da013fa176c0b25ac6ea859dc663affd6dbb6c529350f54dbddf1f5867a2b658bdb0f9e3ac475d4a290afd8c3a990166c7a40ccb510f61642830bec",
+      "blobPath": "v11/files/c7/c7adf33662d87586a62a87f1f40a8719b60a95ea611c41137891cf93d8d49bb9086d9ab10561148e3937288a60238e263342a3c49685472e386c789a1d6fdc1a",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-mimalloc.txt"
     },
     {
@@ -9844,9 +9844,9 @@
       "filename": "SHA512SUMS-simdjson.txt",
       "target": "any",
       "executable": false,
-      "sha512": "a4b3abcbd08e53782a4303171cf09bc3de94581ab8a378242fcc0f48ed708e215d6803808092f1e3bfc71ffa8b672ef5fb138d72bf542a18d30be0e43734c409",
+      "sha512": "53271134f5148f16025e56dfc09a1ea96c6e6fecd7c84768d4a95c984a23437e0df9e6db318de1faefb9275a202cea161fd159cb5091d670c43d4185d32609fc",
       "size": 778,
-      "blobPath": "v11/files/a4/a4b3abcbd08e53782a4303171cf09bc3de94581ab8a378242fcc0f48ed708e215d6803808092f1e3bfc71ffa8b672ef5fb138d72bf542a18d30be0e43734c409",
+      "blobPath": "v11/files/53/53271134f5148f16025e56dfc09a1ea96c6e6fecd7c84768d4a95c984a23437e0df9e6db318de1faefb9275a202cea161fd159cb5091d670c43d4185d32609fc",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-simdjson.txt"
     },
     {
@@ -9856,9 +9856,9 @@
       "filename": "SHA512SUMS-simdutf.txt",
       "target": "any",
       "executable": false,
-      "sha512": "a93ffd83e39c191db12532dfba06916a5b911fb8c50d3ea4b54757dc9e65f95f16dced179216db6ea8afe656d5bcca6e86d992789ae3ec898dc13a94deb14a97",
+      "sha512": "439d89ce784a1af46db96270b6a20aac7fb8d82671667a8ae50502e5833d330a714f017accd771316f675319e3d6311b2881710614669eb3d991ebbe68c91b72",
       "size": 773,
-      "blobPath": "v11/files/a9/a93ffd83e39c191db12532dfba06916a5b911fb8c50d3ea4b54757dc9e65f95f16dced179216db6ea8afe656d5bcca6e86d992789ae3ec898dc13a94deb14a97",
+      "blobPath": "v11/files/43/439d89ce784a1af46db96270b6a20aac7fb8d82671667a8ae50502e5833d330a714f017accd771316f675319e3d6311b2881710614669eb3d991ebbe68c91b72",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-simdutf.txt"
     },
     {
@@ -9892,9 +9892,9 @@
       "filename": "SHA512SUMS-sqlite3.txt",
       "target": "any",
       "executable": false,
-      "sha512": "223bf9308288da60fd66f3a64dfd1c07594f907aaf428e89d0988f9bc2758450caaaafd775f7f31d48cd0613eb596aeafa2a9d751a8e471ab42887aedad65c1a",
+      "sha512": "262a39b89577e1abe3eb8039424dece066a8630517d3ee5560fe16521f934a19962a72961ff9557506aadf17fc031d8fdb229e502e02b2a44b3fd4348ba46d4f",
       "size": 931,
-      "blobPath": "v11/files/22/223bf9308288da60fd66f3a64dfd1c07594f907aaf428e89d0988f9bc2758450caaaafd775f7f31d48cd0613eb596aeafa2a9d751a8e471ab42887aedad65c1a",
+      "blobPath": "v11/files/26/262a39b89577e1abe3eb8039424dece066a8630517d3ee5560fe16521f934a19962a72961ff9557506aadf17fc031d8fdb229e502e02b2a44b3fd4348ba46d4f",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-sqlite3.txt"
     },
     {
@@ -9928,9 +9928,9 @@
       "filename": "SHA512SUMS-tier4.txt",
       "target": "any",
       "executable": false,
-      "sha512": "be688838ca8686e5c90689bf2ab585cef1137c999b48c70b92f67a5c34dc15697b5d11c982ed6d71be1e1e7f7b4e0733884aa97c3f7a339a8ed03577cf74be09",
-      "size": 1,
-      "blobPath": "v11/files/be/be688838ca8686e5c90689bf2ab585cef1137c999b48c70b92f67a5c34dc15697b5d11c982ed6d71be1e1e7f7b4e0733884aa97c3f7a339a8ed03577cf74be09",
+      "sha512": "df1afe3c36f497236601e8e132f3d5d09de604cb4828b7b282e6407c7c0a1279e218068dd821c396b9535ca6a528373032239b4c03f2dc86eb730975d4fde779",
+      "size": 592,
+      "blobPath": "v11/files/df/df1afe3c36f497236601e8e132f3d5d09de604cb4828b7b282e6407c7c0a1279e218068dd821c396b9535ca6a528373032239b4c03f2dc86eb730975d4fde779",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-tier4.txt"
     },
     {
@@ -10060,9 +10060,9 @@
       "filename": "SHA512SUMS-zlib.txt",
       "target": "any",
       "executable": false,
-      "sha512": "7d5900b6552a34685d9c02c5553d0b1d964bb2168c0cc02873ba0ae7214d46dd1a0cc7833635e5adfd4df61dcb7dea43ce7ec5dc4782f33d4ba7fd7b36647d1f",
+      "sha512": "84a442c955ff29d7b3bbc42f3ab93d063e992324c8e382090be1e640cb1631ca6e2019b46acaee9e7e2a4e0c07db108a2a4c4e68cff4abf911753856def9c3df",
       "size": 895,
-      "blobPath": "v11/files/7d/7d5900b6552a34685d9c02c5553d0b1d964bb2168c0cc02873ba0ae7214d46dd1a0cc7833635e5adfd4df61dcb7dea43ce7ec5dc4782f33d4ba7fd7b36647d1f",
+      "blobPath": "v11/files/84/84a442c955ff29d7b3bbc42f3ab93d063e992324c8e382090be1e640cb1631ca6e2019b46acaee9e7e2a4e0c07db108a2a4c4e68cff4abf911753856def9c3df",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-zlib.txt"
     },
     {
@@ -10072,9 +10072,9 @@
       "filename": "SHA512SUMS-zstd.txt",
       "target": "any",
       "executable": false,
-      "sha512": "505bb7363841490a038cdba594957cd3f51e6473d6f9fc05c4fd65e44b8567a06b94d46d43b462f21ee764c59dc26ca9ada2bfa200f2278d3b8f43d35ea6b828",
+      "sha512": "f3e606ee706d39fe9d7ac8ea90ae3ea880a90ebb1be84e31dc2b301a0d763d581fbb777a37d609734ca48e46d5f776b0677f12cecb19ff865af1a3e4e023a270",
       "size": 913,
-      "blobPath": "v11/files/50/505bb7363841490a038cdba594957cd3f51e6473d6f9fc05c4fd65e44b8567a06b94d46d43b462f21ee764c59dc26ca9ada2bfa200f2278d3b8f43d35ea6b828",
+      "blobPath": "v11/files/f3/f3e606ee706d39fe9d7ac8ea90ae3ea880a90ebb1be84e31dc2b301a0d763d581fbb777a37d609734ca48e46d5f776b0677f12cecb19ff865af1a3e4e023a270",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS-zstd.txt"
     },
     {
@@ -10084,9 +10084,9 @@
       "filename": "SHA512SUMS.txt",
       "target": "any",
       "executable": false,
-      "sha512": "c6bc69167fb0203a1e28d62041d840b5cd721e0818670105fbcf13a0e3f284d35e4f2ed2096cae6522db6aa4d2a3507923e429e1c6ca400937c2129474042074",
-      "size": 76706,
-      "blobPath": "v11/files/c6/c6bc69167fb0203a1e28d62041d840b5cd721e0818670105fbcf13a0e3f284d35e4f2ed2096cae6522db6aa4d2a3507923e429e1c6ca400937c2129474042074",
+      "sha512": "ed697b8a4f0e16ed87f57132731a81faf7ab3f45603130f925a57ee38f390d007a91e1967c6f63f4c8f817700f09d771a4e48b4083ed79b7d53be9854dd3aaa8",
+      "size": 76409,
+      "blobPath": "v11/files/ed/ed697b8a4f0e16ed87f57132731a81faf7ab3f45603130f925a57ee38f390d007a91e1967c6f63f4c8f817700f09d771a4e48b4083ed79b7d53be9854dd3aaa8",
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/SHA512SUMS.txt"
     },
     {
@@ -10598,8 +10598,8 @@
     "scheme": "ed25519-sha512-v1",
     "keyId": "awesomeos-root-v11",
     "publicKeyHex": "8706ca1108354453755a32bc0d450a697b084cb5fb18a9a1ed1f4a31eb82a081",
-    "payloadSha512": "e3324850c4fdd2ce72e10298534b6600abe1ce8c9c61603f56c4cd9fa774efa223297945362f247ff2f39508c452978b07f9cf2132768a2d4281c623208deccb",
-    "signatureHex": "e5eecb31489caefa5f3a736f3b66c1b0711a89b76e1a892590638aa498baa33c55e9c72787eda0da3d815aa87e369a96340e716f6764643cab4d2a13a30def01",
-    "signedAt": "2026-11-29T14:51:27.860Z"
+    "payloadSha512": "1d2c7623fb0f290ba88b694036ab3baed798975ba425b401e885a156821058656583528ea6d99ceafe8db6e5682842f926ff6a432a7ed33b994d874acd8be44f",
+    "signatureHex": "028d0f164d54b8fd591915fd228bacce9f8127d0b28c56ff60072d57a33b18504eccd6e6a039cdafea5ebd56f945631d8518c780e4143306a35005a99252af06",
+    "signedAt": "2026-11-29T23:34:45.988Z"
   }
 }
