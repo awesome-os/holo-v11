@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-11-29T04:49:21.982Z",
+  "generatedAt": "2026-11-29T14:37:11.908Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
@@ -14,9 +14,9 @@
   },
   "chromiumCanary": {
     "milestone": 160,
-    "version": "160.0.8190.0",
-    "branchPosition": 1757042,
-    "v8Hash": "3cf8db6cd03f"
+    "version": "160.0.8191.0",
+    "branchPosition": 1757141,
+    "v8Hash": "9172040972f8"
   },
   "casGlobal": {
     "totalRepos": 62,
@@ -33,8 +33,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-11-28T13:44:52Z",
-      "url": "https://github.com/awesome-os/awesome-os/actions/runs/46151121982"
+      "updatedAt": "2026-11-29T13:51:17Z",
+      "url": "https://github.com/awesome-os/awesome-os/actions/runs/46269637719"
     },
     {
       "repo": "awesome-os/t2linux-baseline",
@@ -42,8 +42,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-11-28T14:02:03Z",
-      "url": "https://github.com/awesome-os/t2linux-baseline/actions/runs/46152530389"
+      "updatedAt": "2026-11-29T14:04:34Z",
+      "url": "https://github.com/awesome-os/t2linux-baseline/actions/runs/46270759043"
     },
     {
       "repo": "awesome-os/chromium-baseline",
@@ -83,12 +83,12 @@
     },
     {
       "repo": "awesome-os/holo-v11",
-      "workflowName": "Sync Global Holo v11 Registry",
+      "workflowName": "Update Awesome-OS v11 Ecosystem Reports",
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-11-29T04:46:47Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/46226275820"
+      "updatedAt": "2026-11-29T14:36:59Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/46273803713"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -101,21 +101,21 @@
     },
     {
       "repo": "awesome-os/upstream-mirrors",
-      "workflowName": "Dependabot Updates",
+      "workflowName": "Sync Sparse Debloated Upstream Mirrors",
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-11-27T22:35:08Z",
-      "url": "https://github.com/awesome-os/upstream-mirrors/actions/runs/46077471159"
+      "updatedAt": "2026-11-29T09:53:12Z",
+      "url": "https://github.com/awesome-os/upstream-mirrors/actions/runs/46249433043"
     },
     {
       "repo": "awesome-os/dockerimages",
-      "workflowName": "Build, Smoke-Test & Publish 16 Modernized Stacks to GHCR",
+      "workflowName": "Build, Smoke-Test & Publish OCI Images to GHCR",
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-11-28T14:59:28Z",
-      "url": "https://github.com/awesome-os/dockerimages/actions/runs/46157229927"
+      "updatedAt": "2026-11-29T13:59:38Z",
+      "url": "https://github.com/awesome-os/dockerimages/actions/runs/46269831586"
     },
     {
       "repo": "awesome-os/installer",
@@ -123,8 +123,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-11-28T23:21:52Z",
-      "url": "https://github.com/awesome-os/installer/actions/runs/46201210532"
+      "updatedAt": "2026-11-29T05:36:24Z",
+      "url": "https://github.com/awesome-os/installer/actions/runs/46229845362"
     },
     {
       "repo": "awesome-os/deployment",
@@ -149,10 +149,10 @@
     {
       "pkg": "limine",
       "repo": "limine-bootloader/limine",
-      "upstreamTag": "v12.11.2",
-      "upstreamVersion": "12.11.2",
-      "previousV11": "12.11.1",
-      "currentV11": "12.11.2",
+      "upstreamTag": "v12.11.3",
+      "upstreamVersion": "12.11.3",
+      "previousV11": "12.11.2",
+      "currentV11": "12.11.3",
       "bumped": true
     },
     {
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-11-29T04:49:13.968Z",
+    "generatedAt": "2026-11-29T14:37:05.248Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1108,10 +1108,10 @@
         "totalSampledRuns": 120
       },
       "p50DurationSec": 24,
-      "p95DurationSec": 239,
-      "overallPassRatePct": 95.8,
+      "p95DurationSec": 206,
+      "overallPassRatePct": 96.6,
       "latestFleetPassRatePct": 100,
-      "apiRateRemaining": 4981,
+      "apiRateRemaining": 4988,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1119,32 +1119,32 @@
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Holo Upgrade — Continuous Ecosystem Pinning, Dedup & Telemetry Check",
-          "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/46151121982",
-          "latestUpdatedAt": "2026-11-28T13:44:52Z",
+          "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/46269637719",
+          "latestUpdatedAt": "2026-11-29T13:51:17Z",
           "sampleCount": 10,
           "completedCount": 10,
-          "passingCount": 8,
-          "failingCount": 2,
-          "passRatePct": 80,
+          "passingCount": 7,
+          "failingCount": 3,
+          "passRatePct": 70,
           "p50DurationSec": 19,
-          "p95DurationSec": 41,
-          "lastDurationSec": 15
+          "p95DurationSec": 37,
+          "lastDurationSec": 8
         },
         {
           "repo": "t2linux-baseline",
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Build v11 Package Universe (T2 SDE + v11 CAS)",
-          "latestUrl": "https://github.com/awesome-os/t2linux-baseline/actions/runs/46152530389",
-          "latestUpdatedAt": "2026-11-28T14:02:03Z",
+          "latestUrl": "https://github.com/awesome-os/t2linux-baseline/actions/runs/46270759043",
+          "latestUpdatedAt": "2026-11-29T14:04:34Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
           "failingCount": 0,
           "passRatePct": 100,
           "p50DurationSec": 39,
-          "p95DurationSec": 76,
-          "lastDurationSec": 22
+          "p95DurationSec": 112,
+          "lastDurationSec": 39
         },
         {
           "repo": "chromium-baseline",
@@ -1214,16 +1214,16 @@
           "repo": "holo-v11",
           "latestStatus": "in_progress",
           "latestConclusion": "running",
-          "latestWorkflow": "Sync Global Holo v11 Registry",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/46226275820",
-          "latestUpdatedAt": "2026-11-29T04:46:47Z",
+          "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/46273803713",
+          "latestUpdatedAt": "2026-11-29T14:36:59Z",
           "sampleCount": 10,
           "completedCount": 9,
-          "passingCount": 7,
-          "failingCount": 2,
-          "passRatePct": 77.8,
-          "p50DurationSec": 29,
-          "p95DurationSec": 162,
+          "passingCount": 8,
+          "failingCount": 1,
+          "passRatePct": 88.9,
+          "p50DurationSec": 30,
+          "p95DurationSec": 164,
           "lastDurationSec": 3
         },
         {
@@ -1246,49 +1246,49 @@
           "repo": "upstream-mirrors",
           "latestStatus": "completed",
           "latestConclusion": "success",
-          "latestWorkflow": "github_actions in /. - Update #1735488420",
-          "latestUrl": "https://github.com/awesome-os/upstream-mirrors/actions/runs/46077471159",
-          "latestUpdatedAt": "2026-11-27T22:35:08Z",
+          "latestWorkflow": "Sync Sparse Debloated Upstream Mirrors",
+          "latestUrl": "https://github.com/awesome-os/upstream-mirrors/actions/runs/46249433043",
+          "latestUpdatedAt": "2026-11-29T09:53:12Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
           "failingCount": 0,
           "passRatePct": 100,
           "p50DurationSec": 19,
-          "p95DurationSec": 418,
-          "lastDurationSec": 39
+          "p95DurationSec": 239,
+          "lastDurationSec": 113
         },
         {
           "repo": "dockerimages",
           "latestStatus": "completed",
           "latestConclusion": "success",
-          "latestWorkflow": "Build, Smoke-Test & Publish 16 Modernized Stacks to GHCR",
-          "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/46157229927",
-          "latestUpdatedAt": "2026-11-28T14:59:28Z",
+          "latestWorkflow": "Build, Smoke-Test & Publish OCI Images to GHCR",
+          "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/46269831586",
+          "latestUpdatedAt": "2026-11-29T13:59:38Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
           "failingCount": 0,
           "passRatePct": 100,
           "p50DurationSec": 183,
-          "p95DurationSec": 351,
-          "lastDurationSec": 173
+          "p95DurationSec": 375,
+          "lastDurationSec": 375
         },
         {
           "repo": "installer",
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Clean-Box Stranger E2E",
-          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/46201210532",
-          "latestUpdatedAt": "2026-11-28T23:21:52Z",
+          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/46229845362",
+          "latestUpdatedAt": "2026-11-29T05:36:24Z",
           "sampleCount": 10,
           "completedCount": 10,
-          "passingCount": 9,
-          "failingCount": 1,
-          "passRatePct": 90,
+          "passingCount": 10,
+          "failingCount": 0,
+          "passRatePct": 100,
           "p50DurationSec": 21,
-          "p95DurationSec": 38,
-          "lastDurationSec": 20
+          "p95DurationSec": 34,
+          "lastDurationSec": 26
         },
         {
           "repo": "deployment",
