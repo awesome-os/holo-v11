@@ -55,7 +55,7 @@
 | `lz4` | 8/24 | lo, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels, linux-kernel-boot, php-top-native, ruby-top-native | `1.11.1` |
 | `v8` | 8/24 | chromium, electron, nwjs, nodejs, deno, lo, npm-top-native, ruby-top-native | `16.0.88+ (awesome-os/libv8_monolith / Chromium 160 Canary)` |
 | `freetype` | 7/24 | chromium, firefox, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `2.15.0` |
-| `simdutf` | 7/24 | electron, nodejs, bun, ladybird, lo, vcpkg-top100, npm-top-native | `9.5.0` |
+| `simdutf` | 7/24 | electron, nodejs, bun, ladybird, lo, vcpkg-top100, npm-top-native | `9.5.1` |
 | `cmake` | 6/24 | llama-cpp, vllm, rust-cargo, vcpkg-top100, pypi-top-wheels, gpu-compute-stack | `4.5.1` |
 | `dav1d` | 6/24 | chromium, firefox, electron, nwjs, ladybird, vcpkg-top100 | `1.5.5` |
 | `glslang` | 6/24 | ladybird, colibri, llama-cpp, hyprland-omarchy, vcpkg-top100, gpu-compute-stack | `16.6.0` |
@@ -103,7 +103,7 @@
 | `libsdl3` | 2/24 | ladybird, vcpkg-top100 | `3.4.20` |
 | `libsodium` | 2/24 | php-top-native, ruby-top-native | `1.0.22` |
 | `libusb` | 2/24 | vcpkg-top100, npm-top-native | `1.0.30` |
-| `libvips` | 2/24 | php-top-native, ruby-top-native | `8.18.8` |
+| `libvips` | 2/24 | php-top-native, ruby-top-native | `8.19.0` |
 | `luajit` | 2/24 | lo, vcpkg-top100 | `2.1 27f169c` |
 | `mariadb` | 2/24 | php-top-native, ruby-top-native | `3.4.11` |
 | `md4c` | 2/24 | lo, vcpkg-top100 | `0.6.0` |

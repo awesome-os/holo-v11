@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-11-29T13:07:25.464Z",
+  "generatedAt": "2026-11-30T15:05:33.375Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
@@ -12,9 +12,9 @@
     "totalLadybirdDeps": 49,
     "coveredInV11": 34,
     "overlapPercent": 69.39,
-    "raisedFromV11": 18,
+    "raisedFromV11": 19,
     "raisedFromLadybird": 0,
-    "equalAtMax": 16,
+    "equalAtMax": 15,
     "ladybirdCustomPins": 15
   },
   "libraries": [
@@ -443,9 +443,9 @@
       "name": "simdutf",
       "v11Name": "simdutf",
       "ladybirdVersion": "9.5.0#0",
-      "v11Version": "9.5.0",
-      "maxVersion": "9.5.0",
-      "winner": "equal",
+      "v11Version": "9.5.1",
+      "maxVersion": "9.5.1",
+      "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
         "ladybird"

@@ -1,6 +1,6 @@
 # AwesomeOS `v11` Ecosystem Scoreboard (`v1.0-v11`)
 
-> Auto-updated by [`os/bootstrap/holo-distro-bootstrap.mts`](https://github.com/awesome-os/awesome-os/blob/main/os/bootstrap/holo-distro-bootstrap.mts) · Last sync: `2026-11-29T14:37:03.767Z`
+> Auto-updated by [`os/bootstrap/holo-distro-bootstrap.mts`](https://github.com/awesome-os/awesome-os/blob/main/os/bootstrap/holo-distro-bootstrap.mts) · Last sync: `2026-11-30T17:29:54.443Z`
 
 ## 1. 24-Runtime Big Boys `v11` CAS Coverage
 
@@ -49,5 +49,5 @@
 
 ## 3. Independent Engine & Upstream Package Radar
 
-- **Ladybird Hard-Fork (`awesome-os/ladybird`):** **`18/18` Chrome Parity Probes Implemented** · `42` libraries · `775` WebIDL interfaces · `69.39%` dep overlap (`18` libs raised from `v11`).
+- **Ladybird Hard-Fork (`awesome-os/ladybird`):** **`18/18` Chrome Parity Probes Implemented** · `42` libraries · `775` WebIDL interfaces · `69.39%` dep overlap (`19` libs raised from `v11`).
 - **Full Reports:** [`BIG-BOYS-OVERLAP-REPORT.md`](BIG-BOYS-OVERLAP-REPORT.md) · [`LADYBIRD-CHROME-PARITY.md`](LADYBIRD-CHROME-PARITY.md) · [`T2SDE-MODERNIZATION-WISHLIST.md`](T2SDE-MODERNIZATION-WISHLIST.md) · [`max-version-lock.json`](max-version-lock.json) · [`ahead-of-chrome-pins.json`](ahead-of-chrome-pins.json).

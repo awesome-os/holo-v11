@@ -659,7 +659,7 @@
         "vcpkg-top100",
         "npm-top-native"
       ],
-      "v11MaxVersion": "9.5.0"
+      "v11MaxVersion": "9.5.1"
     },
     {
       "lib": "cmake",
@@ -1180,7 +1180,7 @@
         "php-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "8.18.8"
+      "v11MaxVersion": "8.19.0"
     },
     {
       "lib": "luajit",
