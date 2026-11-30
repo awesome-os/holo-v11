@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-active-overrides.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-11-30T05:23:41.323Z",
+  "generatedAt": "2026-11-30T17:57:16.345Z",
   "adoptedRepos": [
     {
       "repo": "b8g-ide",
