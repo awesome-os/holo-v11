@@ -2,13 +2,25 @@
   "schema": "awesome-os-cas-v11-manifest-v1",
   "abiMagic": "0x33564742",
   "version": "v11",
-  "generatedAt": "2026-12-01T08:15:20.694Z",
-  "totalRepos": 62,
-  "totalAssets": 882,
-  "uniqueBlobs": 869,
-  "totalBytes": 2553458868,
+  "generatedAt": "2026-12-02T09:53:50.117Z",
+  "totalRepos": 64,
+  "totalAssets": 900,
+  "uniqueBlobs": 887,
+  "totalBytes": 2554329209,
   "skippedLarge": 0,
   "entries": [
+    {
+      "id": "awesome-os/awesome-oci@cas-11/win64-116dd065b99e.3fc950999f83.1e5b6996bbe3.dll",
+      "repo": "awesome-oci",
+      "tag": "cas-11",
+      "filename": "win64-116dd065b99e.3fc950999f83.1e5b6996bbe3.dll",
+      "target": "win64",
+      "executable": true,
+      "sha512": "8f73505ed9f57d68109eaadb174a31df5d48e5be20f65bff15626a4e7c528084fc150c6ff0031010bfaf90c96edcb745028acb9049363287d4e51616bd62d924",
+      "size": 111104,
+      "blobPath": "v11/files/8f/8f73505ed9f57d68109eaadb174a31df5d48e5be20f65bff15626a4e7c528084fc150c6ff0031010bfaf90c96edcb745028acb9049363287d4e51616bd62d924-exec",
+      "downloadUrl": "https://github.com/awesome-os/awesome-oci/releases/download/cas-11/win64-116dd065b99e.3fc950999f83.1e5b6996bbe3.dll"
+    },
     {
       "id": "awesome-os/awesome-os@v1.0.0/awesome-os-1920x1080.bmp",
       "repo": "awesome-os",
@@ -1456,9 +1468,9 @@
       "filename": "holo-cpp-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "fd06041ec4d6a21f5903d7dbb3196aa76b0ed1827f8801470f906aad7303768936ad95ff66f3024ac7b8c42fc13fe7c606e3a7484df520a61852bcb6d59e2a87",
-      "size": 7564749,
-      "blobPath": "v11/files/fd/fd06041ec4d6a21f5903d7dbb3196aa76b0ed1827f8801470f906aad7303768936ad95ff66f3024ac7b8c42fc13fe7c606e3a7484df520a61852bcb6d59e2a87",
+      "sha512": "526fffc5d1aea3c938e7d940d4a37b401fac64bb95ef65e7194ba198f0e8dd374c62ebf7b9f1dc72e2449c28e7b85d798f26087434e664a51dae538228c3ed8f",
+      "size": 7565129,
+      "blobPath": "v11/files/52/526fffc5d1aea3c938e7d940d4a37b401fac64bb95ef65e7194ba198f0e8dd374c62ebf7b9f1dc72e2449c28e7b85d798f26087434e664a51dae538228c3ed8f",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-cpp-linux-amd64.oci.tar.gz"
     },
     {
@@ -1468,9 +1480,9 @@
       "filename": "holo-e2e-lite-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "03df8ebaca2e5d001b7e48e9f95f621a972940768c7c230768d6db3398626e77c02c6f53726076a43db6c5866a75240787b6ed0f7d233c6c20ba3b4af85744b2",
-      "size": 70664640,
-      "blobPath": "v11/files/03/03df8ebaca2e5d001b7e48e9f95f621a972940768c7c230768d6db3398626e77c02c6f53726076a43db6c5866a75240787b6ed0f7d233c6c20ba3b4af85744b2",
+      "sha512": "d714ab3041adc956c4a0c4c1e01e7733a5aadd08519013f31736a84a699f04e06e085350760e00d5d85fd848bae4a5728985f1a12efb2dbf878aff12dcd0e362",
+      "size": 70706052,
+      "blobPath": "v11/files/d7/d714ab3041adc956c4a0c4c1e01e7733a5aadd08519013f31736a84a699f04e06e085350760e00d5d85fd848bae4a5728985f1a12efb2dbf878aff12dcd0e362",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-e2e-lite-linux-amd64.oci.tar.gz"
     },
     {
@@ -1480,9 +1492,9 @@
       "filename": "holo-e2e-runner-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "cf16c8372d65d4b7f662e8dc3f6d62917fc5ccd67592e1a5beb46641678f21c3229e2e90d0bb9cbea73f30b23fd08dcd2fb34b6306181666ec3f803d13cd4a7f",
-      "size": 258543900,
-      "blobPath": "v11/files/cf/cf16c8372d65d4b7f662e8dc3f6d62917fc5ccd67592e1a5beb46641678f21c3229e2e90d0bb9cbea73f30b23fd08dcd2fb34b6306181666ec3f803d13cd4a7f",
+      "sha512": "b6d64ae24dd451c2a2ad6ee3d71fe8f6adef7c620fdc15081f95a7313821360ef2a76440d0aef109569c57f1cf02e234bd44c2a1721b6f405e54552012868719",
+      "size": 258592413,
+      "blobPath": "v11/files/b6/b6d64ae24dd451c2a2ad6ee3d71fe8f6adef7c620fdc15081f95a7313821360ef2a76440d0aef109569c57f1cf02e234bd44c2a1721b6f405e54552012868719",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-e2e-runner-linux-amd64.oci.tar.gz"
     },
     {
@@ -1492,9 +1504,9 @@
       "filename": "holo-jvm-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "c36a1b2f72e4401f61c9ff87bc05c8c49ae8212b06714e773ee5ac945f5f889cd59e30f722482332b36e1d82d3616a96e5c1683df481b523a57e211626f2bb8f",
-      "size": 76932813,
-      "blobPath": "v11/files/c3/c36a1b2f72e4401f61c9ff87bc05c8c49ae8212b06714e773ee5ac945f5f889cd59e30f722482332b36e1d82d3616a96e5c1683df481b523a57e211626f2bb8f",
+      "sha512": "bc59fbd02e72b6a44cad22edcb9e6a6bdd6ceab1e0ea3eaac8ba8f3bc7c8b54d48aa16ee2af069506e4f0ee2700f54e9b35a5ec2f514234f787ecc6e698541a2",
+      "size": 76933081,
+      "blobPath": "v11/files/bc/bc59fbd02e72b6a44cad22edcb9e6a6bdd6ceab1e0ea3eaac8ba8f3bc7c8b54d48aa16ee2af069506e4f0ee2700f54e9b35a5ec2f514234f787ecc6e698541a2",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-jvm-linux-amd64.oci.tar.gz"
     },
     {
@@ -1504,9 +1516,9 @@
       "filename": "holo-node-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "9625f6e6cda8176ee0c8d5a8e9d7d1af2ba2a4adfd5ef85cff8fe64b2f8111e6a225fabaf4b6032746a992b5f4fe6af09451d38a9d7718d2d6d6ddd3588e7dda",
-      "size": 59654357,
-      "blobPath": "v11/files/96/9625f6e6cda8176ee0c8d5a8e9d7d1af2ba2a4adfd5ef85cff8fe64b2f8111e6a225fabaf4b6032746a992b5f4fe6af09451d38a9d7718d2d6d6ddd3588e7dda",
+      "sha512": "0580a9dc45c64d1bc728855195d475c88b88ddf2c59040195e96408da045f3326489fbdafb712aac7dc252015498622a5d7d1bf18febdf8b2f0d422cb678b449",
+      "size": 59652517,
+      "blobPath": "v11/files/05/0580a9dc45c64d1bc728855195d475c88b88ddf2c59040195e96408da045f3326489fbdafb712aac7dc252015498622a5d7d1bf18febdf8b2f0d422cb678b449",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-node-linux-amd64.oci.tar.gz"
     },
     {
@@ -1516,9 +1528,9 @@
       "filename": "holo-php-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "15287bd68f402b948c2012ae100e045e65c2f8d7a293670a8e69a706b86f1ef80895723e7dee290d6f438fd71d422298d798bdcd17854233b1498c3e8e131e9c",
-      "size": 52780735,
-      "blobPath": "v11/files/15/15287bd68f402b948c2012ae100e045e65c2f8d7a293670a8e69a706b86f1ef80895723e7dee290d6f438fd71d422298d798bdcd17854233b1498c3e8e131e9c",
+      "sha512": "4d3d5f08ea889001e0805b2080ea2c00f1dac25018a80af479d940bcd1c0e21ba523eca17fdd44694f0a3d47ff8ec33dd81d7179a7c34b6044e8c37e2266242d",
+      "size": 52779768,
+      "blobPath": "v11/files/4d/4d3d5f08ea889001e0805b2080ea2c00f1dac25018a80af479d940bcd1c0e21ba523eca17fdd44694f0a3d47ff8ec33dd81d7179a7c34b6044e8c37e2266242d",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-php-linux-amd64.oci.tar.gz"
     },
     {
@@ -1528,9 +1540,9 @@
       "filename": "holo-py-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "c644194daa048acc69837d8a4c6143e4497df9a14a017a1fccd61cc81f2e51b84b7e375490ab32f141a14c83bc0a7ca8369a90b78b5e5e829a7d1eb646b5bb9c",
-      "size": 19645510,
-      "blobPath": "v11/files/c6/c644194daa048acc69837d8a4c6143e4497df9a14a017a1fccd61cc81f2e51b84b7e375490ab32f141a14c83bc0a7ca8369a90b78b5e5e829a7d1eb646b5bb9c",
+      "sha512": "debc0b84a480a5fa106611b587b3fd16493353dec8583967c9988570084a126a59a3969644bda47655de59d0cffd3511c2aed6ba92ae8f283c18f87984f33c8b",
+      "size": 19644810,
+      "blobPath": "v11/files/de/debc0b84a480a5fa106611b587b3fd16493353dec8583967c9988570084a126a59a3969644bda47655de59d0cffd3511c2aed6ba92ae8f283c18f87984f33c8b",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-py-linux-amd64.oci.tar.gz"
     },
     {
@@ -1540,9 +1552,9 @@
       "filename": "holo-ruby-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "2a09660f21c2a20a1b893d79555c28d0198e77680b0b89bfb4fc54f91ad8a089f5b617a7985768396197b3506391738be4798a9d4b27ceac7faf6820bc605737",
-      "size": 53556954,
-      "blobPath": "v11/files/2a/2a09660f21c2a20a1b893d79555c28d0198e77680b0b89bfb4fc54f91ad8a089f5b617a7985768396197b3506391738be4798a9d4b27ceac7faf6820bc605737",
+      "sha512": "906ec79674813e0a02ad27c9fdca93d506c9f568451fcf8fc79a13a2ce6d1fbe915a11664942133ca37efe19916e1c2c41a13a32536f74feda37407a5661dced",
+      "size": 53555885,
+      "blobPath": "v11/files/90/906ec79674813e0a02ad27c9fdca93d506c9f568451fcf8fc79a13a2ce6d1fbe915a11664942133ca37efe19916e1c2c41a13a32536f74feda37407a5661dced",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-ruby-linux-amd64.oci.tar.gz"
     },
     {
@@ -1552,9 +1564,9 @@
       "filename": "SHA512SUMS-holo-cpp.txt",
       "target": "any",
       "executable": false,
-      "sha512": "593869f2fc2176e41a4e6534d639412f61bf8cc8a78ed859a0c72026f511659d46df7751977614498e58c0633f4718fe7f44f26527e258281540cc69c41a14bc",
+      "sha512": "7531641e93982e00c96145ad5294eef6200c40b603de472d5ba84906ffe0487934d4ff8c40c00ac6567b0364781cdedf86847eb5c64c69ab1a31f49fd1e6af67",
       "size": 162,
-      "blobPath": "v11/files/59/593869f2fc2176e41a4e6534d639412f61bf8cc8a78ed859a0c72026f511659d46df7751977614498e58c0633f4718fe7f44f26527e258281540cc69c41a14bc",
+      "blobPath": "v11/files/75/7531641e93982e00c96145ad5294eef6200c40b603de472d5ba84906ffe0487934d4ff8c40c00ac6567b0364781cdedf86847eb5c64c69ab1a31f49fd1e6af67",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-cpp.txt"
     },
     {
@@ -1564,9 +1576,9 @@
       "filename": "SHA512SUMS-holo-e2e-lite.txt",
       "target": "any",
       "executable": false,
-      "sha512": "ea141a70a33d7d143ee4cb3a83c56c6c89f7edf0fd7c517d26988554131e7b82fafda1e094dbddf02f80205b175f993f0ed292a0259ef65ee4739b4329e64f8f",
+      "sha512": "b6245e6c6488d257c159db94f5e448da52ff0d0a0d44ff08a38405559a317f93d63802fd67e7ef75cb5115634ec968cb8c85e89ff6740f30e4c41668657b5ff9",
       "size": 167,
-      "blobPath": "v11/files/ea/ea141a70a33d7d143ee4cb3a83c56c6c89f7edf0fd7c517d26988554131e7b82fafda1e094dbddf02f80205b175f993f0ed292a0259ef65ee4739b4329e64f8f",
+      "blobPath": "v11/files/b6/b6245e6c6488d257c159db94f5e448da52ff0d0a0d44ff08a38405559a317f93d63802fd67e7ef75cb5115634ec968cb8c85e89ff6740f30e4c41668657b5ff9",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-e2e-lite.txt"
     },
     {
@@ -1576,9 +1588,9 @@
       "filename": "SHA512SUMS-holo-e2e-runner.txt",
       "target": "any",
       "executable": false,
-      "sha512": "b2c07ca23664fb7964bfef547b5203f12adf2d2cba6c31713fa3c20a17c3b6cee42549bf0c36c261cb41b71db5b02d20a108ea3ec69be6e15510b290bba6bf1f",
+      "sha512": "66e3891df25a70c8e7bc72bc9476942a63882ced8d99d16054727989e03558cdb98daaa5ed6fd8fce022df04aa0f20bd36103311c7d0947f21d0393ea0ac6ccd",
       "size": 169,
-      "blobPath": "v11/files/b2/b2c07ca23664fb7964bfef547b5203f12adf2d2cba6c31713fa3c20a17c3b6cee42549bf0c36c261cb41b71db5b02d20a108ea3ec69be6e15510b290bba6bf1f",
+      "blobPath": "v11/files/66/66e3891df25a70c8e7bc72bc9476942a63882ced8d99d16054727989e03558cdb98daaa5ed6fd8fce022df04aa0f20bd36103311c7d0947f21d0393ea0ac6ccd",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-e2e-runner.txt"
     },
     {
@@ -1588,9 +1600,9 @@
       "filename": "SHA512SUMS-holo-jvm.txt",
       "target": "any",
       "executable": false,
-      "sha512": "29bf80ff4a8839de91ac3ff34854075dfd0e1cb0026646268e0873feb93dede162f302370fcbcad442c834fc82cbf9a9c44784e4b7fb5589100f8cca6abe69d2",
+      "sha512": "82fbc0d8962fd877db631f8514ab7236f557be6c54d54eec3e2c6fd08ff48472e3603727050744a5c9eabccbe65f2508a82a5e989a67b8f749dacd0c35623375",
       "size": 162,
-      "blobPath": "v11/files/29/29bf80ff4a8839de91ac3ff34854075dfd0e1cb0026646268e0873feb93dede162f302370fcbcad442c834fc82cbf9a9c44784e4b7fb5589100f8cca6abe69d2",
+      "blobPath": "v11/files/82/82fbc0d8962fd877db631f8514ab7236f557be6c54d54eec3e2c6fd08ff48472e3603727050744a5c9eabccbe65f2508a82a5e989a67b8f749dacd0c35623375",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-jvm.txt"
     },
     {
@@ -1600,9 +1612,9 @@
       "filename": "SHA512SUMS-holo-node.txt",
       "target": "any",
       "executable": false,
-      "sha512": "ffed1ff451f95c54bf0bf7b7440761c20d22589c8053bbdede41f9e1658de369afc8851c771c8287a73639bd26fa7085c25546af0fd05ca3bcc98b27ce720ae3",
+      "sha512": "4d2453fa553a25ee09834b1ffe463c7681e100d3ad10e824fe62dc7bf18d42a97b396bce21c4dcbd2705da277b25fccd445db01954e19a092eadccd26303865c",
       "size": 163,
-      "blobPath": "v11/files/ff/ffed1ff451f95c54bf0bf7b7440761c20d22589c8053bbdede41f9e1658de369afc8851c771c8287a73639bd26fa7085c25546af0fd05ca3bcc98b27ce720ae3",
+      "blobPath": "v11/files/4d/4d2453fa553a25ee09834b1ffe463c7681e100d3ad10e824fe62dc7bf18d42a97b396bce21c4dcbd2705da277b25fccd445db01954e19a092eadccd26303865c",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-node.txt"
     },
     {
@@ -1612,9 +1624,9 @@
       "filename": "SHA512SUMS-holo-php.txt",
       "target": "any",
       "executable": false,
-      "sha512": "00a9321b17906f8d8e46b9146995e33f6186f7f361e94e24d2b713c8cd59ef9df11d98934a1a48671af11c5385fd977e7006ab6c5a24251ee09dd8da51b07e58",
+      "sha512": "6dfc9d0040b4a3466f5a4d368f22068e557925d59ed85f34ceff67bcbd8a69a6c541add0c63bee90319114a2c30776c484bfbd302280c9f16be3b1eb1e299866",
       "size": 162,
-      "blobPath": "v11/files/00/00a9321b17906f8d8e46b9146995e33f6186f7f361e94e24d2b713c8cd59ef9df11d98934a1a48671af11c5385fd977e7006ab6c5a24251ee09dd8da51b07e58",
+      "blobPath": "v11/files/6d/6dfc9d0040b4a3466f5a4d368f22068e557925d59ed85f34ceff67bcbd8a69a6c541add0c63bee90319114a2c30776c484bfbd302280c9f16be3b1eb1e299866",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-php.txt"
     },
     {
@@ -1624,9 +1636,9 @@
       "filename": "SHA512SUMS-holo-py.txt",
       "target": "any",
       "executable": false,
-      "sha512": "300a16923390782c5f34cf1c5ebc96f12436240f8ed8109c50447d16e6e6abd515bf2ed8c6e6eacc41103044fc6a99ce9fa4ef3cf8514091f2d8e4e31b7c3beb",
+      "sha512": "624da0bb84e0830bfd6469351a0a205d12e9a8fc5be22ed6c2c70504f19fbf5162954c9b469874e0807b604c4be4eb7d77fbcec82a10bc2bccd4abcfc50506cc",
       "size": 161,
-      "blobPath": "v11/files/30/300a16923390782c5f34cf1c5ebc96f12436240f8ed8109c50447d16e6e6abd515bf2ed8c6e6eacc41103044fc6a99ce9fa4ef3cf8514091f2d8e4e31b7c3beb",
+      "blobPath": "v11/files/62/624da0bb84e0830bfd6469351a0a205d12e9a8fc5be22ed6c2c70504f19fbf5162954c9b469874e0807b604c4be4eb7d77fbcec82a10bc2bccd4abcfc50506cc",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-py.txt"
     },
     {
@@ -1636,9 +1648,9 @@
       "filename": "SHA512SUMS-holo-ruby.txt",
       "target": "any",
       "executable": false,
-      "sha512": "12fea6c66f9a6e6afbd96edf57d351433a298906001805adfe2f2126c3af13aaa52682dd2884956d3f8e4508416fd185e3b86b9ca379cb542a2fa9fdbecffc36",
+      "sha512": "e61d353e1ed5c717ea18e19cc406e376cd0e01a58d1a539126664c9059602b44b8c79a720c1b9c8e83ec4be717199d126bb44d9eb5f712a36f859a326e9a0d9a",
       "size": 163,
-      "blobPath": "v11/files/12/12fea6c66f9a6e6afbd96edf57d351433a298906001805adfe2f2126c3af13aaa52682dd2884956d3f8e4508416fd185e3b86b9ca379cb542a2fa9fdbecffc36",
+      "blobPath": "v11/files/e6/e61d353e1ed5c717ea18e19cc406e376cd0e01a58d1a539126664c9059602b44b8c79a720c1b9c8e83ec4be717199d126bb44d9eb5f712a36f859a326e9a0d9a",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-ruby.txt"
     },
     {
@@ -1648,9 +1660,9 @@
       "filename": "SHA512SUMS-t2linux.txt",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "431886e3e545ab54a61d27030bd04f50323e8542605c3b8f7572cf161e655e8ef90ca0a3a5346a67ec497853349949382419d2a65dc87e66c911719be2db563d",
+      "sha512": "01f4940767775090fc7a0f01950880d90daaa8ca560d650167e5a6719eaff6ad9419a70d8a091084b0170cc4e97b6018c88b7ce62c30c4683989c43cb4ad7753",
       "size": 161,
-      "blobPath": "v11/files/43/431886e3e545ab54a61d27030bd04f50323e8542605c3b8f7572cf161e655e8ef90ca0a3a5346a67ec497853349949382419d2a65dc87e66c911719be2db563d",
+      "blobPath": "v11/files/01/01f4940767775090fc7a0f01950880d90daaa8ca560d650167e5a6719eaff6ad9419a70d8a091084b0170cc4e97b6018c88b7ce62c30c4683989c43cb4ad7753",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-t2linux.txt"
     },
     {
@@ -1660,9 +1672,9 @@
       "filename": "t2linux-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
       "executable": false,
-      "sha512": "c417e7c8d3e49143d4112b699a89abccdbbbe18b8a111c8649b3d906ee7ab49586314939f2b1d6da72ff557ec423f7debb3e6ea6536436a18b3aa5a2018b1e8a",
-      "size": 5178045,
-      "blobPath": "v11/files/c4/c417e7c8d3e49143d4112b699a89abccdbbbe18b8a111c8649b3d906ee7ab49586314939f2b1d6da72ff557ec423f7debb3e6ea6536436a18b3aa5a2018b1e8a",
+      "sha512": "d712d5d622fea0588161e305bd99424d0085a97c26f9c58fb830197e26c8ff419e303e8dbbfc2218cb5d418870020b1b4e4e5fb4a1a69cc800f51f6d8e4d471b",
+      "size": 5177523,
+      "blobPath": "v11/files/d7/d712d5d622fea0588161e305bd99424d0085a97c26f9c58fb830197e26c8ff419e303e8dbbfc2218cb5d418870020b1b4e4e5fb4a1a69cc800f51f6d8e4d471b",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/t2linux-linux-amd64.oci.tar.gz"
     },
     {
@@ -3212,6 +3224,210 @@
       "size": 5119,
       "blobPath": "v11/files/c6/c605ee46925bff28cf99b8966222276f89cb12684c6d2924f90eb5b234db46ecb597c6ec10fe1b41ccc47f2d484a31e9184395d8a61c1cf08bf8770b5352ad5b",
       "downloadUrl": "https://github.com/awesome-os/qt/releases/download/v0.2.0/v11-tree.json"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-linux-arm64-b8g-wasi.so",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-linux-arm64-b8g-wasi.so",
+      "target": "linux-arm64",
+      "executable": true,
+      "sha512": "ef52b0099e9ee4fe5cf0e5fc2ac76944e0263303ff6c071b3924a31338481cc6e47c1e5c63da4957dd833e38b684faca544a6eab025abfbf14c81b5493bec27f",
+      "size": 72816,
+      "blobPath": "v11/files/ef/ef52b0099e9ee4fe5cf0e5fc2ac76944e0263303ff6c071b3924a31338481cc6e47c1e5c63da4957dd833e38b684faca544a6eab025abfbf14c81b5493bec27f-exec",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-linux-arm64-b8g-wasi.so"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-linux-arm64-b8g-web-slab.so",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-linux-arm64-b8g-web-slab.so",
+      "target": "linux-arm64",
+      "executable": true,
+      "sha512": "9333649954e8e3e7d23981241166018205637fc04033088d1576a53f04fbcf6e3550a3fed126f2a789aa2b42edd07b9ad8cd143d8a69acc5bf99140b832513a6",
+      "size": 70136,
+      "blobPath": "v11/files/93/9333649954e8e3e7d23981241166018205637fc04033088d1576a53f04fbcf6e3550a3fed126f2a789aa2b42edd07b9ad8cd143d8a69acc5bf99140b832513a6-exec",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-linux-arm64-b8g-web-slab.so"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-linux-x64-b8g-wasi.so",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-linux-x64-b8g-wasi.so",
+      "target": "linux-x64",
+      "executable": true,
+      "sha512": "5a967230d9d218efb28616d9a34f7f86f08899adaeb00ac24a4a20fd0002072608c2d5185f038840cb49e0346437ccf6019979a44fd0922fc813e453c5f35409",
+      "size": 26344,
+      "blobPath": "v11/files/5a/5a967230d9d218efb28616d9a34f7f86f08899adaeb00ac24a4a20fd0002072608c2d5185f038840cb49e0346437ccf6019979a44fd0922fc813e453c5f35409-exec",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-linux-x64-b8g-wasi.so"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-linux-x64-b8g-web-slab.so",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-linux-x64-b8g-web-slab.so",
+      "target": "linux-x64",
+      "executable": true,
+      "sha512": "7a0642b10ee3fd2f49cc09aeb9ad1127d1891c04009519481618f2c2e42bef2ad9ef49046b7b4d8ea8bee8ca64495388987dcb6dc185067186465b00052a143c",
+      "size": 15688,
+      "blobPath": "v11/files/7a/7a0642b10ee3fd2f49cc09aeb9ad1127d1891c04009519481618f2c2e42bef2ad9ef49046b7b4d8ea8bee8ca64495388987dcb6dc185067186465b00052a143c-exec",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-linux-x64-b8g-web-slab.so"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-macos-arm64-b8g-wasi.dylib",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-macos-arm64-b8g-wasi.dylib",
+      "target": "macos-arm64",
+      "executable": true,
+      "sha512": "0718ff44d04686ade0f5bba9fa5c2c857ceafa7a23da8f134f5c573f83926ffcb177f0959cfdb4608d7da9a21f615131ec726903e45efb5f3a814a5117509b87",
+      "size": 52720,
+      "blobPath": "v11/files/07/0718ff44d04686ade0f5bba9fa5c2c857ceafa7a23da8f134f5c573f83926ffcb177f0959cfdb4608d7da9a21f615131ec726903e45efb5f3a814a5117509b87-exec",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-macos-arm64-b8g-wasi.dylib"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-macos-arm64-b8g-web-slab.dylib",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-macos-arm64-b8g-web-slab.dylib",
+      "target": "macos-arm64",
+      "executable": true,
+      "sha512": "f3e085ca75d5f320e9f855199cf40ef49184d41e5283481375f2a8f0c36f1868fa7f8bf04463bfd7b6a7776fe65d6978a1c184b7b30373dc23c53105ab902235",
+      "size": 33568,
+      "blobPath": "v11/files/f3/f3e085ca75d5f320e9f855199cf40ef49184d41e5283481375f2a8f0c36f1868fa7f8bf04463bfd7b6a7776fe65d6978a1c184b7b30373dc23c53105ab902235-exec",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-macos-arm64-b8g-web-slab.dylib"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-symbol-graph-symbol-graph.json",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-symbol-graph-symbol-graph.json",
+      "target": "any",
+      "executable": false,
+      "sha512": "12a3d54aba25c51b0f19c664a60d870a9c0b47c90866e93bbfb2fb5bb10f7e0d1f42d182120bac78f9eeed8158a38a43525ef1ee8ebbc2f0f46d7d145d8933b9",
+      "size": 157464,
+      "blobPath": "v11/files/12/12a3d54aba25c51b0f19c664a60d870a9c0b47c90866e93bbfb2fb5bb10f7e0d1f42d182120bac78f9eeed8158a38a43525ef1ee8ebbc2f0f46d7d145d8933b9",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-symbol-graph-symbol-graph.json"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-wasm32-b8g-b8g-kernel.o",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-wasm32-b8g-b8g-kernel.o",
+      "target": "wasm32-wasi",
+      "executable": false,
+      "sha512": "41229292775ab85f5fa5a53e43bbc7908e285c8e735fc2cd1ef8ede58e13672231f8e763cdea1515d496f6d2efe2b99d68897038c5d94bece825f4c582a557a4",
+      "size": 7700,
+      "blobPath": "v11/files/41/41229292775ab85f5fa5a53e43bbc7908e285c8e735fc2cd1ef8ede58e13672231f8e763cdea1515d496f6d2efe2b99d68897038c5d94bece825f4c582a557a4",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-wasm32-b8g-b8g-kernel.o"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-wasm32-b8g-b8g-si.o",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-wasm32-b8g-b8g-si.o",
+      "target": "wasm32-wasi",
+      "executable": false,
+      "sha512": "62a03a63ece17f683a4b0bf8f0e6f68c2f7be1194bfb480413f13836eb82681021c140b27f2f134cf633e23f12dd1f66e4460fd8231a63f4373114d43cda71e4",
+      "size": 2888,
+      "blobPath": "v11/files/62/62a03a63ece17f683a4b0bf8f0e6f68c2f7be1194bfb480413f13836eb82681021c140b27f2f134cf633e23f12dd1f66e4460fd8231a63f4373114d43cda71e4",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-wasm32-b8g-b8g-si.o"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-win64-b8g-wasi.dll",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-win64-b8g-wasi.dll",
+      "target": "win64",
+      "executable": true,
+      "sha512": "b7a7c286bb7e65aaffa0757de6077fd7180baebe5e81a8981ee25276e85d480d444e2ca72ae57e9f445689fd627d71e09fdc5fc57f471221972ec880286af00e",
+      "size": 114688,
+      "blobPath": "v11/files/b7/b7a7c286bb7e65aaffa0757de6077fd7180baebe5e81a8981ee25276e85d480d444e2ca72ae57e9f445689fd627d71e09fdc5fc57f471221972ec880286af00e-exec",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-win64-b8g-wasi.dll"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-win64-b8g-wasi.exp",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-win64-b8g-wasi.exp",
+      "target": "win64",
+      "executable": false,
+      "sha512": "174794090e8affb7326d99c14088a1015eb21ab458f843c81fcb332049d0e0127d967b271b8002c86d7a21f5b2b7fa95d984f3df144d77be39362c4b36b2c8b5",
+      "size": 1027,
+      "blobPath": "v11/files/17/174794090e8affb7326d99c14088a1015eb21ab458f843c81fcb332049d0e0127d967b271b8002c86d7a21f5b2b7fa95d984f3df144d77be39362c4b36b2c8b5",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-win64-b8g-wasi.exp"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-win64-b8g-wasi.lib",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-win64-b8g-wasi.lib",
+      "target": "win64",
+      "executable": false,
+      "sha512": "3de96f19dacbf4f3badb0a155f0d60d3634194d77c0cd7a73b8e81ebcd68de50bbf01217d6dd8cbbe42d07bbe7e1c95f2af0c065d6c1a913efcfe23a73f98ba6",
+      "size": 2298,
+      "blobPath": "v11/files/3d/3de96f19dacbf4f3badb0a155f0d60d3634194d77c0cd7a73b8e81ebcd68de50bbf01217d6dd8cbbe42d07bbe7e1c95f2af0c065d6c1a913efcfe23a73f98ba6",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-win64-b8g-wasi.lib"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-win64-b8g-web-slab.dll",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-win64-b8g-web-slab.dll",
+      "target": "win64",
+      "executable": true,
+      "sha512": "105e2ed9fe012937190b38e87a316a660ddde5a08b27e62576a91521cd71d42e3818be592e942328e2535f085406b8d63087e629944b80e90d53fbbc37c41650",
+      "size": 107008,
+      "blobPath": "v11/files/10/105e2ed9fe012937190b38e87a316a660ddde5a08b27e62576a91521cd71d42e3818be592e942328e2535f085406b8d63087e629944b80e90d53fbbc37c41650-exec",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-win64-b8g-web-slab.dll"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-win64-b8g-web-slab.exp",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-win64-b8g-web-slab.exp",
+      "target": "win64",
+      "executable": false,
+      "sha512": "c725a9ebf79b8c4c94f531a62bddb005a3d34d2277c82dfb19da7d290b21fe75c4914919408b3a1ab4ae8be37fbbfe4fb2a3f02455a194f7da2b9b1e9b094151",
+      "size": 1035,
+      "blobPath": "v11/files/c7/c725a9ebf79b8c4c94f531a62bddb005a3d34d2277c82dfb19da7d290b21fe75c4914919408b3a1ab4ae8be37fbbfe4fb2a3f02455a194f7da2b9b1e9b094151",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-win64-b8g-web-slab.exp"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/b8g-win64-b8g-web-slab.lib",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "b8g-win64-b8g-web-slab.lib",
+      "target": "win64",
+      "executable": false,
+      "sha512": "a218d1d7502df6cb80e5189d1723abcbe0518d207d7797db3daf12220f0f241e922f548c4614046a4bc5cf5aab3bb6a46ded8c8235e8a4363593351f6b6c3d18",
+      "size": 2436,
+      "blobPath": "v11/files/a2/a218d1d7502df6cb80e5189d1723abcbe0518d207d7797db3daf12220f0f241e922f548c4614046a4bc5cf5aab3bb6a46ded8c8235e8a4363593351f6b6c3d18",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/b8g-win64-b8g-web-slab.lib"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/rolling-base.manifest.json",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "rolling-base.manifest.json",
+      "target": "any",
+      "executable": false,
+      "sha512": "9320093bcd607aa6ab51fb4e137b5919ebecbad74e54d60a8cca005bab7460db685793ee25b34d8a9af72382b0a57683fe48adeec61ea7cdf1b25cf32ffe7cc3",
+      "size": 4444,
+      "blobPath": "v11/files/93/9320093bcd607aa6ab51fb4e137b5919ebecbad74e54d60a8cca005bab7460db685793ee25b34d8a9af72382b0a57683fe48adeec61ea7cdf1b25cf32ffe7cc3",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/rolling-base.manifest.json"
+    },
+    {
+      "id": "awesome-os/repositorys@rolling-2026.12.02-5os/SHA256SUMS.txt",
+      "repo": "repositorys",
+      "tag": "rolling-2026.12.02-5os",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "executable": false,
+      "sha512": "828b5f1f430fe7c8b605611a91e1172eaad01fa7579016f98eb5e5162b2eb0ebe389cda656ca02bbc1498d752d36d1032bba093900e1e54fc6084824ec335a14",
+      "size": 1502,
+      "blobPath": "v11/files/82/828b5f1f430fe7c8b605611a91e1172eaad01fa7579016f98eb5e5162b2eb0ebe389cda656ca02bbc1498d752d36d1032bba093900e1e54fc6084824ec335a14",
+      "downloadUrl": "https://github.com/awesome-os/repositorys/releases/download/rolling-2026.12.02-5os/SHA256SUMS.txt"
     },
     {
       "id": "awesome-os/sectium-browser@v0.6.1-baseline/01-browser-split-shell.exe",
@@ -10598,8 +10814,8 @@
     "scheme": "ed25519-sha512-v1",
     "keyId": "awesomeos-root-v11",
     "publicKeyHex": "8706ca1108354453755a32bc0d450a697b084cb5fb18a9a1ed1f4a31eb82a081",
-    "payloadSha512": "67e11d6e340bef5fe16e45d35650b4364517d8bdff3a46957b1ef120277aba0d39689859450e4d961b94ef32a19f7ce438ade32615ff5b15a35e026d3c6bf68a",
-    "signatureHex": "7a663163dea7f734ef2a2c90747488bcd4f256f6047f6b905b56f8cf821bc4366759c51a250da90b687218d1a3ddb2bd53c18e6c4d9cd2ea84f343273a34ff0d",
-    "signedAt": "2026-12-01T08:15:20.696Z"
+    "payloadSha512": "8b5da609325b0f2988540f8a6581cce6fff76447f88af40bff1ea5e91414d5457301c0c31a1729fcd729589bffd314b092a324d2b8dc5e3514a07f264605d66c",
+    "signatureHex": "a8b086309bd70013e1afee4db08d7810f3f82c499cc2aa09f86f003c68baabf85e6be25bdce950d51da5baeb76386779882065b227212b3100aee000ca07750a",
+    "signedAt": "2026-12-02T09:53:50.123Z"
   }
 }

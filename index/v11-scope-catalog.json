@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-scope-catalog.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-01T08:15:20.921Z",
+  "generatedAt": "2026-12-02T09:53:50.336Z",
   "taxonomy": [
     "appliance",
     "device",
@@ -84,6 +84,7 @@
       "obs",
       "pnpm",
       "powershell",
+      "repositorys",
       "sectium-browser",
       "skia",
       "upstream-mirrors",
@@ -92,6 +93,7 @@
       "webui"
     ],
     "folder-structure": [
+      "awesome-oci",
       "awesome-os",
       "b8g-app-dedup",
       "b8g-ide",
@@ -131,6 +133,7 @@
       "wry"
     ],
     "local": [
+      "awesome-oci",
       "awesome-os",
       "b8g-app-dedup",
       "b8g-micro-moe",
@@ -185,6 +188,10 @@
     ]
   },
   "byRepo": {
+    "awesome-oci": [
+      "folder-structure",
+      "local"
+    ],
     "awesome-os": [
       "browser-app",
       "terminal-app",
@@ -381,6 +388,9 @@
       "browser-app",
       "folder-structure",
       "local"
+    ],
+    "repositorys": [
+      "terminal-app"
     ],
     "sectium-browser": [
       "monitor",
