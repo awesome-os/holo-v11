@@ -76,7 +76,7 @@
 | `dbus` | 4/24 | gnome-wayland, kde-plasma, hyprland-omarchy, vcpkg-top100 | `1.16.4` |
 | `expat` | 4/24 | chromium, firefox, vcpkg-top100, npm-top-native | `2.11.0 (ahead-of-chrome upstream max)` |
 | `fontconfig` | 4/24 | chromium, firefox, vcpkg-top100, npm-top-native | `2.17.1` |
-| `libdeflate` | 4/24 | bun, lo, rust-cargo, vcpkg-top100 | `1.26` |
+| `libdeflate` | 4/24 | bun, lo, rust-cargo, vcpkg-top100 | `1.27` |
 | `libtiff` | 4/24 | ladybird, vcpkg-top100, npm-top-native, pypi-top-wheels | `4.7.2` |
 | `liburing` | 4/24 | colibri, rust-cargo, vcpkg-top100, linux-kernel-boot | `2.15` |
 | `libxslt` | 4/24 | vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `1.1.45` |
@@ -100,7 +100,7 @@
 | `hiredis` | 2/24 | vcpkg-top100, ruby-top-native | `1.5.1` |
 | `libgit2` | 2/24 | php-top-native, ruby-top-native | `1.9.7` |
 | `librdkafka` | 2/24 | php-top-native, ruby-top-native | `2.16.0` |
-| `libsdl3` | 2/24 | ladybird, vcpkg-top100 | `3.4.20` |
+| `libsdl3` | 2/24 | ladybird, vcpkg-top100 | `3.4.22` |
 | `libsodium` | 2/24 | php-top-native, ruby-top-native | `1.0.22` |
 | `libusb` | 2/24 | vcpkg-top100, npm-top-native | `1.0.30` |
 | `libvips` | 2/24 | php-top-native, ruby-top-native | `8.19.0` |
@@ -116,5 +116,5 @@
 | `pixman` | 2/24 | firefox, vcpkg-top100 | `0.46.4` |
 | `qt6base` | 2/24 | kde-plasma, vcpkg-top100 | `6.12.1` |
 | `snappy` | 2/24 | vcpkg-top100, pypi-top-wheels | `1.3.1` |
-| `woff2` | 2/24 | ladybird, vcpkg-top100 | `1.0.2` |
+| `woff2` | 2/24 | ladybird, vcpkg-top100 | `1.0.3` |
 | `zeromq` | 2/24 | vcpkg-top100, pypi-top-wheels | `needs-pin` |
