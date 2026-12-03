@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-active-overrides.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-02T09:53:50.241Z",
+  "generatedAt": "2026-12-03T14:15:18.880Z",
   "adoptedRepos": [
     {
       "repo": "b8g-ide",
@@ -172,8 +172,9 @@
     "dockerimages",
     "libv8_monolith",
     "llama.cpp",
-    "sectium-browser"
+    "sectium-browser",
+    "win-omarchy"
   ],
   "adoptionCount": 23,
-  "legacyTarRepoCount": 7
+  "legacyTarRepoCount": 8
 }

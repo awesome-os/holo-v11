@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-scope-catalog.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-02T09:53:50.336Z",
+  "generatedAt": "2026-12-03T14:15:18.958Z",
   "taxonomy": [
     "appliance",
     "device",
@@ -57,6 +57,7 @@
       "wry"
     ],
     "terminal-app": [
+      "awesome-oci",
       "awesome-os",
       "b8g-production-rack",
       "blender",
@@ -93,7 +94,6 @@
       "webui"
     ],
     "folder-structure": [
-      "awesome-oci",
       "awesome-os",
       "b8g-app-dedup",
       "b8g-ide",
@@ -130,10 +130,10 @@
       "universal-git",
       "unreal-vscode",
       "upstream-mirrors",
+      "win-omarchy",
       "wry"
     ],
     "local": [
-      "awesome-oci",
       "awesome-os",
       "b8g-app-dedup",
       "b8g-micro-moe",
@@ -168,6 +168,7 @@
       "unreal-vscode",
       "upstream-mirrors",
       "uv",
+      "win-omarchy",
       "wry"
     ],
     "remote": [
@@ -189,8 +190,7 @@
   },
   "byRepo": {
     "awesome-oci": [
-      "folder-structure",
-      "local"
+      "terminal-app"
     ],
     "awesome-os": [
       "browser-app",
@@ -458,6 +458,10 @@
     ],
     "webui": [
       "terminal-app"
+    ],
+    "win-omarchy": [
+      "folder-structure",
+      "local"
     ],
     "wordpress-ecosystem": [
       "browser-app"
