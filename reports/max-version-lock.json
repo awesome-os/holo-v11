@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-12-01T22:25:32.534Z",
+  "generatedAt": "2026-12-03T03:35:49.414Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
@@ -161,8 +161,8 @@
       "name": "glslang",
       "v11Name": "glslang",
       "ladybirdVersion": "16.4.0#0",
-      "v11Version": "16.6.0",
-      "maxVersion": "16.6.0",
+      "v11Version": "16.7.0",
+      "maxVersion": "16.7.0",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",

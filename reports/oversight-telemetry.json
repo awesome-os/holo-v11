@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-02T09:53:58.615Z",
+  "generatedAt": "2026-12-03T05:42:48.304Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
@@ -13,10 +13,10 @@
     "standaloneDiskSavedMb": 15457
   },
   "chromiumCanary": {
-    "milestone": 160,
-    "version": "160.0.8195.8",
-    "branchPosition": 1758256,
-    "v8Hash": "fcc085b0cc9a"
+    "milestone": 161,
+    "version": "161.0.8197.0",
+    "branchPosition": 1760137,
+    "v8Hash": "4b42e815c41c"
   },
   "casGlobal": {
     "totalRepos": 64,
@@ -33,8 +33,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-01T23:17:49Z",
-      "url": "https://github.com/awesome-os/awesome-os/actions/runs/46768354631"
+      "updatedAt": "2026-12-03T04:26:23Z",
+      "url": "https://github.com/awesome-os/awesome-os/actions/runs/47035239309"
     },
     {
       "repo": "awesome-os/t2linux-baseline",
@@ -42,8 +42,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-01T23:41:02Z",
-      "url": "https://github.com/awesome-os/t2linux-baseline/actions/runs/46772018258"
+      "updatedAt": "2026-12-03T04:49:08Z",
+      "url": "https://github.com/awesome-os/t2linux-baseline/actions/runs/47037979465"
     },
     {
       "repo": "awesome-os/chromium-baseline",
@@ -56,12 +56,12 @@
     },
     {
       "repo": "awesome-os/agent-platform",
-      "workflowName": "Holo-E2E",
+      "workflowName": "Holo-CI",
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-11-27T17:18:40Z",
-      "url": "https://github.com/awesome-os/agent-platform/actions/runs/46040754001"
+      "updatedAt": "2026-12-03T01:58:27Z",
+      "url": "https://github.com/awesome-os/agent-platform/actions/runs/47015870922"
     },
     {
       "repo": "awesome-os/devtools",
@@ -83,12 +83,12 @@
     },
     {
       "repo": "awesome-os/holo-v11",
-      "workflowName": "Sync Global Holo v11 Registry",
+      "workflowName": "Update Awesome-OS v11 Ecosystem Reports",
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-02T09:51:26Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/46855206064"
+      "updatedAt": "2026-12-03T05:42:27Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/47044528960"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -110,12 +110,12 @@
     },
     {
       "repo": "awesome-os/dockerimages",
-      "workflowName": "Build, Smoke-Test & Publish 16 Modernized Stacks to GHCR",
+      "workflowName": "Build, Smoke-Test & Publish OCI Images to GHCR",
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-02T01:02:58Z",
-      "url": "https://github.com/awesome-os/dockerimages/actions/runs/46783518791"
+      "updatedAt": "2026-12-03T04:35:19Z",
+      "url": "https://github.com/awesome-os/dockerimages/actions/runs/47035594690"
     },
     {
       "repo": "awesome-os/installer",
@@ -169,9 +169,9 @@
       "repo": "openssl/openssl",
       "upstreamTag": "openssl-4.1.1",
       "upstreamVersion": "4.1.1",
-      "previousV11": "4.1.0",
+      "previousV11": "4.1.1",
       "currentV11": "4.1.1",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "mbedtls",
@@ -232,9 +232,9 @@
       "repo": "ebiggers/libdeflate",
       "upstreamTag": "v1.27",
       "upstreamVersion": "1.27",
-      "previousV11": "1.26",
+      "previousV11": "1.27",
       "currentV11": "1.27",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "libarchive",
@@ -250,9 +250,9 @@
       "repo": "microsoft/mimalloc",
       "upstreamTag": "v3.7.2",
       "upstreamVersion": "3.7.2",
-      "previousV11": "3.7.1",
+      "previousV11": "3.7.2",
       "currentV11": "3.7.2",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "liburing",
@@ -367,9 +367,9 @@
       "repo": "fastfloat/fast_float",
       "upstreamTag": "v9.0.0",
       "upstreamVersion": "9.0.0",
-      "previousV11": "8.4.0",
+      "previousV11": "9.0.0",
       "currentV11": "9.0.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "re2",
@@ -493,9 +493,9 @@
       "repo": "google/woff2",
       "upstreamTag": "v1.0.3",
       "upstreamVersion": "1.0.3",
-      "previousV11": "1.0.2",
+      "previousV11": "1.0.3",
       "currentV11": "1.0.3",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "vips",
@@ -527,20 +527,20 @@
     {
       "pkg": "glslang",
       "repo": "KhronosGroup/glslang",
-      "upstreamTag": "16.6.0",
-      "upstreamVersion": "16.6.0",
+      "upstreamTag": "16.7.0",
+      "upstreamVersion": "16.7.0",
       "previousV11": "16.6.0",
-      "currentV11": "16.6.0",
-      "bumped": false
+      "currentV11": "16.7.0",
+      "bumped": true
     },
     {
       "pkg": "libsdl3",
       "repo": "libsdl-org/SDL",
       "upstreamTag": "release-3.4.22",
       "upstreamVersion": "3.4.22",
-      "previousV11": "3.4.20",
+      "previousV11": "3.4.22",
       "currentV11": "3.4.22",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "libpng",
@@ -617,7 +617,7 @@
     {
       "pkg": "cutlass",
       "repo": "NVIDIA/cutlass",
-      "upstreamTag": "v4.9.0dev",
+      "upstreamTag": "v4.9.0",
       "upstreamVersion": "4.9.0",
       "previousV11": null,
       "currentV11": null,
@@ -985,12 +985,12 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-02T09:53:52.038Z",
+    "generatedAt": "2026-12-03T05:42:39.565Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
       "atMaxCount": 68,
-      "bumpedCount": 6,
+      "bumpedCount": 1,
       "aheadOfChromeCount": 21,
       "driftedLibs": [],
       "v11UniversePackages": 5078,
@@ -1107,11 +1107,11 @@
         "completedLatestRepos": 11,
         "totalSampledRuns": 120
       },
-      "p50DurationSec": 25,
-      "p95DurationSec": 212,
-      "overallPassRatePct": 95,
+      "p50DurationSec": 26,
+      "p95DurationSec": 297,
+      "overallPassRatePct": 97.5,
       "latestFleetPassRatePct": 100,
-      "apiRateRemaining": 4980,
+      "apiRateRemaining": 4986,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1119,32 +1119,32 @@
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Holo Upgrade — Continuous Ecosystem Pinning, Dedup & Telemetry Check",
-          "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/46768354631",
-          "latestUpdatedAt": "2026-12-01T23:17:49Z",
+          "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/47035239309",
+          "latestUpdatedAt": "2026-12-03T04:26:23Z",
           "sampleCount": 10,
           "completedCount": 10,
-          "passingCount": 6,
-          "failingCount": 4,
-          "passRatePct": 60,
-          "p50DurationSec": 18,
-          "p95DurationSec": 33,
-          "lastDurationSec": 9
+          "passingCount": 8,
+          "failingCount": 1,
+          "passRatePct": 80,
+          "p50DurationSec": 21,
+          "p95DurationSec": 189,
+          "lastDurationSec": 10
         },
         {
           "repo": "t2linux-baseline",
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Build v11 Package Universe (T2 SDE + v11 CAS)",
-          "latestUrl": "https://github.com/awesome-os/t2linux-baseline/actions/runs/46772018258",
-          "latestUpdatedAt": "2026-12-01T23:41:02Z",
+          "latestUrl": "https://github.com/awesome-os/t2linux-baseline/actions/runs/47037979465",
+          "latestUpdatedAt": "2026-12-03T04:49:08Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
           "failingCount": 0,
           "passRatePct": 100,
-          "p50DurationSec": 43,
+          "p50DurationSec": 39,
           "p95DurationSec": 148,
-          "lastDurationSec": 26
+          "lastDurationSec": 23
         },
         {
           "repo": "chromium-baseline",
@@ -1166,17 +1166,17 @@
           "repo": "agent-platform",
           "latestStatus": "completed",
           "latestConclusion": "success",
-          "latestWorkflow": "Holo-E2E",
-          "latestUrl": "https://github.com/awesome-os/agent-platform/actions/runs/46040754001",
-          "latestUpdatedAt": "2026-11-27T17:18:40Z",
+          "latestWorkflow": "Holo-CI",
+          "latestUrl": "https://github.com/awesome-os/agent-platform/actions/runs/47015870922",
+          "latestUpdatedAt": "2026-12-03T01:58:27Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
           "failingCount": 0,
           "passRatePct": 100,
-          "p50DurationSec": 25,
-          "p95DurationSec": 50,
-          "lastDurationSec": 25
+          "p50DurationSec": 26,
+          "p95DurationSec": 36,
+          "lastDurationSec": 24
         },
         {
           "repo": "devtools",
@@ -1214,17 +1214,17 @@
           "repo": "holo-v11",
           "latestStatus": "in_progress",
           "latestConclusion": "running",
-          "latestWorkflow": "Sync Global Holo v11 Registry",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/46855206064",
-          "latestUpdatedAt": "2026-12-02T09:51:26Z",
+          "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47044528960",
+          "latestUpdatedAt": "2026-12-03T05:42:27Z",
           "sampleCount": 10,
           "completedCount": 9,
-          "passingCount": 7,
-          "failingCount": 2,
-          "passRatePct": 77.8,
-          "p50DurationSec": 25,
-          "p95DurationSec": 108,
-          "lastDurationSec": 4
+          "passingCount": 8,
+          "failingCount": 1,
+          "passRatePct": 88.9,
+          "p50DurationSec": 33,
+          "p95DurationSec": 163,
+          "lastDurationSec": 3
         },
         {
           "repo": "maintenance-workflows",
@@ -1262,17 +1262,17 @@
           "repo": "dockerimages",
           "latestStatus": "completed",
           "latestConclusion": "success",
-          "latestWorkflow": "Build, Smoke-Test & Publish 16 Modernized Stacks to GHCR",
-          "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/46783518791",
-          "latestUpdatedAt": "2026-12-02T01:02:58Z",
+          "latestWorkflow": "Build, Smoke-Test & Publish OCI Images to GHCR",
+          "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/47035594690",
+          "latestUpdatedAt": "2026-12-03T04:35:19Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
           "failingCount": 0,
           "passRatePct": 100,
-          "p50DurationSec": 208,
+          "p50DurationSec": 212,
           "p95DurationSec": 375,
-          "lastDurationSec": 212
+          "lastDurationSec": 370
         },
         {
           "repo": "installer",

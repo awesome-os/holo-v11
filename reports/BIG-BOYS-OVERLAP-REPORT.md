@@ -58,7 +58,7 @@
 | `simdutf` | 7/24 | electron, nodejs, bun, ladybird, lo, vcpkg-top100, npm-top-native | `9.5.1` |
 | `cmake` | 6/24 | llama-cpp, vllm, rust-cargo, vcpkg-top100, pypi-top-wheels, gpu-compute-stack | `4.5.1` |
 | `dav1d` | 6/24 | chromium, firefox, electron, nwjs, ladybird, vcpkg-top100 | `1.5.5` |
-| `glslang` | 6/24 | ladybird, colibri, llama-cpp, hyprland-omarchy, vcpkg-top100, gpu-compute-stack | `16.6.0` |
+| `glslang` | 6/24 | ladybird, colibri, llama-cpp, hyprland-omarchy, vcpkg-top100, gpu-compute-stack | `16.7.0` |
 | `libavif` | 6/24 | chromium, electron, nwjs, ladybird, vcpkg-top100, npm-top-native | `1.4.2` |
 | `mimalloc` | 6/24 | bun, ladybird, colibri, llama-cpp, rust-cargo, vcpkg-top100 | `3.7.1 (ahead-of-chrome upstream max)` |
 | `ninja` | 6/24 | llama-cpp, vllm, rust-cargo, vcpkg-top100, pypi-top-wheels, gpu-compute-stack | `1.13.2` |

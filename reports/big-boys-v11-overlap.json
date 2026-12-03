@@ -698,7 +698,7 @@
         "vcpkg-top100",
         "gpu-compute-stack"
       ],
-      "v11MaxVersion": "16.6.0"
+      "v11MaxVersion": "16.7.0"
     },
     {
       "lib": "libavif",
