@@ -51,7 +51,7 @@
 | `libuv` | 10/24 | electron, nwjs, nodejs, deno, vllm, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `1.53.0 (awesome-os/libuv live upstream)` |
 | `ffmpeg` | 9/24 | chromium, firefox, electron, nwjs, ladybird, vllm, vcpkg-top100, npm-top-native, pypi-top-wheels | `9.1` |
 | `harfbuzz` | 9/24 | chromium, firefox, gnome-wayland, kde-plasma, hyprland-omarchy, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels | `15.2.0 (ahead-of-chrome upstream max)` |
-| `vulkan-headers` | 9/24 | chromium, electron, nwjs, ladybird, colibri, llama-cpp, hyprland-omarchy, vcpkg-top100, gpu-compute-stack | `1.4.369` |
+| `vulkan-headers` | 9/24 | chromium, electron, nwjs, ladybird, colibri, llama-cpp, hyprland-omarchy, vcpkg-top100, gpu-compute-stack | `1.4.370` |
 | `lz4` | 8/24 | lo, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels, linux-kernel-boot, php-top-native, ruby-top-native | `1.11.1` |
 | `v8` | 8/24 | chromium, electron, nwjs, nodejs, deno, lo, npm-top-native, ruby-top-native | `16.0.88+ (awesome-os/libv8_monolith / Chromium 160 Canary)` |
 | `freetype` | 7/24 | chromium, firefox, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `2.15.0` |
@@ -69,7 +69,7 @@
 | `libxml2` | 5/24 | chromium, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `2.15.4` |
 | `postgresql` | 5/24 | lo, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `19.0` |
 | `protobuf` | 5/24 | vllm, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels | `36.2` |
-| `simdjson` | 5/24 | electron, nodejs, ladybird, vcpkg-top100, npm-top-native | `5.3.0` |
+| `simdjson` | 5/24 | electron, nodejs, ladybird, vcpkg-top100, npm-top-native | `5.4.0` |
 | `skia` | 5/24 | chromium, electron, nwjs, ladybird, dotnet-11 | `148` |
 | `xz` | 5/24 | rust-cargo, vcpkg-top100, pypi-top-wheels, linux-kernel-boot, php-top-native | `5.8.4` |
 | `ada` | 4/24 | nodejs, lo, vcpkg-top100, npm-top-native | `4.1.1 (ahead-of-chrome upstream max)` |
@@ -81,7 +81,7 @@
 | `liburing` | 4/24 | colibri, rust-cargo, vcpkg-top100, linux-kernel-boot | `2.15` |
 | `libxslt` | 4/24 | vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `1.1.45` |
 | `libyaml` | 4/24 | vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `0.2.6` |
-| `llhttp` | 4/24 | nodejs, vcpkg-top100, npm-top-native, ruby-top-native | `9.4.4` |
+| `llhttp` | 4/24 | nodejs, vcpkg-top100, npm-top-native, ruby-top-native | `9.5.0` |
 | `openblas` | 4/24 | llama-cpp, vcpkg-top100, pypi-top-wheels, gpu-compute-stack | `0.3.34` |
 | `pipewire` | 4/24 | gnome-wayland, kde-plasma, hyprland-omarchy, vcpkg-top100 | `1.6.11` |
 | `wayland` | 4/24 | gnome-wayland, kde-plasma, hyprland-omarchy, vcpkg-top100 | `1.26.0` |

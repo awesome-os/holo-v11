@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-12-03T03:35:49.414Z",
+  "generatedAt": "2026-12-04T05:04:37.013Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
@@ -431,8 +431,8 @@
       "name": "simdjson",
       "v11Name": "simdjson",
       "ladybirdVersion": "5.1.1#0",
-      "v11Version": "5.3.0",
-      "maxVersion": "5.3.0",
+      "v11Version": "5.4.0",
+      "maxVersion": "5.4.0",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
@@ -526,8 +526,8 @@
       "name": "vulkan-headers",
       "v11Name": "vulkan-headers",
       "ladybirdVersion": "1.4.363.0#0",
-      "v11Version": "1.4.369",
-      "maxVersion": "1.4.369",
+      "v11Version": "1.4.370",
+      "maxVersion": "1.4.370",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",

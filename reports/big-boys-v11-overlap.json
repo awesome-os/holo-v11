@@ -601,7 +601,7 @@
         "vcpkg-top100",
         "gpu-compute-stack"
       ],
-      "v11MaxVersion": "1.4.369"
+      "v11MaxVersion": "1.4.370"
     },
     {
       "lib": "lz4",
@@ -835,7 +835,7 @@
         "vcpkg-top100",
         "npm-top-native"
       ],
-      "v11MaxVersion": "5.3.0"
+      "v11MaxVersion": "5.4.0"
     },
     {
       "lib": "skia",
@@ -969,7 +969,7 @@
         "npm-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "9.4.4"
+      "v11MaxVersion": "9.5.0"
     },
     {
       "lib": "openblas",
