@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-04T06:25:41.260Z",
+  "generatedAt": "2026-12-04T09:27:51.051Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
@@ -14,27 +14,27 @@
   },
   "chromiumCanary": {
     "milestone": 161,
-    "version": "161.0.8199.2",
-    "branchPosition": 1761425,
-    "v8Hash": "0fe618cff17c"
+    "version": "161.0.8200.0",
+    "branchPosition": 1762180,
+    "v8Hash": "fba9896528b6"
   },
   "casGlobal": {
     "totalRepos": 65,
     "totalAssets": 902,
     "uniqueBlobs": 889,
     "totalMb": 2424.7,
-    "warmedAt": "2026-12-03T14:15:18.771Z",
+    "warmedAt": "2026-12-04T09:27:41.101Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
     {
       "repo": "awesome-os/awesome-os",
-      "workflowName": "Holo Upgrade — Continuous Ecosystem Pinning, Dedup & Telemetry Check",
+      "workflowName": "Holo-E2E",
       "status": "completed",
       "conclusion": "success",
-      "branch": "main",
-      "updatedAt": "2026-12-04T05:38:49Z",
-      "url": "https://github.com/awesome-os/awesome-os/actions/runs/47275375352"
+      "branch": "dependabot/github_actions/github/codeql-action-4",
+      "updatedAt": "2026-12-04T09:25:22Z",
+      "url": "https://github.com/awesome-os/awesome-os/actions/runs/47306257955"
     },
     {
       "repo": "awesome-os/t2linux-baseline",
@@ -83,12 +83,12 @@
     },
     {
       "repo": "awesome-os/holo-v11",
-      "workflowName": "Update Awesome-OS v11 Ecosystem Reports",
+      "workflowName": "Sync Global Holo v11 Registry",
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-04T06:25:27Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/47281197762"
+      "updatedAt": "2026-12-04T09:25:31Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/47306382139"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -123,8 +123,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-03T06:14:19Z",
-      "url": "https://github.com/awesome-os/installer/actions/runs/47048443988"
+      "updatedAt": "2026-12-04T07:30:48Z",
+      "url": "https://github.com/awesome-os/installer/actions/runs/47289729318"
     },
     {
       "repo": "awesome-os/deployment",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-04T06:25:34.181Z",
+    "generatedAt": "2026-12-04T09:27:43.045Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1084,7 +1084,7 @@
         "compiledBinaries": 527,
         "shardReceipts": 55
       },
-      "casForwardHash": "0f0913292d5cb3bd1a5f79d12629c945111b1e4da4bcd2446164bd11e5c021c043f3c72d0079c0ff51bc3638cad5389ab77f7576d1f41cdb3230966db5430cd7"
+      "casForwardHash": "366125441f1200aa14ff3e53573075d96027cd931f8869fdf1de831d07c7ea24b682309950a6ebb73472056f9dcb6a7f5fe27198d3bf891150d3c0832a8690d3"
     },
     "dedup": {
       "totalAssets": 902,
@@ -1111,24 +1111,24 @@
       "p95DurationSec": 314,
       "overallPassRatePct": 95.8,
       "latestFleetPassRatePct": 90.9,
-      "apiRateRemaining": 4987,
+      "apiRateRemaining": 4980,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
           "repo": "awesome-os",
           "latestStatus": "completed",
           "latestConclusion": "success",
-          "latestWorkflow": "Holo Upgrade — Continuous Ecosystem Pinning, Dedup & Telemetry Check",
-          "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/47275375352",
-          "latestUpdatedAt": "2026-12-04T05:38:49Z",
+          "latestWorkflow": "Holo-E2E",
+          "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/47306257955",
+          "latestUpdatedAt": "2026-12-04T09:25:22Z",
           "sampleCount": 10,
           "completedCount": 10,
-          "passingCount": 7,
+          "passingCount": 8,
           "failingCount": 2,
-          "passRatePct": 70,
+          "passRatePct": 80,
           "p50DurationSec": 21,
-          "p95DurationSec": 189,
-          "lastDurationSec": 12
+          "p95DurationSec": 185,
+          "lastDurationSec": 41
         },
         {
           "repo": "t2linux-baseline",
@@ -1214,15 +1214,15 @@
           "repo": "holo-v11",
           "latestStatus": "in_progress",
           "latestConclusion": "running",
-          "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47281197762",
-          "latestUpdatedAt": "2026-12-04T06:25:27Z",
+          "latestWorkflow": "Sync Global Holo v11 Registry",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47306382139",
+          "latestUpdatedAt": "2026-12-04T09:25:31Z",
           "sampleCount": 10,
           "completedCount": 9,
-          "passingCount": 8,
-          "failingCount": 1,
-          "passRatePct": 88.9,
-          "p50DurationSec": 33,
+          "passingCount": 7,
+          "failingCount": 2,
+          "passRatePct": 77.8,
+          "p50DurationSec": 29,
           "p95DurationSec": 123,
           "lastDurationSec": 3
         },
@@ -1279,16 +1279,16 @@
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Clean-Box Stranger E2E",
-          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/47048443988",
-          "latestUpdatedAt": "2026-12-03T06:14:19Z",
+          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/47289729318",
+          "latestUpdatedAt": "2026-12-04T07:30:48Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
           "failingCount": 0,
           "passRatePct": 100,
-          "p50DurationSec": 23,
+          "p50DurationSec": 24,
           "p95DurationSec": 30,
-          "lastDurationSec": 30
+          "lastDurationSec": 29
         },
         {
           "repo": "deployment",
