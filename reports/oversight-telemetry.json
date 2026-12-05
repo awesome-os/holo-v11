@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-05T14:46:08.532Z",
+  "generatedAt": "2026-12-05T14:59:09.083Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
@@ -22,8 +22,8 @@
     "totalRepos": 65,
     "totalAssets": 902,
     "uniqueBlobs": 889,
-    "totalMb": 2424.7,
-    "warmedAt": "2026-12-05T05:26:39.906Z",
+    "totalMb": 2424.9,
+    "warmedAt": "2026-12-05T14:58:56.846Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
@@ -83,12 +83,12 @@
     },
     {
       "repo": "awesome-os/holo-v11",
-      "workflowName": "Update Awesome-OS v11 Ecosystem Reports",
+      "workflowName": "Sync Global Holo v11 Registry",
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-05T14:45:52Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/47532351889"
+      "updatedAt": "2026-12-05T14:56:52Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/47533352328"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-05T14:46:00.220Z",
+    "generatedAt": "2026-12-05T14:58:58.690Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1084,14 +1084,14 @@
         "compiledBinaries": 527,
         "shardReceipts": 55
       },
-      "casForwardHash": "366125441f1200aa14ff3e53573075d96027cd931f8869fdf1de831d07c7ea24b682309950a6ebb73472056f9dcb6a7f5fe27198d3bf891150d3c0832a8690d3"
+      "casForwardHash": "ede1e5c4a1b3b3d2ce62dc2b99923fdbf3279e9d0ea5af929ad6411a86f897c71bf87074621262db783382e8213ca7aae1b8ce1e26e5d797a146024d3fbe072c"
     },
     "dedup": {
       "totalAssets": 902,
       "uniqueSha512Blobs": 889,
       "dedupedBlobs": 13,
-      "rawTotalMb": 2424.74,
-      "uniqueTotalMb": 2350.6,
+      "rawTotalMb": 2424.89,
+      "uniqueTotalMb": 2350.75,
       "savedMb": 74.14,
       "dedupRatioPct": 3.06,
       "dupV8Bytes": 0,
@@ -1111,7 +1111,7 @@
       "p95DurationSec": 314,
       "overallPassRatePct": 95,
       "latestFleetPassRatePct": 90.9,
-      "apiRateRemaining": 4986,
+      "apiRateRemaining": 4943,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1214,15 +1214,15 @@
           "repo": "holo-v11",
           "latestStatus": "in_progress",
           "latestConclusion": "running",
-          "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47532351889",
-          "latestUpdatedAt": "2026-12-05T14:45:52Z",
+          "latestWorkflow": "Sync Global Holo v11 Registry",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47533352328",
+          "latestUpdatedAt": "2026-12-05T14:56:52Z",
           "sampleCount": 10,
           "completedCount": 9,
           "passingCount": 7,
           "failingCount": 2,
           "passRatePct": 77.8,
-          "p50DurationSec": 31,
+          "p50DurationSec": 30,
           "p95DurationSec": 171,
           "lastDurationSec": 3
         },
