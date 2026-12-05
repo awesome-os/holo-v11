@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-04T20:10:09.370Z",
+  "generatedAt": "2026-12-05T05:26:41.603Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -122,11 +122,11 @@
       "completedLatestRepos": 11,
       "totalSampledRuns": 120
     },
-    "p50DurationSec": 27,
+    "p50DurationSec": 28,
     "p95DurationSec": 256,
     "overallPassRatePct": 95.8,
     "latestFleetPassRatePct": 90.9,
-    "apiRateRemaining": 4981,
+    "apiRateRemaining": 4982,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -197,17 +197,17 @@
         "repo": "devtools",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "github_actions in /. - Update #1735499803",
-        "latestUrl": "https://github.com/awesome-os/devtools/actions/runs/46078435138",
-        "latestUpdatedAt": "2026-11-27T22:44:54Z",
+        "latestWorkflow": "github_actions in /. - Update #1757451670",
+        "latestUrl": "https://github.com/awesome-os/devtools/actions/runs/47440725347",
+        "latestUpdatedAt": "2026-12-04T22:44:17Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
         "failingCount": 0,
         "passRatePct": 100,
         "p50DurationSec": 19,
-        "p95DurationSec": 50,
-        "lastDurationSec": 33
+        "p95DurationSec": 47,
+        "lastDurationSec": 32
       },
       {
         "repo": "wordpress-ecosystem",
@@ -230,15 +230,15 @@
         "latestStatus": "in_progress",
         "latestConclusion": "running",
         "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47415442196",
-        "latestUpdatedAt": "2026-12-04T20:08:06Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47483635704",
+        "latestUpdatedAt": "2026-12-05T05:24:07Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 7,
         "failingCount": 2,
         "passRatePct": 77.8,
-        "p50DurationSec": 32,
-        "p95DurationSec": 148,
+        "p50DurationSec": 31,
+        "p95DurationSec": 141,
         "lastDurationSec": 3
       },
       {
@@ -261,9 +261,9 @@
         "repo": "upstream-mirrors",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "Holo 5-OS Tier-6 Shards — Runtime Libraries, Tools & GPU/NPU ABI Probes",
-        "latestUrl": "https://github.com/awesome-os/upstream-mirrors/actions/runs/46298619948",
-        "latestUpdatedAt": "2026-11-29T19:05:49Z",
+        "latestWorkflow": "github_actions in /. - Update #1757431626",
+        "latestUrl": "https://github.com/awesome-os/upstream-mirrors/actions/runs/47439259442",
+        "latestUpdatedAt": "2026-12-04T22:34:36Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
@@ -271,7 +271,7 @@
         "passRatePct": 100,
         "p50DurationSec": 89,
         "p95DurationSec": 314,
-        "lastDurationSec": 186
+        "lastDurationSec": 48
       },
       {
         "repo": "dockerimages",
@@ -293,17 +293,17 @@
         "repo": "installer",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/47289729318",
-        "latestUpdatedAt": "2026-12-04T07:30:48Z",
+        "latestWorkflow": "github_actions in /. - Update #1757563106",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/47449001830",
+        "latestUpdatedAt": "2026-12-04T23:44:07Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
         "failingCount": 0,
         "passRatePct": 100,
-        "p50DurationSec": 24,
-        "p95DurationSec": 30,
-        "lastDurationSec": 29
+        "p50DurationSec": 25,
+        "p95DurationSec": 38,
+        "lastDurationSec": 38
       },
       {
         "repo": "deployment",
