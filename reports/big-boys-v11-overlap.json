@@ -372,7 +372,7 @@
         "npm-top-native",
         "gpu-compute-stack"
       ],
-      "v11MaxVersion": "1.4.369"
+      "v11MaxVersion": "1.4.370"
     },
     {
       "lib": "brotli",
@@ -518,7 +518,7 @@
         "php-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "3.8.2"
+      "v11MaxVersion": "3.8.3"
     },
     {
       "lib": "nghttp2",

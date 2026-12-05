@@ -39,14 +39,14 @@
 | `openssl` | 23/24 | chromium, electron, nwjs, nodejs, deno, bun, ladybird, lo, colibri, llama-cpp, vllm, gnome-wayland, kde-plasma, hyprland-omarchy, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, gpu-compute-stack, linux-kernel-boot, php-top-native, ruby-top-native | `4.1.0 (ahead-of-chrome upstream max)` |
 | `zstd` | 22/24 | chromium, firefox, electron, nwjs, nodejs, deno, bun, colibri, llama-cpp, vllm, gnome-wayland, kde-plasma, hyprland-omarchy, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, gpu-compute-stack, linux-kernel-boot, php-top-native, ruby-top-native | `1.6.0 (ahead-of-chrome upstream max)` |
 | `sqlite` | 20/24 | chromium, firefox, electron, nwjs, nodejs, deno, bun, ladybird, lo, colibri, vllm, gnome-wayland, kde-plasma, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native, ruby-top-native | `3.54.1` |
-| `vulkan-loader` | 16/24 | chromium, firefox, electron, nwjs, deno, ladybird, colibri, llama-cpp, gnome-wayland, kde-plasma, hyprland-omarchy, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, gpu-compute-stack | `1.4.369` |
+| `vulkan-loader` | 16/24 | chromium, firefox, electron, nwjs, deno, ladybird, colibri, llama-cpp, gnome-wayland, kde-plasma, hyprland-omarchy, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, gpu-compute-stack | `1.4.370` |
 | `brotli` | 15/24 | chromium, firefox, electron, nwjs, nodejs, deno, bun, ladybird, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native, ruby-top-native | `1.2.1` |
 | `icu4c` | 15/24 | chromium, firefox, electron, nwjs, nodejs, deno, bun, ladybird, gnome-wayland, kde-plasma, dotnet-11, vcpkg-top100, npm-top-native, php-top-native, ruby-top-native | `79.1` |
 | `libjpeg-turbo` | 15/24 | chromium, firefox, electron, nwjs, ladybird, vllm, gnome-wayland, kde-plasma, hyprland-omarchy, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `3.2.1` |
 | `libpng` | 15/24 | chromium, firefox, electron, nwjs, ladybird, vllm, gnome-wayland, kde-plasma, hyprland-omarchy, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `1.6.59` |
 | `curl` | 13/24 | chromium, ladybird, lo, colibri, llama-cpp, vllm, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native, ruby-top-native | `8.23.0` |
 | `libwebp` | 13/24 | chromium, firefox, electron, nwjs, ladybird, vllm, gnome-wayland, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `1.6.0` |
-| `libffi` | 11/24 | firefox, deno, lo, vllm, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native, ruby-top-native | `3.8.2` |
+| `libffi` | 11/24 | firefox, deno, lo, vllm, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native, ruby-top-native | `3.8.3` |
 | `nghttp2` | 11/24 | chromium, electron, nwjs, nodejs, bun, ladybird, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels | `1.71.0` |
 | `libuv` | 10/24 | electron, nwjs, nodejs, deno, vllm, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `1.53.0 (awesome-os/libuv live upstream)` |
 | `ffmpeg` | 9/24 | chromium, firefox, electron, nwjs, ladybird, vllm, vcpkg-top100, npm-top-native, pypi-top-wheels | `9.1` |
