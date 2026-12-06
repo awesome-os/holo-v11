@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-05T23:41:11.754Z",
+  "generatedAt": "2026-12-06T05:02:06.085Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
@@ -23,7 +23,7 @@
     "totalAssets": 902,
     "uniqueBlobs": 889,
     "totalMb": 2424.9,
-    "warmedAt": "2026-12-05T23:41:01.798Z",
+    "warmedAt": "2026-12-06T05:01:55.777Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
@@ -87,8 +87,8 @@
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-05T23:39:06Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/47583555594"
+      "updatedAt": "2026-12-06T04:59:33Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/47610840558"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -123,8 +123,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-05T15:28:28Z",
-      "url": "https://github.com/awesome-os/installer/actions/runs/47536365209"
+      "updatedAt": "2026-12-05T23:50:50Z",
+      "url": "https://github.com/awesome-os/installer/actions/runs/47584546340"
     },
     {
       "repo": "awesome-os/deployment",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-05T23:41:03.427Z",
+    "generatedAt": "2026-12-06T05:01:58.198Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1215,15 +1215,15 @@
           "latestStatus": "in_progress",
           "latestConclusion": "running",
           "latestWorkflow": "Sync Global Holo v11 Registry",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47583555594",
-          "latestUpdatedAt": "2026-12-05T23:39:06Z",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47610840558",
+          "latestUpdatedAt": "2026-12-06T04:59:33Z",
           "sampleCount": 10,
           "completedCount": 9,
           "passingCount": 7,
           "failingCount": 2,
           "passRatePct": 77.8,
-          "p50DurationSec": 31,
-          "p95DurationSec": 145,
+          "p50DurationSec": 29,
+          "p95DurationSec": 134,
           "lastDurationSec": 3
         },
         {
@@ -1279,8 +1279,8 @@
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Clean-Box Stranger E2E",
-          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/47536365209",
-          "latestUpdatedAt": "2026-12-05T15:28:28Z",
+          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/47584546340",
+          "latestUpdatedAt": "2026-12-05T23:50:50Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
@@ -1288,7 +1288,7 @@
           "passRatePct": 100,
           "p50DurationSec": 24,
           "p95DurationSec": 38,
-          "lastDurationSec": 21
+          "lastDurationSec": 26
         },
         {
           "repo": "deployment",

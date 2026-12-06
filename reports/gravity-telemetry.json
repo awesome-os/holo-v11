@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-05T23:41:03.427Z",
+  "generatedAt": "2026-12-06T05:01:58.198Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -230,15 +230,15 @@
         "latestStatus": "in_progress",
         "latestConclusion": "running",
         "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47583555594",
-        "latestUpdatedAt": "2026-12-05T23:39:06Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47610840558",
+        "latestUpdatedAt": "2026-12-06T04:59:33Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 7,
         "failingCount": 2,
         "passRatePct": 77.8,
-        "p50DurationSec": 31,
-        "p95DurationSec": 145,
+        "p50DurationSec": 29,
+        "p95DurationSec": 134,
         "lastDurationSec": 3
       },
       {
@@ -294,8 +294,8 @@
         "latestStatus": "completed",
         "latestConclusion": "success",
         "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/47536365209",
-        "latestUpdatedAt": "2026-12-05T15:28:28Z",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/47584546340",
+        "latestUpdatedAt": "2026-12-05T23:50:50Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
@@ -303,7 +303,7 @@
         "passRatePct": 100,
         "p50DurationSec": 24,
         "p95DurationSec": 38,
-        "lastDurationSec": 21
+        "lastDurationSec": 26
       },
       {
         "repo": "deployment",
