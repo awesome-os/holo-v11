@@ -69,7 +69,7 @@
 | `libxml2` | 5/24 | chromium, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `2.15.4` |
 | `postgresql` | 5/24 | lo, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `19.0` |
 | `protobuf` | 5/24 | vllm, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels | `36.2` |
-| `simdjson` | 5/24 | electron, nodejs, ladybird, vcpkg-top100, npm-top-native | `5.4.0` |
+| `simdjson` | 5/24 | electron, nodejs, ladybird, vcpkg-top100, npm-top-native | `5.4.1` |
 | `skia` | 5/24 | chromium, electron, nwjs, ladybird, dotnet-11 | `148` |
 | `xz` | 5/24 | rust-cargo, vcpkg-top100, pypi-top-wheels, linux-kernel-boot, php-top-native | `5.8.4` |
 | `ada` | 4/24 | nodejs, lo, vcpkg-top100, npm-top-native | `4.1.1 (ahead-of-chrome upstream max)` |
