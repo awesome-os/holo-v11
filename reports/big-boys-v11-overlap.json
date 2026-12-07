@@ -349,7 +349,7 @@
         "php-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "3.54.1"
+      "v11MaxVersion": "3.55.0"
     },
     {
       "lib": "vulkan-loader",

@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-12-06T13:06:17.122Z",
+  "generatedAt": "2026-12-07T14:56:06.846Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
@@ -12,9 +12,9 @@
     "totalLadybirdDeps": 49,
     "coveredInV11": 34,
     "overlapPercent": 69.39,
-    "raisedFromV11": 21,
+    "raisedFromV11": 22,
     "raisedFromLadybird": 0,
-    "equalAtMax": 13,
+    "equalAtMax": 12,
     "ladybirdCustomPins": 15
   },
   "libraries": [
@@ -478,9 +478,9 @@
       "name": "sqlite3",
       "v11Name": "sqlite",
       "ladybirdVersion": "3.54.1#0",
-      "v11Version": "3.54.1",
-      "maxVersion": "3.54.1",
-      "winner": "equal",
+      "v11Version": "3.55.0",
+      "maxVersion": "3.55.0",
+      "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
         "ladybird"
