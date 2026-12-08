@@ -763,7 +763,7 @@
         "pypi-top-wheels",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "2025-11-05"
+      "v11MaxVersion": "2026-12-08"
     },
     {
       "lib": "bzip2",

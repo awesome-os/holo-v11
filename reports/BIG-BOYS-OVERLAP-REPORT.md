@@ -63,7 +63,7 @@
 | `mimalloc` | 6/24 | bun, ladybird, colibri, llama-cpp, rust-cargo, vcpkg-top100 | `3.7.1 (ahead-of-chrome upstream max)` |
 | `ninja` | 6/24 | llama-cpp, vllm, rust-cargo, vcpkg-top100, pypi-top-wheels, gpu-compute-stack | `1.13.2` |
 | `python` | 6/24 | lo, colibri, llama-cpp, vllm, vcpkg-top100, pypi-top-wheels | `3.14.8` |
-| `re2` | 6/24 | chromium, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels, ruby-top-native | `2025-11-05` |
+| `re2` | 6/24 | chromium, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels, ruby-top-native | `2026-12-08` |
 | `bzip2` | 5/24 | rust-cargo, vcpkg-top100, pypi-top-wheels, linux-kernel-boot, php-top-native | `1.0.8` |
 | `c-ares` | 5/24 | nodejs, bun, vcpkg-top100, npm-top-native, pypi-top-wheels | `1.34.9` |
 | `libxml2` | 5/24 | chromium, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `2.15.4` |

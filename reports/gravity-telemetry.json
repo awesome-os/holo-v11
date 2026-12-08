@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-08T06:00:48.974Z",
+  "generatedAt": "2026-12-08T17:15:53.682Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -123,10 +123,10 @@
       "totalSampledRuns": 120
     },
     "p50DurationSec": 28,
-    "p95DurationSec": 365,
+    "p95DurationSec": 370,
     "overallPassRatePct": 94.1,
     "latestFleetPassRatePct": 90.9,
-    "apiRateRemaining": 4873,
+    "apiRateRemaining": 4986,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -134,24 +134,24 @@
         "latestStatus": "completed",
         "latestConclusion": "success",
         "latestWorkflow": "Holo Upgrade — Continuous Ecosystem Pinning, Dedup & Telemetry Check",
-        "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/47866734896",
-        "latestUpdatedAt": "2026-12-07T16:27:59Z",
+        "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/48100895947",
+        "latestUpdatedAt": "2026-12-08T16:02:28Z",
         "sampleCount": 10,
         "completedCount": 10,
-        "passingCount": 7,
-        "failingCount": 3,
-        "passRatePct": 70,
+        "passingCount": 6,
+        "failingCount": 4,
+        "passRatePct": 60,
         "p50DurationSec": 24,
-        "p95DurationSec": 50,
-        "lastDurationSec": 11
+        "p95DurationSec": 41,
+        "lastDurationSec": 10
       },
       {
         "repo": "t2linux-baseline",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "Holo-CI Autoroll",
-        "latestUrl": "https://github.com/awesome-os/t2linux-baseline/actions/runs/47909727494",
-        "latestUpdatedAt": "2026-12-07T20:18:05Z",
+        "latestWorkflow": "Build v11 Package Universe (T2 SDE + v11 CAS)",
+        "latestUrl": "https://github.com/awesome-os/t2linux-baseline/actions/runs/48106678670",
+        "latestUpdatedAt": "2026-12-08T16:30:25Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
@@ -159,7 +159,7 @@
         "passRatePct": 100,
         "p50DurationSec": 31,
         "p95DurationSec": 121,
-        "lastDurationSec": 14
+        "lastDurationSec": 24
       },
       {
         "repo": "chromium-baseline",
@@ -229,17 +229,17 @@
         "repo": "holo-v11",
         "latestStatus": "in_progress",
         "latestConclusion": "running",
-        "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/47998403987",
-        "latestUpdatedAt": "2026-12-08T05:58:29Z",
+        "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/48116072908",
+        "latestUpdatedAt": "2026-12-08T17:15:34Z",
         "sampleCount": 10,
         "completedCount": 9,
-        "passingCount": 7,
-        "failingCount": 2,
-        "passRatePct": 77.8,
-        "p50DurationSec": 32,
-        "p95DurationSec": 114,
-        "lastDurationSec": 3
+        "passingCount": 8,
+        "failingCount": 1,
+        "passRatePct": 88.9,
+        "p50DurationSec": 28,
+        "p95DurationSec": 155,
+        "lastDurationSec": 4
       },
       {
         "repo": "maintenance-workflows",
@@ -277,9 +277,9 @@
         "repo": "dockerimages",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "Build, Smoke-Test & Publish 16 Modernized Stacks to GHCR",
-        "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/47888570610",
-        "latestUpdatedAt": "2026-12-07T18:19:16Z",
+        "latestWorkflow": "Build, Smoke-Test & Publish OCI Images to GHCR",
+        "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/48101700846",
+        "latestUpdatedAt": "2026-12-08T16:12:19Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
@@ -287,7 +287,7 @@
         "passRatePct": 100,
         "p50DurationSec": 232,
         "p95DurationSec": 371,
-        "lastDurationSec": 200
+        "lastDurationSec": 370
       },
       {
         "repo": "installer",
