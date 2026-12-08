@@ -2,7 +2,7 @@
   "schema": "awesome-os-cas-v11-manifest-v1",
   "abiMagic": "0x33564742",
   "version": "v11",
-  "generatedAt": "2026-12-07T17:59:27.759Z",
+  "generatedAt": "2026-12-08T06:00:47.299Z",
   "totalRepos": 65,
   "totalAssets": 902,
   "uniqueBlobs": 890,
@@ -10838,8 +10838,8 @@
     "scheme": "ed25519-sha512-v1",
     "keyId": "awesomeos-root-v11",
     "publicKeyHex": "8706ca1108354453755a32bc0d450a697b084cb5fb18a9a1ed1f4a31eb82a081",
-    "payloadSha512": "9cdaeb603365a8c8a5feae53175b6c06e9b32a6bc47f9cbe843076740ebf690136d863f59018f13bb174a2bb002c00b84418499ffbbdf4e6d259dec1f2ee99f9",
-    "signatureHex": "10f17bd6cca477bac155ac87ebaf868ffc59fe9bbf4885c058f630fb9531da89a23a7b751315c352bf7de62ed3a14c57863fece34c55afbaaaf2377930bbc90e",
-    "signedAt": "2026-12-07T17:59:27.760Z"
+    "payloadSha512": "bd6af2ff260e9b4c8e26d2f046d647c8bc16333a6d9d37befbe6b5e2c9484113d4f9aea4a30458a359f2a489fa64a76346196c5f46437a57205e5119579f6cac",
+    "signatureHex": "30c2b51aadf42faf53b7bcad1855de81344fa2e8530ecbc5bdf6ffa94bab84693f5cde289a824fcd076e9f2fcc92cb2de19ccaabf79b5c436ae042fe2337a60a",
+    "signedAt": "2026-12-08T06:00:47.301Z"
   }
 }
