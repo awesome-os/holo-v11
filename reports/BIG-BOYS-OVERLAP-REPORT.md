@@ -44,7 +44,7 @@
 | `icu4c` | 15/24 | chromium, firefox, electron, nwjs, nodejs, deno, bun, ladybird, gnome-wayland, kde-plasma, dotnet-11, vcpkg-top100, npm-top-native, php-top-native, ruby-top-native | `79.1` |
 | `libjpeg-turbo` | 15/24 | chromium, firefox, electron, nwjs, ladybird, vllm, gnome-wayland, kde-plasma, hyprland-omarchy, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `3.2.1` |
 | `libpng` | 15/24 | chromium, firefox, electron, nwjs, ladybird, vllm, gnome-wayland, kde-plasma, hyprland-omarchy, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `1.6.59` |
-| `curl` | 13/24 | chromium, ladybird, lo, colibri, llama-cpp, vllm, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native, ruby-top-native | `8.23.0` |
+| `curl` | 13/24 | chromium, ladybird, lo, colibri, llama-cpp, vllm, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native, ruby-top-native | `8.24.0` |
 | `libwebp` | 13/24 | chromium, firefox, electron, nwjs, ladybird, vllm, gnome-wayland, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `1.6.0` |
 | `libffi` | 11/24 | firefox, deno, lo, vllm, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native, ruby-top-native | `3.8.3` |
 | `nghttp2` | 11/24 | chromium, electron, nwjs, nodejs, bun, ladybird, rust-cargo, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels | `1.71.0` |
@@ -68,7 +68,7 @@
 | `c-ares` | 5/24 | nodejs, bun, vcpkg-top100, npm-top-native, pypi-top-wheels | `1.34.9` |
 | `libxml2` | 5/24 | chromium, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `2.15.4` |
 | `postgresql` | 5/24 | lo, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `19.0` |
-| `protobuf` | 5/24 | vllm, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels | `36.2` |
+| `protobuf` | 5/24 | vllm, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels | `37.0` |
 | `simdjson` | 5/24 | electron, nodejs, ladybird, vcpkg-top100, npm-top-native | `5.4.1` |
 | `skia` | 5/24 | chromium, electron, nwjs, ladybird, dotnet-11 | `148` |
 | `xz` | 5/24 | rust-cargo, vcpkg-top100, pypi-top-wheels, linux-kernel-boot, php-top-native | `5.8.4` |
@@ -105,7 +105,7 @@
 | `libusb` | 2/24 | vcpkg-top100, npm-top-native | `1.0.30` |
 | `libvips` | 2/24 | php-top-native, ruby-top-native | `8.19.0` |
 | `luajit` | 2/24 | lo, vcpkg-top100 | `2.1 27f169c` |
-| `mariadb` | 2/24 | php-top-native, ruby-top-native | `3.4.11` |
+| `mariadb` | 2/24 | php-top-native, ruby-top-native | `3.4.12` |
 | `md4c` | 2/24 | lo, vcpkg-top100 | `0.6.0` |
 | `nghttp3` | 2/24 | nodejs, vcpkg-top100 | `1.19.0` |
 | `ngtcp2` | 2/24 | nodejs, vcpkg-top100 | `1.26.0` |

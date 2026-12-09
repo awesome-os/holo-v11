@@ -480,7 +480,7 @@
         "php-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "8.23.0"
+      "v11MaxVersion": "8.24.0"
     },
     {
       "lib": "libwebp",
@@ -823,7 +823,7 @@
         "npm-top-native",
         "pypi-top-wheels"
       ],
-      "v11MaxVersion": "36.2"
+      "v11MaxVersion": "37.0"
     },
     {
       "lib": "simdjson",
@@ -1198,7 +1198,7 @@
         "php-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "3.4.11"
+      "v11MaxVersion": "3.4.12"
     },
     {
       "lib": "md4c",

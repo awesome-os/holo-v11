@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-12-08T15:19:04.387Z",
+  "generatedAt": "2026-12-09T17:46:06.577Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
@@ -12,9 +12,9 @@
     "totalLadybirdDeps": 49,
     "coveredInV11": 34,
     "overlapPercent": 69.39,
-    "raisedFromV11": 22,
+    "raisedFromV11": 23,
     "raisedFromLadybird": 0,
-    "equalAtMax": 12,
+    "equalAtMax": 11,
     "ladybirdCustomPins": 15
   },
   "libraries": [
@@ -56,9 +56,9 @@
       "name": "curl",
       "v11Name": "curl",
       "ladybirdVersion": "8.23.0#3",
-      "v11Version": "8.23.0",
-      "maxVersion": "8.23.0",
-      "winner": "equal",
+      "v11Version": "8.24.0",
+      "maxVersion": "8.24.0",
+      "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
         "ladybird"
