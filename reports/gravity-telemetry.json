@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-08T17:49:50.405Z",
+  "generatedAt": "2026-12-09T03:08:34.254Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -126,7 +126,7 @@
     "p95DurationSec": 370,
     "overallPassRatePct": 92.4,
     "latestFleetPassRatePct": 81.8,
-    "apiRateRemaining": 4831,
+    "apiRateRemaining": 4869,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -230,15 +230,15 @@
         "latestStatus": "in_progress",
         "latestConclusion": "running",
         "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/48122476366",
-        "latestUpdatedAt": "2026-12-08T17:47:28Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/48218305073",
+        "latestUpdatedAt": "2026-12-09T03:06:22Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 7,
         "failingCount": 2,
         "passRatePct": 77.8,
-        "p50DurationSec": 28,
-        "p95DurationSec": 155,
+        "p50DurationSec": 32,
+        "p95DurationSec": 160,
         "lastDurationSec": 3
       },
       {

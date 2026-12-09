@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-08T17:49:58.143Z",
+  "generatedAt": "2026-12-09T03:08:41.398Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
@@ -14,16 +14,16 @@
   },
   "chromiumCanary": {
     "milestone": 161,
-    "version": "161.0.8208.0",
-    "branchPosition": 1764733,
-    "v8Hash": "a0d5102bce3c"
+    "version": "161.0.8209.0",
+    "branchPosition": 1765676,
+    "v8Hash": "2d0431b46114"
   },
   "casGlobal": {
     "totalRepos": 65,
     "totalAssets": 902,
     "uniqueBlobs": 890,
     "totalMb": 2421.6,
-    "warmedAt": "2026-12-08T17:49:48.780Z",
+    "warmedAt": "2026-12-09T03:08:32.646Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
@@ -87,8 +87,8 @@
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-08T17:47:28Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/48122476366"
+      "updatedAt": "2026-12-09T03:06:22Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/48218305073"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-08T17:49:50.405Z",
+    "generatedAt": "2026-12-09T03:08:34.254Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1111,7 +1111,7 @@
       "p95DurationSec": 370,
       "overallPassRatePct": 92.4,
       "latestFleetPassRatePct": 81.8,
-      "apiRateRemaining": 4831,
+      "apiRateRemaining": 4869,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1215,15 +1215,15 @@
           "latestStatus": "in_progress",
           "latestConclusion": "running",
           "latestWorkflow": "Sync Global Holo v11 Registry",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/48122476366",
-          "latestUpdatedAt": "2026-12-08T17:47:28Z",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/48218305073",
+          "latestUpdatedAt": "2026-12-09T03:06:22Z",
           "sampleCount": 10,
           "completedCount": 9,
           "passingCount": 7,
           "failingCount": 2,
           "passRatePct": 77.8,
-          "p50DurationSec": 28,
-          "p95DurationSec": 155,
+          "p50DurationSec": 32,
+          "p95DurationSec": 160,
           "lastDurationSec": 3
         },
         {
