@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-09T19:29:39.415Z",
+  "generatedAt": "2026-12-09T19:48:11.661Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -99,14 +99,14 @@
       "compiledBinaries": 527,
       "shardReceipts": 55
     },
-    "casForwardHash": "b414eb7cf307937679d22c74b06d67b7127d8cebc92c3eeb36240210e71e8a0634981b39b09e61acf4f12129a430107f1ead5655d8f45d99e5a6afc3c4ece30d"
+    "casForwardHash": "222da6057451a3ff0ef97845526a91a4544cb327dfe56caa0e0381c57f3c4024e6080b88bc1dfefe20bc1e418ceab6ec35bab7c019da2109d9ef42dd820b5e4b"
   },
   "dedup": {
     "totalAssets": 902,
     "uniqueSha512Blobs": 890,
     "dedupedBlobs": 12,
-    "rawTotalMb": 2421.57,
-    "uniqueTotalMb": 2347.44,
+    "rawTotalMb": 2421.87,
+    "uniqueTotalMb": 2347.73,
     "savedMb": 74.14,
     "dedupRatioPct": 3.06,
     "dupV8Bytes": 0,
@@ -124,9 +124,9 @@
     },
     "p50DurationSec": 27,
     "p95DurationSec": 370,
-    "overallPassRatePct": 93.3,
+    "overallPassRatePct": 92.4,
     "latestFleetPassRatePct": 90.9,
-    "apiRateRemaining": 4986,
+    "apiRateRemaining": 4828,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -229,17 +229,17 @@
         "repo": "holo-v11",
         "latestStatus": "in_progress",
         "latestConclusion": "running",
-        "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/48386488296",
-        "latestUpdatedAt": "2026-12-09T19:29:31Z",
+        "latestWorkflow": "Sync Global Holo v11 Registry",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/48389682279",
+        "latestUpdatedAt": "2026-12-09T19:45:40Z",
         "sampleCount": 10,
         "completedCount": 9,
-        "passingCount": 8,
-        "failingCount": 1,
-        "passRatePct": 88.9,
-        "p50DurationSec": 32,
+        "passingCount": 7,
+        "failingCount": 2,
+        "passRatePct": 77.8,
+        "p50DurationSec": 26,
         "p95DurationSec": 148,
-        "lastDurationSec": 4
+        "lastDurationSec": 3
       },
       {
         "repo": "maintenance-workflows",
