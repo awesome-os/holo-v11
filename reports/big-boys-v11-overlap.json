@@ -372,7 +372,7 @@
         "npm-top-native",
         "gpu-compute-stack"
       ],
-      "v11MaxVersion": "1.4.370"
+      "v11MaxVersion": "1.4.371"
     },
     {
       "lib": "brotli",
@@ -601,7 +601,7 @@
         "vcpkg-top100",
         "gpu-compute-stack"
       ],
-      "v11MaxVersion": "1.4.370"
+      "v11MaxVersion": "1.4.371"
     },
     {
       "lib": "lz4",
