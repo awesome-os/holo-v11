@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-12-11T20:38:09.262Z",
+  "generatedAt": "2026-12-12T19:25:45.598Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
