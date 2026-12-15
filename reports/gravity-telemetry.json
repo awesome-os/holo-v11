@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-14T23:36:52.925Z",
+  "generatedAt": "2026-12-15T00:01:09.952Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -99,14 +99,14 @@
       "compiledBinaries": 526,
       "shardReceipts": 58
     },
-    "casForwardHash": "4854ff2d69267097e0d52651d25a97d75af50683f0f918cf2bcaf355375cafbee18ce235908c000bc894ff12a6d265eb13f02720694f94ac91e52fb19407a580"
+    "casForwardHash": "fc60f2f936cd9908a12b0a9bc3c0a2d4eeed62854c9b44c7bab449651428e8db0e25effc99d8096c851bf3ae6dbccb7212cbd0fc3935beb7d69ad0f476c8f9e3"
   },
   "dedup": {
     "totalAssets": 906,
     "uniqueSha512Blobs": 895,
     "dedupedBlobs": 11,
-    "rawTotalMb": 2421.87,
-    "uniqueTotalMb": 2347.73,
+    "rawTotalMb": 2421.86,
+    "uniqueTotalMb": 2347.72,
     "savedMb": 74.14,
     "dedupRatioPct": 3.06,
     "dupV8Bytes": 0,
@@ -122,11 +122,11 @@
       "completedLatestRepos": 11,
       "totalSampledRuns": 120
     },
-    "p50DurationSec": 29,
+    "p50DurationSec": 28,
     "p95DurationSec": 357,
-    "overallPassRatePct": 91.6,
+    "overallPassRatePct": 90.8,
     "latestFleetPassRatePct": 100,
-    "apiRateRemaining": 4999,
+    "apiRateRemaining": 4875,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -229,17 +229,17 @@
         "repo": "holo-v11",
         "latestStatus": "in_progress",
         "latestConclusion": "running",
-        "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/49421055657",
-        "latestUpdatedAt": "2026-12-14T23:36:45Z",
+        "latestWorkflow": "Sync Global Holo v11 Registry",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/49424741155",
+        "latestUpdatedAt": "2026-12-14T23:59:26Z",
         "sampleCount": 10,
         "completedCount": 9,
-        "passingCount": 8,
-        "failingCount": 1,
-        "passRatePct": 88.9,
-        "p50DurationSec": 29,
+        "passingCount": 7,
+        "failingCount": 2,
+        "passRatePct": 77.8,
+        "p50DurationSec": 23,
         "p95DurationSec": 164,
-        "lastDurationSec": 4
+        "lastDurationSec": 3
       },
       {
         "repo": "maintenance-workflows",
