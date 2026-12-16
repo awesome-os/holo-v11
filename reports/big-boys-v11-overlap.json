@@ -1135,7 +1135,7 @@
         "php-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "1.9.7"
+      "v11MaxVersion": "1.9.8"
     },
     {
       "lib": "librdkafka",

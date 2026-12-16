@@ -98,7 +98,7 @@
 | `gmp` | 2/24 | php-top-native, ruby-top-native | `6.3.0` |
 | `gtk` | 2/24 | gnome-wayland, vcpkg-top100 | `4.24.2` |
 | `hiredis` | 2/24 | vcpkg-top100, ruby-top-native | `1.5.1` |
-| `libgit2` | 2/24 | php-top-native, ruby-top-native | `1.9.7` |
+| `libgit2` | 2/24 | php-top-native, ruby-top-native | `1.9.8` |
 | `librdkafka` | 2/24 | php-top-native, ruby-top-native | `2.16.0` |
 | `libsdl3` | 2/24 | ladybird, vcpkg-top100 | `3.4.22` |
 | `libsodium` | 2/24 | php-top-native, ruby-top-native | `1.0.22` |
