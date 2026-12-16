@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-16T01:39:19.025Z",
+  "generatedAt": "2026-12-16T10:42:49.353Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -99,14 +99,14 @@
       "compiledBinaries": 526,
       "shardReceipts": 58
     },
-    "casForwardHash": "fc60f2f936cd9908a12b0a9bc3c0a2d4eeed62854c9b44c7bab449651428e8db0e25effc99d8096c851bf3ae6dbccb7212cbd0fc3935beb7d69ad0f476c8f9e3"
+    "casForwardHash": "ad72036855c1e15fe2cb1af50001801cca2e524727deef6d936a6e8808d2250929bd4db50c0f5c3f6f9781ef05617eff1bf4726ec645711daa5d380bff94386b"
   },
   "dedup": {
     "totalAssets": 906,
     "uniqueSha512Blobs": 895,
     "dedupedBlobs": 11,
-    "rawTotalMb": 2421.86,
-    "uniqueTotalMb": 2347.72,
+    "rawTotalMb": 2421.89,
+    "uniqueTotalMb": 2347.75,
     "savedMb": 74.14,
     "dedupRatioPct": 3.06,
     "dupV8Bytes": 0,
@@ -117,16 +117,16 @@
     "runnerFleet": {
       "reposMonitored": 12,
       "activeRepos": 1,
-      "passingLatestRepos": 11,
-      "failingLatestRepos": 0,
+      "passingLatestRepos": 10,
+      "failingLatestRepos": 1,
       "completedLatestRepos": 11,
       "totalSampledRuns": 120
     },
     "p50DurationSec": 28,
     "p95DurationSec": 357,
-    "overallPassRatePct": 91.6,
-    "latestFleetPassRatePct": 100,
-    "apiRateRemaining": 4999,
+    "overallPassRatePct": 89.9,
+    "latestFleetPassRatePct": 90.9,
+    "apiRateRemaining": 4876,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -229,14 +229,14 @@
         "repo": "holo-v11",
         "latestStatus": "in_progress",
         "latestConclusion": "running",
-        "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/49694578813",
-        "latestUpdatedAt": "2026-12-16T01:38:59Z",
+        "latestWorkflow": "Sync Global Holo v11 Registry",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/49777300503",
+        "latestUpdatedAt": "2026-12-16T10:39:58Z",
         "sampleCount": 10,
         "completedCount": 9,
-        "passingCount": 8,
-        "failingCount": 1,
-        "passRatePct": 88.9,
+        "passingCount": 7,
+        "failingCount": 2,
+        "passRatePct": 77.8,
         "p50DurationSec": 32,
         "p95DurationSec": 165,
         "lastDurationSec": 3
@@ -277,9 +277,9 @@
         "repo": "dockerimages",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "Build, Smoke-Test & Publish OCI Images to GHCR",
-        "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/49687294628",
-        "latestUpdatedAt": "2026-12-16T00:58:07Z",
+        "latestWorkflow": "Build, Smoke-Test & Publish 16 Modernized Stacks to GHCR",
+        "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/49696211367",
+        "latestUpdatedAt": "2026-12-16T01:53:44Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
@@ -287,23 +287,23 @@
         "passRatePct": 100,
         "p50DurationSec": 216,
         "p95DurationSec": 420,
-        "lastDurationSec": 420
+        "lastDurationSec": 212
       },
       {
         "repo": "installer",
         "latestStatus": "completed",
-        "latestConclusion": "success",
+        "latestConclusion": "failure",
         "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/49429712550",
-        "latestUpdatedAt": "2026-12-15T00:31:06Z",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/49696722166",
+        "latestUpdatedAt": "2026-12-16T01:54:13Z",
         "sampleCount": 10,
         "completedCount": 10,
-        "passingCount": 9,
-        "failingCount": 1,
-        "passRatePct": 90,
-        "p50DurationSec": 24,
+        "passingCount": 8,
+        "failingCount": 2,
+        "passRatePct": 80,
+        "p50DurationSec": 25,
         "p95DurationSec": 42,
-        "lastDurationSec": 25
+        "lastDurationSec": 28
       },
       {
         "repo": "deployment",

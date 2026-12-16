@@ -1340,9 +1340,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-cpp-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "3956eb4d7f34b8793337a7e6875ce69bca6e5f3ab4fd8f898775e5320818e3e0785136a9c26dbe87d0f1f0ebb2deda8011ce2c6150aca1dff0be8f94d275ea78",
-      "size": 7564924,
-      "blobPath": "v11/files/39/3956eb4d7f34b8793337a7e6875ce69bca6e5f3ab4fd8f898775e5320818e3e0785136a9c26dbe87d0f1f0ebb2deda8011ce2c6150aca1dff0be8f94d275ea78",
+      "sha512": "6fbed9e6cde62a722db923854fc9900bda688ed13a04914e9f6e43673f768d154bb3cf948fd6ab97f1ac5c1f279f07d5f2fbc9cc5356d419e96b8002b2e80469",
+      "size": 7564847,
+      "blobPath": "v11/files/6f/6fbed9e6cde62a722db923854fc9900bda688ed13a04914e9f6e43673f768d154bb3cf948fd6ab97f1ac5c1f279f07d5f2fbc9cc5356d419e96b8002b2e80469",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-cpp-linux-amd64.oci.tar.gz"
     },
     {
@@ -1351,9 +1351,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-e2e-lite-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "e4c5e606888e1434ba0e723ad586d6c6dfd1a9c3e2c7d3f2bf7efb3a55b4453e80148dce006ef551ff911b9ce0627bc22e1e936e4240d522005cec53464088ba",
-      "size": 70966856,
-      "blobPath": "v11/files/e4/e4c5e606888e1434ba0e723ad586d6c6dfd1a9c3e2c7d3f2bf7efb3a55b4453e80148dce006ef551ff911b9ce0627bc22e1e936e4240d522005cec53464088ba",
+      "sha512": "a2d7e85b40deaa96fc3e9ac2ebd1a471014b6bc37d4c84c80fe8747998643ef856642a4b12be856a04022d8975069c5b2f97e683f184bb93f426f88606f13cae",
+      "size": 70976240,
+      "blobPath": "v11/files/a2/a2d7e85b40deaa96fc3e9ac2ebd1a471014b6bc37d4c84c80fe8747998643ef856642a4b12be856a04022d8975069c5b2f97e683f184bb93f426f88606f13cae",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-e2e-lite-linux-amd64.oci.tar.gz"
     },
     {
@@ -1362,9 +1362,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-e2e-runner-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "423b247168faa7587ebb6d2752a3e281403f53d2837ae5f8c7142b63cd30942873f6e7d6233b1953ca8d35e4238926688cf285b465a7b8db81155a649e874385",
-      "size": 258599719,
-      "blobPath": "v11/files/42/423b247168faa7587ebb6d2752a3e281403f53d2837ae5f8c7142b63cd30942873f6e7d6233b1953ca8d35e4238926688cf285b465a7b8db81155a649e874385",
+      "sha512": "6c240eb89fb3867c5fb7855aea6c7124de940c53934ef79c351127177c0caa53f52636c6037253bbd3206ffab4c48d7493e48f11bb0cd3865120e1e4fdb5c416",
+      "size": 258619700,
+      "blobPath": "v11/files/6c/6c240eb89fb3867c5fb7855aea6c7124de940c53934ef79c351127177c0caa53f52636c6037253bbd3206ffab4c48d7493e48f11bb0cd3865120e1e4fdb5c416",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-e2e-runner-linux-amd64.oci.tar.gz"
     },
     {
@@ -1373,9 +1373,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-jvm-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "0c7d4d5768335a3b571e6ba99b69eed4cc97c9a547e707b7d925a8ba0e419c55d0d150bb71cc77b7fe5501fa1903137da2fec3e47d618852d44e21720ed46322",
-      "size": 76932994,
-      "blobPath": "v11/files/0c/0c7d4d5768335a3b571e6ba99b69eed4cc97c9a547e707b7d925a8ba0e419c55d0d150bb71cc77b7fe5501fa1903137da2fec3e47d618852d44e21720ed46322",
+      "sha512": "a6e515b03d6ad41c2ceb1a8ef219aa9b7e301156ab5a7e30438662b538991ed71927cdff193993462fb8f0ed3f379cde04e25f8825b9353c1cbcc3040181a89c",
+      "size": 76933452,
+      "blobPath": "v11/files/a6/a6e515b03d6ad41c2ceb1a8ef219aa9b7e301156ab5a7e30438662b538991ed71927cdff193993462fb8f0ed3f379cde04e25f8825b9353c1cbcc3040181a89c",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-jvm-linux-amd64.oci.tar.gz"
     },
     {
@@ -1384,9 +1384,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-node-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "47a466478d5d5cdf33cc6119bdee3d80ee4eb1b72dcdeb4c6e0557d893841dc9d4bd8e8117cbc8aa90d2263d9f215891e6934b557df0b8d67bc39949e73ea4f0",
-      "size": 59651177,
-      "blobPath": "v11/files/47/47a466478d5d5cdf33cc6119bdee3d80ee4eb1b72dcdeb4c6e0557d893841dc9d4bd8e8117cbc8aa90d2263d9f215891e6934b557df0b8d67bc39949e73ea4f0",
+      "sha512": "8696dcdb93a48dc0f0c5bade82d80cd0f4f94c80439b70ef90bda681aa24891a450e95e05d3d1bec700871451e364a6518d3de19dbfab6d738828f5810b7ead7",
+      "size": 59650903,
+      "blobPath": "v11/files/86/8696dcdb93a48dc0f0c5bade82d80cd0f4f94c80439b70ef90bda681aa24891a450e95e05d3d1bec700871451e364a6518d3de19dbfab6d738828f5810b7ead7",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-node-linux-amd64.oci.tar.gz"
     },
     {
@@ -1395,9 +1395,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-php-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "0300069bdd3b5595c3f6a7f758cd5ceb3f04e71e878b8fbba83ad244662f2d0004396b49d32fdfee3a7dcc08fc3cc441512f102ad934f48bcc717d69505b5f84",
-      "size": 50259079,
-      "blobPath": "v11/files/03/0300069bdd3b5595c3f6a7f758cd5ceb3f04e71e878b8fbba83ad244662f2d0004396b49d32fdfee3a7dcc08fc3cc441512f102ad934f48bcc717d69505b5f84",
+      "sha512": "d9eb187c74601b04be0f852cdebf2711f38de7f7dfbb3a95da35e794980775ba7d0c7b1374e7aaadefa6f19e99c353918d92a6783ca6f2a44e2cea7df401ed20",
+      "size": 50258632,
+      "blobPath": "v11/files/d9/d9eb187c74601b04be0f852cdebf2711f38de7f7dfbb3a95da35e794980775ba7d0c7b1374e7aaadefa6f19e99c353918d92a6783ca6f2a44e2cea7df401ed20",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-php-linux-amd64.oci.tar.gz"
     },
     {
@@ -1406,9 +1406,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-py-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "540549f616316c5c10b989f0a0a2ae41e89c70b36be59d6ee3022635c325d821308181fd353672a08cc33b2b63617b739209d26aaf6814703f247e65c73ce639",
-      "size": 19930363,
-      "blobPath": "v11/files/54/540549f616316c5c10b989f0a0a2ae41e89c70b36be59d6ee3022635c325d821308181fd353672a08cc33b2b63617b739209d26aaf6814703f247e65c73ce639",
+      "sha512": "cc460ba371e4f78d973ca341b17395608b5668ac4c155b5eab89582e2fba51abba78dac64ad65a256ce74a8e371d2a1222773bddfd7404d7feca272607c72583",
+      "size": 19930309,
+      "blobPath": "v11/files/cc/cc460ba371e4f78d973ca341b17395608b5668ac4c155b5eab89582e2fba51abba78dac64ad65a256ce74a8e371d2a1222773bddfd7404d7feca272607c72583",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-py-linux-amd64.oci.tar.gz"
     },
     {
@@ -1417,9 +1417,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-ruby-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "eb08ad86d28feff5c834525705ef705f3785d404779838b6735f540bd6f7a9d6939659f612ed7423a6007cebee07438446edd5eae2cb6ffa3d8052ca9cf5a496",
-      "size": 51049019,
-      "blobPath": "v11/files/eb/eb08ad86d28feff5c834525705ef705f3785d404779838b6735f540bd6f7a9d6939659f612ed7423a6007cebee07438446edd5eae2cb6ffa3d8052ca9cf5a496",
+      "sha512": "07798446529dd0cc0df90db36bedc7c5332c234a806b4e83350288bb70a133344a3810419f6ee0c9388569af1b4604ae0d39e6f7af49f90f17e05743ad81ab27",
+      "size": 51047630,
+      "blobPath": "v11/files/07/07798446529dd0cc0df90db36bedc7c5332c234a806b4e83350288bb70a133344a3810419f6ee0c9388569af1b4604ae0d39e6f7af49f90f17e05743ad81ab27",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-ruby-linux-amd64.oci.tar.gz"
     },
     {
@@ -1428,9 +1428,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-cpp.txt",
       "target": "any",
-      "sha512": "9006d348571ce7042a40eb44e38d94265d4dc1cc1422640f23f02625ce715c5c6f62a398b29487521befb1457f13749a237b7b9c7d1360b8f277a6cb5fdbed4c",
+      "sha512": "02b9802b23029daff9686d55912df09e36c3c27aaad8f0737b996b2da198b78d92c277bdda556e3093f077a131f7a8775494433aae4856363b3c960218001e91",
       "size": 162,
-      "blobPath": "v11/files/90/9006d348571ce7042a40eb44e38d94265d4dc1cc1422640f23f02625ce715c5c6f62a398b29487521befb1457f13749a237b7b9c7d1360b8f277a6cb5fdbed4c",
+      "blobPath": "v11/files/02/02b9802b23029daff9686d55912df09e36c3c27aaad8f0737b996b2da198b78d92c277bdda556e3093f077a131f7a8775494433aae4856363b3c960218001e91",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-cpp.txt"
     },
     {
@@ -1439,9 +1439,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-e2e-lite.txt",
       "target": "any",
-      "sha512": "61a00457ccaba0eb7f9fc51371ec424c97ef10b7dc55a2f56df8ec9e77b132fdd4abdf8567f822166d8b33764ae674721760a38cbb9eed1a75ee601a338d10a6",
+      "sha512": "97af49eeb2eec36a9599edc17d6042557ec6221f9f3b1c73813a814948ed28273f380397375f81c103d480b55e130578d09556e3a9f10be3941e27e07c88d838",
       "size": 167,
-      "blobPath": "v11/files/61/61a00457ccaba0eb7f9fc51371ec424c97ef10b7dc55a2f56df8ec9e77b132fdd4abdf8567f822166d8b33764ae674721760a38cbb9eed1a75ee601a338d10a6",
+      "blobPath": "v11/files/97/97af49eeb2eec36a9599edc17d6042557ec6221f9f3b1c73813a814948ed28273f380397375f81c103d480b55e130578d09556e3a9f10be3941e27e07c88d838",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-e2e-lite.txt"
     },
     {
@@ -1450,9 +1450,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-e2e-runner.txt",
       "target": "any",
-      "sha512": "6fc7b50614d7d22a7be5d494ddb864a60648e585a68f7b43de06b900f519d27953537c808a9a1e1c59fbe5f506a61cf3185d9885af9a870c736c7f20f13472b2",
+      "sha512": "de1255a2583c126b2fa5f029f9ebd5b5f360c66fee25774b51929e9e2d2b20a13a98490b974e7a2cc260337ebe716cd06306d72ebb8e249894c04ed6322d4ca9",
       "size": 169,
-      "blobPath": "v11/files/6f/6fc7b50614d7d22a7be5d494ddb864a60648e585a68f7b43de06b900f519d27953537c808a9a1e1c59fbe5f506a61cf3185d9885af9a870c736c7f20f13472b2",
+      "blobPath": "v11/files/de/de1255a2583c126b2fa5f029f9ebd5b5f360c66fee25774b51929e9e2d2b20a13a98490b974e7a2cc260337ebe716cd06306d72ebb8e249894c04ed6322d4ca9",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-e2e-runner.txt"
     },
     {
@@ -1461,9 +1461,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-jvm.txt",
       "target": "any",
-      "sha512": "ecf7725860324c0a2c9dac6598d99da786cd302531ba89c329fef5334da3bdc2a7db48babc79acfcab1f4c7ac0846180c88561e2a88d02ed9141692a20487c9f",
+      "sha512": "b48d6b59850317c45d2b9bd6b9f61d3405c666f02bc9167cf5597e034d6e2a6352cc86eebf87ee4aa6104dda912091f4ade1ef71a125ead31b906c8f9498b4b1",
       "size": 162,
-      "blobPath": "v11/files/ec/ecf7725860324c0a2c9dac6598d99da786cd302531ba89c329fef5334da3bdc2a7db48babc79acfcab1f4c7ac0846180c88561e2a88d02ed9141692a20487c9f",
+      "blobPath": "v11/files/b4/b48d6b59850317c45d2b9bd6b9f61d3405c666f02bc9167cf5597e034d6e2a6352cc86eebf87ee4aa6104dda912091f4ade1ef71a125ead31b906c8f9498b4b1",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-jvm.txt"
     },
     {
@@ -1472,9 +1472,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-node.txt",
       "target": "any",
-      "sha512": "df7df8c32decde571ae6f20b60dd55ac6340ee70e457d81c1e587cc8240ccad806bae0185541e8cc585e1b43925e56c790116973ce48d9fbbcc4a667054bb9c4",
+      "sha512": "40da4f0b84092a9f06d2801b816aeea410b950d383a7921d422d7035e64b1a8fab23d07fdb2152fb05bf04d08af3526d97314a4b8270f1ba754bd126ed7114e9",
       "size": 163,
-      "blobPath": "v11/files/df/df7df8c32decde571ae6f20b60dd55ac6340ee70e457d81c1e587cc8240ccad806bae0185541e8cc585e1b43925e56c790116973ce48d9fbbcc4a667054bb9c4",
+      "blobPath": "v11/files/40/40da4f0b84092a9f06d2801b816aeea410b950d383a7921d422d7035e64b1a8fab23d07fdb2152fb05bf04d08af3526d97314a4b8270f1ba754bd126ed7114e9",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-node.txt"
     },
     {
@@ -1483,9 +1483,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-php.txt",
       "target": "any",
-      "sha512": "b7215133821201a32fc84594e309f0960d49132585d5e8725615aafe63a46e9f7ead31b83aec38a703e8486f9e7701349b04c7567758d46b7098405b86fb232f",
+      "sha512": "22262130887da030611e39c708460c4cd3df15968e3dfa3a5959ca8057977099afa07c2c8690f57ca1f03a4b28b1fb77c62fc5f289e914481a7b8b86fc10e7b4",
       "size": 162,
-      "blobPath": "v11/files/b7/b7215133821201a32fc84594e309f0960d49132585d5e8725615aafe63a46e9f7ead31b83aec38a703e8486f9e7701349b04c7567758d46b7098405b86fb232f",
+      "blobPath": "v11/files/22/22262130887da030611e39c708460c4cd3df15968e3dfa3a5959ca8057977099afa07c2c8690f57ca1f03a4b28b1fb77c62fc5f289e914481a7b8b86fc10e7b4",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-php.txt"
     },
     {
@@ -1494,9 +1494,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-py.txt",
       "target": "any",
-      "sha512": "ebbafdf638618e3ddf9ece2d51ef37cb66100a32562b6b69299ff262b4801fd0cd094649c8c9d16b053605549c389054ab402f136f87fd96fd9e9140ddf09210",
+      "sha512": "abf4e4aa6facb2b5054ab85ae350ab681b8a4287daff77b2344aeb57f55451c4a27f15fbf99506ae493195cf37692c4c117ff5b6be8578d6209b09402bf35b6d",
       "size": 161,
-      "blobPath": "v11/files/eb/ebbafdf638618e3ddf9ece2d51ef37cb66100a32562b6b69299ff262b4801fd0cd094649c8c9d16b053605549c389054ab402f136f87fd96fd9e9140ddf09210",
+      "blobPath": "v11/files/ab/abf4e4aa6facb2b5054ab85ae350ab681b8a4287daff77b2344aeb57f55451c4a27f15fbf99506ae493195cf37692c4c117ff5b6be8578d6209b09402bf35b6d",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-py.txt"
     },
     {
@@ -1505,9 +1505,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-ruby.txt",
       "target": "any",
-      "sha512": "8d8d09b8f6c41834ca44a198f88c54adb74eb3ddbcab31faa803d7a78a7af2d829b7b3654efab8755025d98db149d5c3c0d4b72c6185aef7f23d21e5210dcdea",
+      "sha512": "881efc39ee35766ba4dee4c4c40d625e682e9b02a5df819f84fdc182d1834e3cb0b703af78f682e57153d555a3c9a98f944c9a197e8e7a35abee62b8298d8ed6",
       "size": 163,
-      "blobPath": "v11/files/8d/8d8d09b8f6c41834ca44a198f88c54adb74eb3ddbcab31faa803d7a78a7af2d829b7b3654efab8755025d98db149d5c3c0d4b72c6185aef7f23d21e5210dcdea",
+      "blobPath": "v11/files/88/881efc39ee35766ba4dee4c4c40d625e682e9b02a5df819f84fdc182d1834e3cb0b703af78f682e57153d555a3c9a98f944c9a197e8e7a35abee62b8298d8ed6",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-ruby.txt"
     },
     {
@@ -1516,9 +1516,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-t2linux.txt",
       "target": "linux-x64",
-      "sha512": "2ac7055ffe6089f67ff4ee91ebf070f6fd6a716edaffa52620932ad5079c696986772155377ccc84b7aae4432489443ed3a3d55d38077e4cf42320e27987f2d9",
+      "sha512": "a7aa4af0587766ea8eb8ebe734326d58b638860d1883bff357c3b8d6b730e1c1d8a5ae27bdaa0c75ba1e60ab7ba137634b34995c008ee1d8fa6412f6220d265a",
       "size": 161,
-      "blobPath": "v11/files/2a/2ac7055ffe6089f67ff4ee91ebf070f6fd6a716edaffa52620932ad5079c696986772155377ccc84b7aae4432489443ed3a3d55d38077e4cf42320e27987f2d9",
+      "blobPath": "v11/files/a7/a7aa4af0587766ea8eb8ebe734326d58b638860d1883bff357c3b8d6b730e1c1d8a5ae27bdaa0c75ba1e60ab7ba137634b34995c008ee1d8fa6412f6220d265a",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-t2linux.txt"
     },
     {
@@ -1527,9 +1527,9 @@
       "tag": "v11-oci-latest",
       "filename": "t2linux-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "3f321e8af70f5ac0dc302a953c16635369afa89939f69623f9b7d36313e2d998c2176c0b867757b0853e924c6c8fe523147ba0db64f1da11603a6d246943d14c",
-      "size": 5177507,
-      "blobPath": "v11/files/3f/3f321e8af70f5ac0dc302a953c16635369afa89939f69623f9b7d36313e2d998c2176c0b867757b0853e924c6c8fe523147ba0db64f1da11603a6d246943d14c",
+      "sha512": "7d15a6eaf4f670255be7db8c33db77baad75b4df25f5a295126757d527e53bf8f116fa6117c58de7101e2698cbe719a50238483dba41b27faadf7ad2d7d173b6",
+      "size": 5177217,
+      "blobPath": "v11/files/7d/7d15a6eaf4f670255be7db8c33db77baad75b4df25f5a295126757d527e53bf8f116fa6117c58de7101e2698cbe719a50238483dba41b27faadf7ad2d7d173b6",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/t2linux-linux-amd64.oci.tar.gz"
     },
     {
