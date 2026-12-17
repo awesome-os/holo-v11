@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-16T20:40:18.070Z",
+  "generatedAt": "2026-12-17T04:02:30.594Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -126,7 +126,7 @@
     "p95DurationSec": 357,
     "overallPassRatePct": 89.9,
     "latestFleetPassRatePct": 100,
-    "apiRateRemaining": 4876,
+    "apiRateRemaining": 4875,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -230,16 +230,16 @@
         "latestStatus": "in_progress",
         "latestConclusion": "running",
         "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/49899223100",
-        "latestUpdatedAt": "2026-12-16T20:38:04Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/49972037373",
+        "latestUpdatedAt": "2026-12-17T03:59:51Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 7,
         "failingCount": 2,
         "passRatePct": 77.8,
-        "p50DurationSec": 31,
-        "p95DurationSec": 186,
-        "lastDurationSec": 3
+        "p50DurationSec": 34,
+        "p95DurationSec": 150,
+        "lastDurationSec": 19
       },
       {
         "repo": "maintenance-workflows",
@@ -294,16 +294,16 @@
         "latestStatus": "completed",
         "latestConclusion": "success",
         "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/49849289095",
-        "latestUpdatedAt": "2026-12-16T16:41:50Z",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/49934613582",
+        "latestUpdatedAt": "2026-12-16T23:45:21Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 8,
         "failingCount": 2,
         "passRatePct": 80,
-        "p50DurationSec": 25,
+        "p50DurationSec": 24,
         "p95DurationSec": 42,
-        "lastDurationSec": 24
+        "lastDurationSec": 20
       },
       {
         "repo": "deployment",
