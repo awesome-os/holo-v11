@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-17T12:10:43.190Z",
+  "generatedAt": "2026-12-17T21:41:21.603Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
@@ -14,16 +14,16 @@
   },
   "chromiumCanary": {
     "milestone": 162,
-    "version": "162.0.8221.0",
-    "branchPosition": 1774531,
-    "v8Hash": "2c10ed1e3639"
+    "version": "162.0.8223.0",
+    "branchPosition": 1775971,
+    "v8Hash": "083e802a030f"
   },
   "casGlobal": {
     "totalRepos": 65,
     "totalAssets": 906,
     "uniqueBlobs": 895,
     "totalMb": 2421.9,
-    "warmedAt": "2026-12-17T12:10:34.230Z",
+    "warmedAt": "2026-12-17T21:41:14.183Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
@@ -87,8 +87,8 @@
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-17T12:08:34Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/50049277960"
+      "updatedAt": "2026-12-17T21:38:55Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/50163884945"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -110,12 +110,12 @@
     },
     {
       "repo": "awesome-os/dockerimages",
-      "workflowName": "Build, Smoke-Test & Publish OCI Images to GHCR",
+      "workflowName": "Build, Smoke-Test & Publish 16 Modernized Stacks to GHCR",
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-17T11:26:26Z",
-      "url": "https://github.com/awesome-os/dockerimages/actions/runs/50041060082"
+      "updatedAt": "2026-12-17T12:19:36Z",
+      "url": "https://github.com/awesome-os/dockerimages/actions/runs/50050550768"
     },
     {
       "repo": "awesome-os/installer",
@@ -123,8 +123,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-17T04:39:13Z",
-      "url": "https://github.com/awesome-os/installer/actions/runs/49977313354"
+      "updatedAt": "2026-12-17T12:22:25Z",
+      "url": "https://github.com/awesome-os/installer/actions/runs/50051738276"
     },
     {
       "repo": "awesome-os/deployment",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-17T12:10:35.831Z",
+    "generatedAt": "2026-12-17T21:41:15.418Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1109,9 +1109,9 @@
       },
       "p50DurationSec": 28,
       "p95DurationSec": 340,
-      "overallPassRatePct": 90.8,
+      "overallPassRatePct": 89.9,
       "latestFleetPassRatePct": 100,
-      "apiRateRemaining": 4875,
+      "apiRateRemaining": 4874,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1215,15 +1215,15 @@
           "latestStatus": "in_progress",
           "latestConclusion": "running",
           "latestWorkflow": "Sync Global Holo v11 Registry",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50049277960",
-          "latestUpdatedAt": "2026-12-17T12:08:34Z",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50163884945",
+          "latestUpdatedAt": "2026-12-17T21:38:55Z",
           "sampleCount": 10,
           "completedCount": 9,
-          "passingCount": 7,
-          "failingCount": 2,
-          "passRatePct": 77.8,
-          "p50DurationSec": 31,
-          "p95DurationSec": 193,
+          "passingCount": 6,
+          "failingCount": 3,
+          "passRatePct": 66.7,
+          "p50DurationSec": 29,
+          "p95DurationSec": 140,
           "lastDurationSec": 3
         },
         {
@@ -1262,9 +1262,9 @@
           "repo": "dockerimages",
           "latestStatus": "completed",
           "latestConclusion": "success",
-          "latestWorkflow": "Build, Smoke-Test & Publish OCI Images to GHCR",
-          "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/50041060082",
-          "latestUpdatedAt": "2026-12-17T11:26:26Z",
+          "latestWorkflow": "Build, Smoke-Test & Publish 16 Modernized Stacks to GHCR",
+          "latestUrl": "https://github.com/awesome-os/dockerimages/actions/runs/50050550768",
+          "latestUpdatedAt": "2026-12-17T12:19:36Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
@@ -1272,23 +1272,23 @@
           "passRatePct": 100,
           "p50DurationSec": 273,
           "p95DurationSec": 443,
-          "lastDurationSec": 314
+          "lastDurationSec": 246
         },
         {
           "repo": "installer",
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Clean-Box Stranger E2E",
-          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/49977313354",
-          "latestUpdatedAt": "2026-12-17T04:39:13Z",
+          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50051738276",
+          "latestUpdatedAt": "2026-12-17T12:22:25Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 9,
           "failingCount": 1,
           "passRatePct": 90,
-          "p50DurationSec": 25,
-          "p95DurationSec": 42,
-          "lastDurationSec": 26
+          "p50DurationSec": 24,
+          "p95DurationSec": 28,
+          "lastDurationSec": 22
         },
         {
           "repo": "deployment",
