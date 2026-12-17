@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-12-16T15:13:53.553Z",
+  "generatedAt": "2026-12-17T10:52:31.546Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
@@ -103,8 +103,8 @@
       "name": "fast-float",
       "v11Name": "fast_float",
       "ladybirdVersion": "8.3.3#0",
-      "v11Version": "9.0.0",
-      "maxVersion": "9.0.0",
+      "v11Version": "9.0.1",
+      "maxVersion": "9.0.1",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
