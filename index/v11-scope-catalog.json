@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-scope-catalog.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-18T03:24:52.776Z",
+  "generatedAt": "2026-12-18T11:50:40.990Z",
   "taxonomy": [
     "appliance",
     "device",
@@ -62,6 +62,10 @@
       "b8g-production-rack",
       "blender",
       "brave",
+      "buildchain",
+      "cap-chromium-content",
+      "cap-dawn",
+      "cap-skia",
       "cargo",
       "chromium-baseline",
       "code-oss",
@@ -76,6 +80,7 @@
       "holo-compiler",
       "holo-pm",
       "just-js",
+      "kernel-linux",
       "libuv",
       "llama.cpp",
       "lo",
@@ -88,6 +93,7 @@
       "repositorys",
       "sectium-browser",
       "skia",
+      "ttfx-bootloader",
       "upstream-mirrors",
       "uv",
       "wasi-host",
@@ -105,6 +111,7 @@
       "coreutils",
       "desktop",
       "desktop-omarchy",
+      "distro",
       "electron",
       "explorer",
       "godot-vscode",
@@ -145,6 +152,7 @@
       "coreutils",
       "desktop",
       "desktop-omarchy",
+      "distro",
       "dockerimages",
       "electron",
       "explorer",
@@ -233,8 +241,20 @@
     "brave": [
       "terminal-app"
     ],
+    "buildchain": [
+      "terminal-app"
+    ],
     "bun-neon": [
       "folder-structure"
+    ],
+    "cap-chromium-content": [
+      "terminal-app"
+    ],
+    "cap-dawn": [
+      "terminal-app"
+    ],
+    "cap-skia": [
+      "terminal-app"
     ],
     "cargo": [
       "terminal-app",
@@ -275,6 +295,10 @@
     ],
     "devtools": [
       "terminal-app"
+    ],
+    "distro": [
+      "folder-structure",
+      "local"
     ],
     "dockerimages": [
       "oci-container",
@@ -322,6 +346,9 @@
       "folder-structure"
     ],
     "just-js": [
+      "terminal-app"
+    ],
+    "kernel-linux": [
       "terminal-app"
     ],
     "libuv": [
@@ -428,6 +455,9 @@
     ],
     "ts-morph": [
       "folder-structure"
+    ],
+    "ttfx-bootloader": [
+      "terminal-app"
     ],
     "unity-vscode": [
       "folder-structure",

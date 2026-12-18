@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-18T11:39:54.151Z",
+  "generatedAt": "2026-12-18T11:50:42.107Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -96,19 +96,19 @@
     ],
     "virtualPinOnlyLibs": [],
     "receiptKinds": {
-      "compiledBinaries": 526,
+      "compiledBinaries": 534,
       "shardReceipts": 58
     },
-    "casForwardHash": "cf81932048f0bde957f1d19c73c5b9f48dcb1da661c0917d6ae226d636ef2c60fa65a869a0d248d988ecd5ea1132bc7e4a9b1a15acb7e0ff0505d5fb3e6a32c6"
+    "casForwardHash": "1c931b7cb4c04d6bc7c5d0ca9e00ebc936870164beb98311763baf862d9c6a4b73e5d7f496f2ca0e8a51dfdabb87f0a5d48ee59db16728c89adb8111b3e50924"
   },
   "dedup": {
-    "totalAssets": 906,
-    "uniqueSha512Blobs": 895,
-    "dedupedBlobs": 11,
-    "rawTotalMb": 2421.92,
-    "uniqueTotalMb": 2347.79,
-    "savedMb": 74.14,
-    "dedupRatioPct": 3.06,
+    "totalAssets": 956,
+    "uniqueSha512Blobs": 927,
+    "dedupedBlobs": 29,
+    "rawTotalMb": 2537.47,
+    "uniqueTotalMb": 2462.88,
+    "savedMb": 74.59,
+    "dedupRatioPct": 2.94,
     "dupV8Bytes": 0,
     "b8gGhostRemnants": 0
   },
@@ -122,11 +122,11 @@
       "completedLatestRepos": 11,
       "totalSampledRuns": 120
     },
-    "p50DurationSec": 29,
+    "p50DurationSec": 28,
     "p95DurationSec": 358,
     "overallPassRatePct": 91.6,
     "latestFleetPassRatePct": 100,
-    "apiRateRemaining": 4998,
+    "apiRateRemaining": 4851,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -229,17 +229,17 @@
         "repo": "holo-v11",
         "latestStatus": "in_progress",
         "latestConclusion": "running",
-        "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50287649883",
-        "latestUpdatedAt": "2026-12-18T11:39:49Z",
+        "latestWorkflow": "Sync Global Holo v11 Registry",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50288991721",
+        "latestUpdatedAt": "2026-12-18T11:48:33Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 8,
         "failingCount": 1,
         "passRatePct": 88.9,
-        "p50DurationSec": 47,
+        "p50DurationSec": 32,
         "p95DurationSec": 182,
-        "lastDurationSec": 3
+        "lastDurationSec": 7
       },
       {
         "repo": "maintenance-workflows",

@@ -609,6 +609,83 @@
       "downloadUrl": "https://github.com/awesome-os/brave/releases/download/v0.2.0/SHA256SUMS.txt"
     },
     {
+      "id": "awesome-os/buildchain@v0.0.0-ta352da03.3d8aaa11.5c12960e.0/darwin_arm64-a352da03.oci.json",
+      "repo": "buildchain",
+      "tag": "v0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "filename": "darwin_arm64-a352da03.oci.json",
+      "target": "macos-arm64",
+      "sha512": "cfead280b9dc5b5a57fdcf8b3b0e5473bd55630c0cc04f63077c096d0d78d57d70d439201b6faf56b62e37e4bd3bd6c5b7f48435b6a9e216844a0b9c0a0aabca",
+      "size": 33616,
+      "blobPath": "v11/files/cf/cfead280b9dc5b5a57fdcf8b3b0e5473bd55630c0cc04f63077c096d0d78d57d70d439201b6faf56b62e37e4bd3bd6c5b7f48435b6a9e216844a0b9c0a0aabca",
+      "downloadUrl": "https://github.com/awesome-os/buildchain/releases/download/v0.0.0-ta352da03.3d8aaa11.5c12960e.0/darwin_arm64-a352da03.oci.json"
+    },
+    {
+      "id": "awesome-os/buildchain@v0.0.0-ta352da03.3d8aaa11.5c12960e.0/linux_aarch64-a352da03.oci.json",
+      "repo": "buildchain",
+      "tag": "v0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "filename": "linux_aarch64-a352da03.oci.json",
+      "target": "linux-x64",
+      "sha512": "cfead280b9dc5b5a57fdcf8b3b0e5473bd55630c0cc04f63077c096d0d78d57d70d439201b6faf56b62e37e4bd3bd6c5b7f48435b6a9e216844a0b9c0a0aabca",
+      "size": 33616,
+      "blobPath": "v11/files/cf/cfead280b9dc5b5a57fdcf8b3b0e5473bd55630c0cc04f63077c096d0d78d57d70d439201b6faf56b62e37e4bd3bd6c5b7f48435b6a9e216844a0b9c0a0aabca",
+      "downloadUrl": "https://github.com/awesome-os/buildchain/releases/download/v0.0.0-ta352da03.3d8aaa11.5c12960e.0/linux_aarch64-a352da03.oci.json"
+    },
+    {
+      "id": "awesome-os/buildchain@v0.0.0-ta352da03.3d8aaa11.5c12960e.0/linux_x86_64-a352da03.oci.json",
+      "repo": "buildchain",
+      "tag": "v0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "filename": "linux_x86_64-a352da03.oci.json",
+      "target": "linux-x64",
+      "sha512": "cfead280b9dc5b5a57fdcf8b3b0e5473bd55630c0cc04f63077c096d0d78d57d70d439201b6faf56b62e37e4bd3bd6c5b7f48435b6a9e216844a0b9c0a0aabca",
+      "size": 33616,
+      "blobPath": "v11/files/cf/cfead280b9dc5b5a57fdcf8b3b0e5473bd55630c0cc04f63077c096d0d78d57d70d439201b6faf56b62e37e4bd3bd6c5b7f48435b6a9e216844a0b9c0a0aabca",
+      "downloadUrl": "https://github.com/awesome-os/buildchain/releases/download/v0.0.0-ta352da03.3d8aaa11.5c12960e.0/linux_x86_64-a352da03.oci.json"
+    },
+    {
+      "id": "awesome-os/buildchain@v0.0.0-ta352da03.3d8aaa11.5c12960e.0/manifest",
+      "repo": "buildchain",
+      "tag": "v0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "filename": "manifest",
+      "target": "any",
+      "sha512": "9b2bb12fe2dd7c5c47fa81f1a4fc5a5809d9a288bc79e3695fdd3bf212ad633c579a30c0b433e64023ef61dd7adc0502cd39354e1a7f1341ae84c9cfaf77ef51",
+      "size": 719,
+      "blobPath": "v11/files/9b/9b2bb12fe2dd7c5c47fa81f1a4fc5a5809d9a288bc79e3695fdd3bf212ad633c579a30c0b433e64023ef61dd7adc0502cd39354e1a7f1341ae84c9cfaf77ef51-exec",
+      "downloadUrl": "https://github.com/awesome-os/buildchain/releases/download/v0.0.0-ta352da03.3d8aaa11.5c12960e.0/manifest"
+    },
+    {
+      "id": "awesome-os/buildchain@v0.0.0-ta352da03.3d8aaa11.5c12960e.0/oci-image-manifest.json",
+      "repo": "buildchain",
+      "tag": "v0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "filename": "oci-image-manifest.json",
+      "target": "any",
+      "sha512": "4a1de232b0f985fc6b16f9f2aea93a3d4c6d9362907f1022bc31250202f84de233b2f980a9b8c19494c0fda76f247a255e6a98e318b49174b76475c1f5979443",
+      "size": 1739,
+      "blobPath": "v11/files/4a/4a1de232b0f985fc6b16f9f2aea93a3d4c6d9362907f1022bc31250202f84de233b2f980a9b8c19494c0fda76f247a255e6a98e318b49174b76475c1f5979443",
+      "downloadUrl": "https://github.com/awesome-os/buildchain/releases/download/v0.0.0-ta352da03.3d8aaa11.5c12960e.0/oci-image-manifest.json"
+    },
+    {
+      "id": "awesome-os/buildchain@v0.0.0-ta352da03.3d8aaa11.5c12960e.0/SHA256SUMS.txt",
+      "repo": "buildchain",
+      "tag": "v0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "sha512": "d18a229f89377641d1ffe065e2f3dcf48a99cda7f6fd7bd20a08162acd49379e29e19ecb32342c485fb2141c71dd36e717eaf0b8364ef3cc8bd407d59c30e407",
+      "size": 389,
+      "blobPath": "v11/files/d1/d18a229f89377641d1ffe065e2f3dcf48a99cda7f6fd7bd20a08162acd49379e29e19ecb32342c485fb2141c71dd36e717eaf0b8364ef3cc8bd407d59c30e407",
+      "downloadUrl": "https://github.com/awesome-os/buildchain/releases/download/v0.0.0-ta352da03.3d8aaa11.5c12960e.0/SHA256SUMS.txt"
+    },
+    {
+      "id": "awesome-os/buildchain@v0.0.0-ta352da03.3d8aaa11.5c12960e.0/win32_x86_64-a352da03.oci.json",
+      "repo": "buildchain",
+      "tag": "v0.0.0-ta352da03.3d8aaa11.5c12960e.0",
+      "filename": "win32_x86_64-a352da03.oci.json",
+      "target": "any",
+      "sha512": "cfead280b9dc5b5a57fdcf8b3b0e5473bd55630c0cc04f63077c096d0d78d57d70d439201b6faf56b62e37e4bd3bd6c5b7f48435b6a9e216844a0b9c0a0aabca",
+      "size": 33616,
+      "blobPath": "v11/files/cf/cfead280b9dc5b5a57fdcf8b3b0e5473bd55630c0cc04f63077c096d0d78d57d70d439201b6faf56b62e37e4bd3bd6c5b7f48435b6a9e216844a0b9c0a0aabca",
+      "downloadUrl": "https://github.com/awesome-os/buildchain/releases/download/v0.0.0-ta352da03.3d8aaa11.5c12960e.0/win32_x86_64-a352da03.oci.json"
+    },
+    {
       "id": "awesome-os/bun-neon@v0.1.0/bun-neon.tar.gz",
       "repo": "bun-neon",
       "tag": "v0.1.0",
@@ -640,6 +717,237 @@
       "size": 5113,
       "blobPath": "v11/files/b6/b66f44997ec0ef18ea7adaef55882f1b2c0b3da0626eaa67fc3a73b6a25f7aaea4cecc220fdb7776242f54430c4d241a56c40a0bdc1fb91f218f4e1f364ec02f",
       "downloadUrl": "https://github.com/awesome-os/bun-neon/releases/download/v0.1.0/v11-tree.json"
+    },
+    {
+      "id": "awesome-os/cap-chromium-content@v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/darwin_arm64-8f81bfde.oci.json",
+      "repo": "cap-chromium-content",
+      "tag": "v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0",
+      "filename": "darwin_arm64-8f81bfde.oci.json",
+      "target": "macos-arm64",
+      "sha512": "09fbd3962a4921378f1fefe7108591de134c33265e9ef388854bc23a3122d326a9819ace0fa6fd74d7cf5225b033ff016739d57a8b407af741d7ed72547266f6",
+      "size": 22479,
+      "blobPath": "v11/files/09/09fbd3962a4921378f1fefe7108591de134c33265e9ef388854bc23a3122d326a9819ace0fa6fd74d7cf5225b033ff016739d57a8b407af741d7ed72547266f6",
+      "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/darwin_arm64-8f81bfde.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-chromium-content@v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/linux_aarch64-8f81bfde.oci.json",
+      "repo": "cap-chromium-content",
+      "tag": "v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0",
+      "filename": "linux_aarch64-8f81bfde.oci.json",
+      "target": "linux-x64",
+      "sha512": "09fbd3962a4921378f1fefe7108591de134c33265e9ef388854bc23a3122d326a9819ace0fa6fd74d7cf5225b033ff016739d57a8b407af741d7ed72547266f6",
+      "size": 22479,
+      "blobPath": "v11/files/09/09fbd3962a4921378f1fefe7108591de134c33265e9ef388854bc23a3122d326a9819ace0fa6fd74d7cf5225b033ff016739d57a8b407af741d7ed72547266f6",
+      "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/linux_aarch64-8f81bfde.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-chromium-content@v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/linux_x86_64-8f81bfde.oci.json",
+      "repo": "cap-chromium-content",
+      "tag": "v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0",
+      "filename": "linux_x86_64-8f81bfde.oci.json",
+      "target": "linux-x64",
+      "sha512": "09fbd3962a4921378f1fefe7108591de134c33265e9ef388854bc23a3122d326a9819ace0fa6fd74d7cf5225b033ff016739d57a8b407af741d7ed72547266f6",
+      "size": 22479,
+      "blobPath": "v11/files/09/09fbd3962a4921378f1fefe7108591de134c33265e9ef388854bc23a3122d326a9819ace0fa6fd74d7cf5225b033ff016739d57a8b407af741d7ed72547266f6",
+      "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/linux_x86_64-8f81bfde.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-chromium-content@v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/manifest",
+      "repo": "cap-chromium-content",
+      "tag": "v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0",
+      "filename": "manifest",
+      "target": "any",
+      "sha512": "ee1c3d834ab0e978240f73e72d4a27dd5993d04ebf08c2406e53713230f6bc827e6a90c5d3377647dc09493eb2158d7d185f166f4d8f481cffda98e28f8b0485",
+      "size": 739,
+      "blobPath": "v11/files/ee/ee1c3d834ab0e978240f73e72d4a27dd5993d04ebf08c2406e53713230f6bc827e6a90c5d3377647dc09493eb2158d7d185f166f4d8f481cffda98e28f8b0485-exec",
+      "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/manifest"
+    },
+    {
+      "id": "awesome-os/cap-chromium-content@v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/oci-image-manifest.json",
+      "repo": "cap-chromium-content",
+      "tag": "v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0",
+      "filename": "oci-image-manifest.json",
+      "target": "any",
+      "sha512": "56b523a5132a8c8775c921cc57d8eaaee647f449592836e3b1852cc2964afbcdd93ba88676d5d42c8ba7e28ccb89200880e7086313ebd79efb0f1837024579ba",
+      "size": 1766,
+      "blobPath": "v11/files/56/56b523a5132a8c8775c921cc57d8eaaee647f449592836e3b1852cc2964afbcdd93ba88676d5d42c8ba7e28ccb89200880e7086313ebd79efb0f1837024579ba",
+      "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/oci-image-manifest.json"
+    },
+    {
+      "id": "awesome-os/cap-chromium-content@v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/SHA256SUMS.txt",
+      "repo": "cap-chromium-content",
+      "tag": "v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "sha512": "2df244e9b72c504a687c686a87081f1a50947da38e63369759273a58022dbdca56ec4662a493e9ec122bca1c45baace7f327e333e15236716df9061b221ce645",
+      "size": 389,
+      "blobPath": "v11/files/2d/2df244e9b72c504a687c686a87081f1a50947da38e63369759273a58022dbdca56ec4662a493e9ec122bca1c45baace7f327e333e15236716df9061b221ce645",
+      "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/SHA256SUMS.txt"
+    },
+    {
+      "id": "awesome-os/cap-chromium-content@v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/win32_x86_64-8f81bfde.oci.json",
+      "repo": "cap-chromium-content",
+      "tag": "v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0",
+      "filename": "win32_x86_64-8f81bfde.oci.json",
+      "target": "any",
+      "sha512": "09fbd3962a4921378f1fefe7108591de134c33265e9ef388854bc23a3122d326a9819ace0fa6fd74d7cf5225b033ff016739d57a8b407af741d7ed72547266f6",
+      "size": 22479,
+      "blobPath": "v11/files/09/09fbd3962a4921378f1fefe7108591de134c33265e9ef388854bc23a3122d326a9819ace0fa6fd74d7cf5225b033ff016739d57a8b407af741d7ed72547266f6",
+      "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t8f81bfde.02b571c0.2df4ad3a.0/win32_x86_64-8f81bfde.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-dawn@v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/darwin_arm64-bd76ea02.oci.json",
+      "repo": "cap-dawn",
+      "tag": "v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0",
+      "filename": "darwin_arm64-bd76ea02.oci.json",
+      "target": "macos-arm64",
+      "sha512": "98d4aa3d371a5180b4d0ea0064418168d575ca11bbd2ab6674a2587d94c90ac3bee294686787cd3f959e8333d2b127a21920a83d5f2c424228b7da4b5dcb78e9",
+      "size": 23271,
+      "blobPath": "v11/files/98/98d4aa3d371a5180b4d0ea0064418168d575ca11bbd2ab6674a2587d94c90ac3bee294686787cd3f959e8333d2b127a21920a83d5f2c424228b7da4b5dcb78e9",
+      "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/darwin_arm64-bd76ea02.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-dawn@v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/linux_aarch64-bd76ea02.oci.json",
+      "repo": "cap-dawn",
+      "tag": "v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0",
+      "filename": "linux_aarch64-bd76ea02.oci.json",
+      "target": "linux-x64",
+      "sha512": "98d4aa3d371a5180b4d0ea0064418168d575ca11bbd2ab6674a2587d94c90ac3bee294686787cd3f959e8333d2b127a21920a83d5f2c424228b7da4b5dcb78e9",
+      "size": 23271,
+      "blobPath": "v11/files/98/98d4aa3d371a5180b4d0ea0064418168d575ca11bbd2ab6674a2587d94c90ac3bee294686787cd3f959e8333d2b127a21920a83d5f2c424228b7da4b5dcb78e9",
+      "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/linux_aarch64-bd76ea02.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-dawn@v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/linux_x86_64-bd76ea02.oci.json",
+      "repo": "cap-dawn",
+      "tag": "v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0",
+      "filename": "linux_x86_64-bd76ea02.oci.json",
+      "target": "linux-x64",
+      "sha512": "98d4aa3d371a5180b4d0ea0064418168d575ca11bbd2ab6674a2587d94c90ac3bee294686787cd3f959e8333d2b127a21920a83d5f2c424228b7da4b5dcb78e9",
+      "size": 23271,
+      "blobPath": "v11/files/98/98d4aa3d371a5180b4d0ea0064418168d575ca11bbd2ab6674a2587d94c90ac3bee294686787cd3f959e8333d2b127a21920a83d5f2c424228b7da4b5dcb78e9",
+      "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/linux_x86_64-bd76ea02.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-dawn@v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/manifest",
+      "repo": "cap-dawn",
+      "tag": "v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0",
+      "filename": "manifest",
+      "target": "any",
+      "sha512": "0e636e96b9116368c480bd79a90f52eac57829d31b1b339b2a5b902811fe04eac9a31548b32e61723f9f4ee2979ef59f3cbafe6a882393d03ea5437c256f6a53",
+      "size": 715,
+      "blobPath": "v11/files/0e/0e636e96b9116368c480bd79a90f52eac57829d31b1b339b2a5b902811fe04eac9a31548b32e61723f9f4ee2979ef59f3cbafe6a882393d03ea5437c256f6a53-exec",
+      "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/manifest"
+    },
+    {
+      "id": "awesome-os/cap-dawn@v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/oci-image-manifest.json",
+      "repo": "cap-dawn",
+      "tag": "v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0",
+      "filename": "oci-image-manifest.json",
+      "target": "any",
+      "sha512": "aef6919b84e3b18c52c046412d564d9fd1461a26c33c8b5be9cbf3b59e7bfeecef5e24a181894378632f7afb9a83ac927c7395bfb309bf3cfec2203a6d151c38",
+      "size": 1756,
+      "blobPath": "v11/files/ae/aef6919b84e3b18c52c046412d564d9fd1461a26c33c8b5be9cbf3b59e7bfeecef5e24a181894378632f7afb9a83ac927c7395bfb309bf3cfec2203a6d151c38",
+      "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/oci-image-manifest.json"
+    },
+    {
+      "id": "awesome-os/cap-dawn@v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/SHA256SUMS.txt",
+      "repo": "cap-dawn",
+      "tag": "v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "sha512": "609d5a855acb0efe3608ea793066f690cee154aece1b513859033eceb06addba0adb89169475f57420488219800f0542f50066888d344471af777c8fa902b894",
+      "size": 389,
+      "blobPath": "v11/files/60/609d5a855acb0efe3608ea793066f690cee154aece1b513859033eceb06addba0adb89169475f57420488219800f0542f50066888d344471af777c8fa902b894",
+      "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/SHA256SUMS.txt"
+    },
+    {
+      "id": "awesome-os/cap-dawn@v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/win32_x86_64-bd76ea02.oci.json",
+      "repo": "cap-dawn",
+      "tag": "v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0",
+      "filename": "win32_x86_64-bd76ea02.oci.json",
+      "target": "any",
+      "sha512": "98d4aa3d371a5180b4d0ea0064418168d575ca11bbd2ab6674a2587d94c90ac3bee294686787cd3f959e8333d2b127a21920a83d5f2c424228b7da4b5dcb78e9",
+      "size": 23271,
+      "blobPath": "v11/files/98/98d4aa3d371a5180b4d0ea0064418168d575ca11bbd2ab6674a2587d94c90ac3bee294686787cd3f959e8333d2b127a21920a83d5f2c424228b7da4b5dcb78e9",
+      "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tbd76ea02.c9a425c5.2a0148d0.0/win32_x86_64-bd76ea02.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-skia@v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/darwin_arm64-7321d7bd.oci.json",
+      "repo": "cap-skia",
+      "tag": "v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0",
+      "filename": "darwin_arm64-7321d7bd.oci.json",
+      "target": "macos-arm64",
+      "sha512": "83a1a2b47bd84123e17cd39713caebc58470490f7f9187a9c42a471f75862e90f815ebe254cb94b896b8e6e812eb2c5e7ce0989b54f603d54801ea6b88464689",
+      "size": 21407,
+      "blobPath": "v11/files/83/83a1a2b47bd84123e17cd39713caebc58470490f7f9187a9c42a471f75862e90f815ebe254cb94b896b8e6e812eb2c5e7ce0989b54f603d54801ea6b88464689",
+      "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/darwin_arm64-7321d7bd.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-skia@v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/linux_aarch64-7321d7bd.oci.json",
+      "repo": "cap-skia",
+      "tag": "v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0",
+      "filename": "linux_aarch64-7321d7bd.oci.json",
+      "target": "linux-x64",
+      "sha512": "83a1a2b47bd84123e17cd39713caebc58470490f7f9187a9c42a471f75862e90f815ebe254cb94b896b8e6e812eb2c5e7ce0989b54f603d54801ea6b88464689",
+      "size": 21407,
+      "blobPath": "v11/files/83/83a1a2b47bd84123e17cd39713caebc58470490f7f9187a9c42a471f75862e90f815ebe254cb94b896b8e6e812eb2c5e7ce0989b54f603d54801ea6b88464689",
+      "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/linux_aarch64-7321d7bd.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-skia@v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/linux_x86_64-7321d7bd.oci.json",
+      "repo": "cap-skia",
+      "tag": "v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0",
+      "filename": "linux_x86_64-7321d7bd.oci.json",
+      "target": "linux-x64",
+      "sha512": "83a1a2b47bd84123e17cd39713caebc58470490f7f9187a9c42a471f75862e90f815ebe254cb94b896b8e6e812eb2c5e7ce0989b54f603d54801ea6b88464689",
+      "size": 21407,
+      "blobPath": "v11/files/83/83a1a2b47bd84123e17cd39713caebc58470490f7f9187a9c42a471f75862e90f815ebe254cb94b896b8e6e812eb2c5e7ce0989b54f603d54801ea6b88464689",
+      "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/linux_x86_64-7321d7bd.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-skia@v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/manifest",
+      "repo": "cap-skia",
+      "tag": "v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0",
+      "filename": "manifest",
+      "target": "any",
+      "sha512": "29e40c8b20dce58514f981ec5c2739df04d387078783e0d898788ce15d9b15bfed352e5ffca8e0b4a31be06dc61946688dba6bda30463e1797d3599cad884eab",
+      "size": 715,
+      "blobPath": "v11/files/29/29e40c8b20dce58514f981ec5c2739df04d387078783e0d898788ce15d9b15bfed352e5ffca8e0b4a31be06dc61946688dba6bda30463e1797d3599cad884eab-exec",
+      "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/manifest"
+    },
+    {
+      "id": "awesome-os/cap-skia@v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/oci-image-manifest.json",
+      "repo": "cap-skia",
+      "tag": "v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0",
+      "filename": "oci-image-manifest.json",
+      "target": "any",
+      "sha512": "af97def46a24e3e368b677191a02f866cfd637b22af09402b52de326fbb6a8ea52f6825db58ee4c2d2e14f72af12a2006a365e62867c29a3fa08d4f499e48719",
+      "size": 1758,
+      "blobPath": "v11/files/af/af97def46a24e3e368b677191a02f866cfd637b22af09402b52de326fbb6a8ea52f6825db58ee4c2d2e14f72af12a2006a365e62867c29a3fa08d4f499e48719",
+      "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/oci-image-manifest.json"
+    },
+    {
+      "id": "awesome-os/cap-skia@v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/SHA256SUMS.txt",
+      "repo": "cap-skia",
+      "tag": "v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "sha512": "e2d1413ad927325eec5c493d5c2541e3b9330ddd461aca328c7b43c0d9f64912bab8c170788616241aa43be08c075303ccc9fdda37ee7c3b3c6bdf599a5f48bd",
+      "size": 389,
+      "blobPath": "v11/files/e2/e2d1413ad927325eec5c493d5c2541e3b9330ddd461aca328c7b43c0d9f64912bab8c170788616241aa43be08c075303ccc9fdda37ee7c3b3c6bdf599a5f48bd",
+      "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/SHA256SUMS.txt"
+    },
+    {
+      "id": "awesome-os/cap-skia@v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/win32_x86_64-7321d7bd.oci.json",
+      "repo": "cap-skia",
+      "tag": "v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0",
+      "filename": "win32_x86_64-7321d7bd.oci.json",
+      "target": "any",
+      "sha512": "83a1a2b47bd84123e17cd39713caebc58470490f7f9187a9c42a471f75862e90f815ebe254cb94b896b8e6e812eb2c5e7ce0989b54f603d54801ea6b88464689",
+      "size": 21407,
+      "blobPath": "v11/files/83/83a1a2b47bd84123e17cd39713caebc58470490f7f9187a9c42a471f75862e90f815ebe254cb94b896b8e6e812eb2c5e7ce0989b54f603d54801ea6b88464689",
+      "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-t7321d7bd.fc0c2bc9.bf31f875.0/win32_x86_64-7321d7bd.oci.json"
     },
     {
       "id": "awesome-os/cargo@v0.1.0/cargo-linux-x86_64",
@@ -1335,14 +1643,58 @@
       "downloadUrl": "https://github.com/awesome-os/devtools/releases/download/v11-devtools-launchers-latest/SHA512SUMS.txt"
     },
     {
+      "id": "awesome-os/distro@v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0/awesome-os-live.iso",
+      "repo": "distro",
+      "tag": "v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0",
+      "filename": "awesome-os-live.iso",
+      "target": "any",
+      "sha512": "3bf9af13720ef7b235a0739aaf59c55e3bf5d0e6ae9bf9ce15ac486d9de149aa295648441ba241f2ac842c280fa9ed303f4aab0cd2f7dc900d24753ffb4e6c31",
+      "size": 102553600,
+      "blobPath": "v11/files/3b/3bf9af13720ef7b235a0739aaf59c55e3bf5d0e6ae9bf9ce15ac486d9de149aa295648441ba241f2ac842c280fa9ed303f4aab0cd2f7dc900d24753ffb4e6c31",
+      "downloadUrl": "https://github.com/awesome-os/distro/releases/download/v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0/awesome-os-live.iso"
+    },
+    {
+      "id": "awesome-os/distro@v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0/capabilities.lock",
+      "repo": "distro",
+      "tag": "v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0",
+      "filename": "capabilities.lock",
+      "target": "any",
+      "sha512": "f7804d6f68f3d852c18dcd70d3420890a205c22e7958b28de68f8499a9175d6ce9995dc5be02ab756e348c09547c144c54eedae5078de23fc03b8db754223277",
+      "size": 6729,
+      "blobPath": "v11/files/f7/f7804d6f68f3d852c18dcd70d3420890a205c22e7958b28de68f8499a9175d6ce9995dc5be02ab756e348c09547c144c54eedae5078de23fc03b8db754223277",
+      "downloadUrl": "https://github.com/awesome-os/distro/releases/download/v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0/capabilities.lock"
+    },
+    {
+      "id": "awesome-os/distro@v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0/ISO-SHA256SUMS.txt",
+      "repo": "distro",
+      "tag": "v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0",
+      "filename": "ISO-SHA256SUMS.txt",
+      "target": "any",
+      "sha512": "6047b27ca9696ebdb8d6faa645724351b8d28f6bf1cd458192ef06b154d595095501cc6ecfc5efe8e411f97fb80bd0e72485ff3ea8f7e809da1343efa52bea5e",
+      "size": 86,
+      "blobPath": "v11/files/60/6047b27ca9696ebdb8d6faa645724351b8d28f6bf1cd458192ef06b154d595095501cc6ecfc5efe8e411f97fb80bd0e72485ff3ea8f7e809da1343efa52bea5e",
+      "downloadUrl": "https://github.com/awesome-os/distro/releases/download/v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0/ISO-SHA256SUMS.txt"
+    },
+    {
+      "id": "awesome-os/distro@v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0/manifest",
+      "repo": "distro",
+      "tag": "v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0",
+      "filename": "manifest",
+      "target": "any",
+      "sha512": "32154a356cd946f2b06a2252d07e3f8e2512172258966e701ac8077fd81ee8b3162a43d99185f0d4907fd642ba0b2c0638fc51bef1819a5fe96c018672e55079",
+      "size": 787,
+      "blobPath": "v11/files/32/32154a356cd946f2b06a2252d07e3f8e2512172258966e701ac8077fd81ee8b3162a43d99185f0d4907fd642ba0b2c0638fc51bef1819a5fe96c018672e55079-exec",
+      "downloadUrl": "https://github.com/awesome-os/distro/releases/download/v0.0.0-t349d4a92.c7dc4838.d8bbe14c.0/manifest"
+    },
+    {
       "id": "awesome-os/dockerimages@v11-oci-latest/holo-cpp-linux-amd64.oci.tar.gz",
       "repo": "dockerimages",
       "tag": "v11-oci-latest",
       "filename": "holo-cpp-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "be4a9b76bb335cc46427b5b18d3a1ce205ba9993849a681061d87d558c2866ea05ea636cbabcfb3dffc8ef76f5c1202cab2dc1c0e3147e42a1180e86e1642f24",
-      "size": 7564346,
-      "blobPath": "v11/files/be/be4a9b76bb335cc46427b5b18d3a1ce205ba9993849a681061d87d558c2866ea05ea636cbabcfb3dffc8ef76f5c1202cab2dc1c0e3147e42a1180e86e1642f24",
+      "sha512": "929c5667341061c359e4aa608f4e244cd02bcb0e30358fe52c7e2c0c9de8d5da4c101667b0a8b5bd92849e2fd54a88923a42caab16bf87d8e10416a1c739287b",
+      "size": 7565423,
+      "blobPath": "v11/files/92/929c5667341061c359e4aa608f4e244cd02bcb0e30358fe52c7e2c0c9de8d5da4c101667b0a8b5bd92849e2fd54a88923a42caab16bf87d8e10416a1c739287b",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-cpp-linux-amd64.oci.tar.gz"
     },
     {
@@ -1351,9 +1703,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-e2e-lite-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "cfbb8719940cbdf239dd98ddf30c3d4f1454c521d61a410fc3727dad6a17c4415b0b896de8b24d48d56fbad1039a3e43d847b1b4aa0a0eb1f24ac16b0bea1ee3",
-      "size": 70977698,
-      "blobPath": "v11/files/cf/cfbb8719940cbdf239dd98ddf30c3d4f1454c521d61a410fc3727dad6a17c4415b0b896de8b24d48d56fbad1039a3e43d847b1b4aa0a0eb1f24ac16b0bea1ee3",
+      "sha512": "4a9b692e907ef6782652b1f145e924c68c76c14288f8d2d81ca7e8630d031e1f50a0207d49a44a8b15d06258825c0ffe9d738d636139c408fee279e5864a8ae8",
+      "size": 71142659,
+      "blobPath": "v11/files/4a/4a9b692e907ef6782652b1f145e924c68c76c14288f8d2d81ca7e8630d031e1f50a0207d49a44a8b15d06258825c0ffe9d738d636139c408fee279e5864a8ae8",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-e2e-lite-linux-amd64.oci.tar.gz"
     },
     {
@@ -1362,9 +1714,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-e2e-runner-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "052078d859b5741debffe4f691870de1a38e8cdac5733ade3663ad82deb32560fe1a3a137fd93ce7691c8e6aa3f31d673965e106ae09ac5138b4766e0daa2ee8",
-      "size": 258628050,
-      "blobPath": "v11/files/05/052078d859b5741debffe4f691870de1a38e8cdac5733ade3663ad82deb32560fe1a3a137fd93ce7691c8e6aa3f31d673965e106ae09ac5138b4766e0daa2ee8",
+      "sha512": "2f74d9bffec499fba35be3031396690ff10238f1fc20fa0b9209b9043d4b17b1df3d6c27b9c239fd5222cc552f1f902c283c30175ecefa87d957b92b689e2699",
+      "size": 258789019,
+      "blobPath": "v11/files/2f/2f74d9bffec499fba35be3031396690ff10238f1fc20fa0b9209b9043d4b17b1df3d6c27b9c239fd5222cc552f1f902c283c30175ecefa87d957b92b689e2699",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-e2e-runner-linux-amd64.oci.tar.gz"
     },
     {
@@ -1373,9 +1725,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-jvm-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "d9ffd5700b8a432bfbc0e47e26640e53ab73eb7a6e122f719fbe4e05def06a72aa8e9e9a8dc64f70f1c66676aafba76e1af65936227f45cb4c7e6d5f3fbb03c9",
-      "size": 76932706,
-      "blobPath": "v11/files/d9/d9ffd5700b8a432bfbc0e47e26640e53ab73eb7a6e122f719fbe4e05def06a72aa8e9e9a8dc64f70f1c66676aafba76e1af65936227f45cb4c7e6d5f3fbb03c9",
+      "sha512": "73e32c3b398db7de39102f2e94c7bbcc660103b88ff22fe87669fa00adda054b7e234e5282a9eb21fb65cefc9ef92f0ab084a5720d3ecaeef9e628648ecda981",
+      "size": 76932781,
+      "blobPath": "v11/files/73/73e32c3b398db7de39102f2e94c7bbcc660103b88ff22fe87669fa00adda054b7e234e5282a9eb21fb65cefc9ef92f0ab084a5720d3ecaeef9e628648ecda981",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-jvm-linux-amd64.oci.tar.gz"
     },
     {
@@ -1384,9 +1736,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-node-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "b576d56616da224eb04d4895434a43683c69f0ea47761e31555f0e04164571d5a5a603fc641a2c5694d3def80cad529111b4560ff493e8461a9db5cbde78d710",
-      "size": 59650742,
-      "blobPath": "v11/files/b5/b576d56616da224eb04d4895434a43683c69f0ea47761e31555f0e04164571d5a5a603fc641a2c5694d3def80cad529111b4560ff493e8461a9db5cbde78d710",
+      "sha512": "974b0e668eb6824f8e7ec50e6f89405d7d1403379eef5821abc79ce46e0c347a021d1e334522a068d671daafb7dc097a904f2a7b491862da4bb5ad9ec082ff78",
+      "size": 59655280,
+      "blobPath": "v11/files/97/974b0e668eb6824f8e7ec50e6f89405d7d1403379eef5821abc79ce46e0c347a021d1e334522a068d671daafb7dc097a904f2a7b491862da4bb5ad9ec082ff78",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-node-linux-amd64.oci.tar.gz"
     },
     {
@@ -1395,9 +1747,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-php-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "651542eec3c1265ff9fa50e266c0687ff01e1fcc8fd9a9f472f6e3503b147a51fa3c708288b284f3922894ac6d7f07ca49133893797a6028fff37b0de1e9bd25",
-      "size": 50270649,
-      "blobPath": "v11/files/65/651542eec3c1265ff9fa50e266c0687ff01e1fcc8fd9a9f472f6e3503b147a51fa3c708288b284f3922894ac6d7f07ca49133893797a6028fff37b0de1e9bd25",
+      "sha512": "8cf194a0eb080074cd4d31f55df913b21b162867c042564402af5c8882d079fb25ba25a72e4c4e3ce364b3b8d054fc7c30868396cb3c15a23ef953fb60d08fbb",
+      "size": 50407146,
+      "blobPath": "v11/files/8c/8cf194a0eb080074cd4d31f55df913b21b162867c042564402af5c8882d079fb25ba25a72e4c4e3ce364b3b8d054fc7c30868396cb3c15a23ef953fb60d08fbb",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-php-linux-amd64.oci.tar.gz"
     },
     {
@@ -1406,9 +1758,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-py-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "2d4bd900f2f99cc06b0578fdf0bcfd1ef4679c35e9667ad6580d5a667647561a41133b7fb7d910305b92bd3b4d6807733314dfceb51a24e43fb30d6dc80e16c5",
-      "size": 19935391,
-      "blobPath": "v11/files/2d/2d4bd900f2f99cc06b0578fdf0bcfd1ef4679c35e9667ad6580d5a667647561a41133b7fb7d910305b92bd3b4d6807733314dfceb51a24e43fb30d6dc80e16c5",
+      "sha512": "f0adb5092feadd0e37f817c9b863a96679f3e58699794dcd1f5bc43ed32bd274142a4c6f5cabc5c9665cebd600e075c186b434de89e3b95a1d752f986305b07c",
+      "size": 19935241,
+      "blobPath": "v11/files/f0/f0adb5092feadd0e37f817c9b863a96679f3e58699794dcd1f5bc43ed32bd274142a4c6f5cabc5c9665cebd600e075c186b434de89e3b95a1d752f986305b07c",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-py-linux-amd64.oci.tar.gz"
     },
     {
@@ -1417,9 +1769,9 @@
       "tag": "v11-oci-latest",
       "filename": "holo-ruby-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "2829bc8a00ffc3b7edd8b7cd843f412617026ee007f4176247a46aaaba8f0a92634c8ad84333b9c17119e72bce06ea79d35b07d4738774b3fcf571bccc915fd1",
-      "size": 51057851,
-      "blobPath": "v11/files/28/2829bc8a00ffc3b7edd8b7cd843f412617026ee007f4176247a46aaaba8f0a92634c8ad84333b9c17119e72bce06ea79d35b07d4738774b3fcf571bccc915fd1",
+      "sha512": "b9cf52e339db5e557c8b16e0bd521b31f05881b6e64ef18e0b7dc183b7d78a81af1167712f69d7175bba7752d67b07f226be68e7a7a92f56e6eea900fa438cc0",
+      "size": 51057738,
+      "blobPath": "v11/files/b9/b9cf52e339db5e557c8b16e0bd521b31f05881b6e64ef18e0b7dc183b7d78a81af1167712f69d7175bba7752d67b07f226be68e7a7a92f56e6eea900fa438cc0",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/holo-ruby-linux-amd64.oci.tar.gz"
     },
     {
@@ -1428,9 +1780,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-cpp.txt",
       "target": "any",
-      "sha512": "e6c28b1545ab947b794a269b6a7558a8ce8c0dcc0ae8c57463c58a2120fd793dc86cc7e2f2c3d5f50e802125dbb14d8d86f0969df2016f658f7c5f66506602fe",
+      "sha512": "f3eca382d8d01646177d0027bfab7854439241ab0cf2869fe24b5723c8342e193ca7410e543a4526ee6a00673170df9cf8ba1301f87f3afedb13312d52abe0dc",
       "size": 162,
-      "blobPath": "v11/files/e6/e6c28b1545ab947b794a269b6a7558a8ce8c0dcc0ae8c57463c58a2120fd793dc86cc7e2f2c3d5f50e802125dbb14d8d86f0969df2016f658f7c5f66506602fe",
+      "blobPath": "v11/files/f3/f3eca382d8d01646177d0027bfab7854439241ab0cf2869fe24b5723c8342e193ca7410e543a4526ee6a00673170df9cf8ba1301f87f3afedb13312d52abe0dc",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-cpp.txt"
     },
     {
@@ -1439,9 +1791,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-e2e-lite.txt",
       "target": "any",
-      "sha512": "a95db78f22370771d267c85f6bd60fc306230f07804d5f5de9f38141eedec5fc3c77f34365fbd9efbd447e03d43573918115b087d3d9cae1b06353c355969f75",
+      "sha512": "25e96ee011066d424bf3d500477b16b7eb47381c7c08b82a01afcb3d2eaf1335831055dd144779d9977a4eb23100bb7217650732abe96614ea964ea601499b5a",
       "size": 167,
-      "blobPath": "v11/files/a9/a95db78f22370771d267c85f6bd60fc306230f07804d5f5de9f38141eedec5fc3c77f34365fbd9efbd447e03d43573918115b087d3d9cae1b06353c355969f75",
+      "blobPath": "v11/files/25/25e96ee011066d424bf3d500477b16b7eb47381c7c08b82a01afcb3d2eaf1335831055dd144779d9977a4eb23100bb7217650732abe96614ea964ea601499b5a",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-e2e-lite.txt"
     },
     {
@@ -1450,9 +1802,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-e2e-runner.txt",
       "target": "any",
-      "sha512": "0413d64d44aaf113cc820218588ff9f8a99f48f3d3ea97b33658f906569c8d46f81ff9144aba4c24d1a9fc5866f5deb0d9118649206e96a54fae7275087b5365",
+      "sha512": "f090c83b5cf4a07735eb1f9cadccf13b3e459d59092a937fb9eb18e6d0ac257821af064da5268396d35afa2df129c333f45df1ba90c5cd0b6a8861f3321c1036",
       "size": 169,
-      "blobPath": "v11/files/04/0413d64d44aaf113cc820218588ff9f8a99f48f3d3ea97b33658f906569c8d46f81ff9144aba4c24d1a9fc5866f5deb0d9118649206e96a54fae7275087b5365",
+      "blobPath": "v11/files/f0/f090c83b5cf4a07735eb1f9cadccf13b3e459d59092a937fb9eb18e6d0ac257821af064da5268396d35afa2df129c333f45df1ba90c5cd0b6a8861f3321c1036",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-e2e-runner.txt"
     },
     {
@@ -1461,9 +1813,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-jvm.txt",
       "target": "any",
-      "sha512": "669f43b510901b6a319d0b3069a6a061d0518b603620d55b4fe8ef6086136816dfb3dcbd46dd55d8bb6f91f5a52a84332893e3cc28a2516fc23c5ca1e904dc76",
+      "sha512": "cda7a01ec9a20855772c7df92f78496dc682cfc58c8a4aec82442ddc07b376292acb4cdf22edbef0a7ce25260b048000b5090e3041b10167e5d76a8f2480faf8",
       "size": 162,
-      "blobPath": "v11/files/66/669f43b510901b6a319d0b3069a6a061d0518b603620d55b4fe8ef6086136816dfb3dcbd46dd55d8bb6f91f5a52a84332893e3cc28a2516fc23c5ca1e904dc76",
+      "blobPath": "v11/files/cd/cda7a01ec9a20855772c7df92f78496dc682cfc58c8a4aec82442ddc07b376292acb4cdf22edbef0a7ce25260b048000b5090e3041b10167e5d76a8f2480faf8",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-jvm.txt"
     },
     {
@@ -1472,9 +1824,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-node.txt",
       "target": "any",
-      "sha512": "d9a6feb4dcc594fc55c8480d5b22e26f01259fb14cdfe7cab8204eecb21af35f7d7cbb15033ec358e9e912793abbf9b819d7b0a0aaebdfaa7ac21ca6033c2b89",
+      "sha512": "71fb462c9c267129d7e1a912dca1dbf99c3443dbd2fce314ac773228e61d60903447624a27cb361df2e5a38ab83c10c9df708150c7325244d274ba61a89abcca",
       "size": 163,
-      "blobPath": "v11/files/d9/d9a6feb4dcc594fc55c8480d5b22e26f01259fb14cdfe7cab8204eecb21af35f7d7cbb15033ec358e9e912793abbf9b819d7b0a0aaebdfaa7ac21ca6033c2b89",
+      "blobPath": "v11/files/71/71fb462c9c267129d7e1a912dca1dbf99c3443dbd2fce314ac773228e61d60903447624a27cb361df2e5a38ab83c10c9df708150c7325244d274ba61a89abcca",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-node.txt"
     },
     {
@@ -1483,9 +1835,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-php.txt",
       "target": "any",
-      "sha512": "042263ca532f879156afc9dddcabef1425da8bbb4daf93ae535f32dcc53a6aa0e65f9d0b1bb55d66c05456e931d9bac96d65d4930c80cb6844b01325157ab0db",
+      "sha512": "c7320f6a5846505bf83c30dc7b77cf192788615d6b77dff8ef3f9d92b1549c80c3948bfc0e5ee779547e9dc8438961a8f26385520ff7eb1b43dbe9b51c4efbcb",
       "size": 162,
-      "blobPath": "v11/files/04/042263ca532f879156afc9dddcabef1425da8bbb4daf93ae535f32dcc53a6aa0e65f9d0b1bb55d66c05456e931d9bac96d65d4930c80cb6844b01325157ab0db",
+      "blobPath": "v11/files/c7/c7320f6a5846505bf83c30dc7b77cf192788615d6b77dff8ef3f9d92b1549c80c3948bfc0e5ee779547e9dc8438961a8f26385520ff7eb1b43dbe9b51c4efbcb",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-php.txt"
     },
     {
@@ -1494,9 +1846,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-py.txt",
       "target": "any",
-      "sha512": "c550b5b8a055a84635979811c767091eec53e204d391ce37a16b4c040a9d2a38bfb68df69507ea1c6a121ad19ca6542ae7de26719f9518f499006a186967a904",
+      "sha512": "51b4dca0efc995f88eadb5007420a18f9877bf92d8f11f530a3727a70b7a9fc5370b6a0e2a5bd0b8fab7a828f2e30e5923cd417af542638931c1766b7e64df1e",
       "size": 161,
-      "blobPath": "v11/files/c5/c550b5b8a055a84635979811c767091eec53e204d391ce37a16b4c040a9d2a38bfb68df69507ea1c6a121ad19ca6542ae7de26719f9518f499006a186967a904",
+      "blobPath": "v11/files/51/51b4dca0efc995f88eadb5007420a18f9877bf92d8f11f530a3727a70b7a9fc5370b6a0e2a5bd0b8fab7a828f2e30e5923cd417af542638931c1766b7e64df1e",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-py.txt"
     },
     {
@@ -1505,9 +1857,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-holo-ruby.txt",
       "target": "any",
-      "sha512": "b06c06aa80b23010a70c0278569bad5b793dba8408e807ffd1980f9cfab8faf2ef37b43de451c59dc93d4c4db44514e69366dc2f082bba62963f46f7fd549283",
+      "sha512": "163dcc7ba4cbea7f460fe0ee38eb63e5a24676426993b76be6b843805b9aa7ae0ab7d78918dbe7bda3769bc5d0cda38a035b6f30d6cfc55972e2760809efb72b",
       "size": 163,
-      "blobPath": "v11/files/b0/b06c06aa80b23010a70c0278569bad5b793dba8408e807ffd1980f9cfab8faf2ef37b43de451c59dc93d4c4db44514e69366dc2f082bba62963f46f7fd549283",
+      "blobPath": "v11/files/16/163dcc7ba4cbea7f460fe0ee38eb63e5a24676426993b76be6b843805b9aa7ae0ab7d78918dbe7bda3769bc5d0cda38a035b6f30d6cfc55972e2760809efb72b",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-holo-ruby.txt"
     },
     {
@@ -1516,9 +1868,9 @@
       "tag": "v11-oci-latest",
       "filename": "SHA512SUMS-t2linux.txt",
       "target": "linux-x64",
-      "sha512": "822aac97f7d07eab26699aa59ae0b46f64a7ce5037da96bec55ff02f89f7f84d9e60601a14fa69ae168de9cf17a07f17e7f699798413ed624d7113061c5b9d36",
+      "sha512": "f6e1e200432c0664a1f92ef062b94146a24620036a202be7f4bca0a11665f2ac10b1bb4bbe62d8a4e932c7f1b04a0ae4c93ed914605b183305f7621611031e0b",
       "size": 161,
-      "blobPath": "v11/files/82/822aac97f7d07eab26699aa59ae0b46f64a7ce5037da96bec55ff02f89f7f84d9e60601a14fa69ae168de9cf17a07f17e7f699798413ed624d7113061c5b9d36",
+      "blobPath": "v11/files/f6/f6e1e200432c0664a1f92ef062b94146a24620036a202be7f4bca0a11665f2ac10b1bb4bbe62d8a4e932c7f1b04a0ae4c93ed914605b183305f7621611031e0b",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/SHA512SUMS-t2linux.txt"
     },
     {
@@ -1527,9 +1879,9 @@
       "tag": "v11-oci-latest",
       "filename": "t2linux-linux-amd64.oci.tar.gz",
       "target": "linux-x64",
-      "sha512": "400434928db324cfb18a9eb19d3949b99dc81442fcd4cc78bad675b592b5a8df6d14daed75185dd38428727426b519645bbaf3f15204090e8fa62c355657df59",
-      "size": 5177807,
-      "blobPath": "v11/files/40/400434928db324cfb18a9eb19d3949b99dc81442fcd4cc78bad675b592b5a8df6d14daed75185dd38428727426b519645bbaf3f15204090e8fa62c355657df59",
+      "sha512": "6cc5330030d8ab707e7dd39595d33175668b54e75ca6a97785aa449a922458a29480507ce1354d1ce02481edef9046881f6af57e8d9df6247e4c579bcb8e09c2",
+      "size": 5178230,
+      "blobPath": "v11/files/6c/6cc5330030d8ab707e7dd39595d33175668b54e75ca6a97785aa449a922458a29480507ce1354d1ce02481edef9046881f6af57e8d9df6247e4c579bcb8e09c2",
       "downloadUrl": "https://github.com/awesome-os/dockerimages/releases/download/v11-oci-latest/t2linux-linux-amd64.oci.tar.gz"
     },
     {
@@ -2059,6 +2411,105 @@
       "size": 19968,
       "blobPath": "v11/files/9b/9b38cb5193170fe88be6e188d0a8efb87530f8e12e0f4799cb9f704156bc0aeb88aaf80e27d334790ebc4133ab51e389887f865f5486e936479aeffcf97dd3d8-exec",
       "downloadUrl": "https://github.com/awesome-os/just-js/releases/download/v0.1.0/just.exe"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/darwin_arm64-96d8a782.oci.json",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "darwin_arm64-96d8a782.oci.json",
+      "target": "macos-arm64",
+      "sha512": "e9e27985a39e005282b352780b6ded87653ecfbc10894c5e2bca774382fb14d23bf81af3f7307ead3b1600c35097934db3b9de1c9065a63c39a182d09f235543",
+      "size": 18055,
+      "blobPath": "v11/files/e9/e9e27985a39e005282b352780b6ded87653ecfbc10894c5e2bca774382fb14d23bf81af3f7307ead3b1600c35097934db3b9de1c9065a63c39a182d09f235543",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/darwin_arm64-96d8a782.oci.json"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/kernel-meta.json",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "kernel-meta.json",
+      "target": "any",
+      "sha512": "70c394459f55bcff91e3c88741242408eb355e89da6377202de51fe1a8fe1f315f8694c81568fc8e570358aedd40d7fd9b6baeff83e29ff2d60e37af2ef82c00",
+      "size": 265,
+      "blobPath": "v11/files/70/70c394459f55bcff91e3c88741242408eb355e89da6377202de51fe1a8fe1f315f8694c81568fc8e570358aedd40d7fd9b6baeff83e29ff2d60e37af2ef82c00",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/kernel-meta.json"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/linux_aarch64-96d8a782.oci.json",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "linux_aarch64-96d8a782.oci.json",
+      "target": "linux-x64",
+      "sha512": "e9e27985a39e005282b352780b6ded87653ecfbc10894c5e2bca774382fb14d23bf81af3f7307ead3b1600c35097934db3b9de1c9065a63c39a182d09f235543",
+      "size": 18055,
+      "blobPath": "v11/files/e9/e9e27985a39e005282b352780b6ded87653ecfbc10894c5e2bca774382fb14d23bf81af3f7307ead3b1600c35097934db3b9de1c9065a63c39a182d09f235543",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/linux_aarch64-96d8a782.oci.json"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/linux_x86_64-96d8a782.oci.json",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "linux_x86_64-96d8a782.oci.json",
+      "target": "linux-x64",
+      "sha512": "e9e27985a39e005282b352780b6ded87653ecfbc10894c5e2bca774382fb14d23bf81af3f7307ead3b1600c35097934db3b9de1c9065a63c39a182d09f235543",
+      "size": 18055,
+      "blobPath": "v11/files/e9/e9e27985a39e005282b352780b6ded87653ecfbc10894c5e2bca774382fb14d23bf81af3f7307ead3b1600c35097934db3b9de1c9065a63c39a182d09f235543",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/linux_x86_64-96d8a782.oci.json"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/manifest",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "manifest",
+      "target": "any",
+      "sha512": "f2d82396385555c4ee816d295bf676bd50e5c295f37d1caabe26b0ac3a6473d01441a50942b8d88568a3a744f73dc799de9d59847a460efbbe1e8e2baaa63bb2",
+      "size": 803,
+      "blobPath": "v11/files/f2/f2d82396385555c4ee816d295bf676bd50e5c295f37d1caabe26b0ac3a6473d01441a50942b8d88568a3a744f73dc799de9d59847a460efbbe1e8e2baaa63bb2-exec",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/manifest"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/oci-image-manifest.json",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "oci-image-manifest.json",
+      "target": "any",
+      "sha512": "0c66ba6d5222a25a847b651ed28a0434a8efeb837ea8afb4bd2ad72f7464bc01486809df3673091e4bc52f52b60de76b4979c82d659cab6a2f3f33389ad2e93c",
+      "size": 1754,
+      "blobPath": "v11/files/0c/0c66ba6d5222a25a847b651ed28a0434a8efeb837ea8afb4bd2ad72f7464bc01486809df3673091e4bc52f52b60de76b4979c82d659cab6a2f3f33389ad2e93c",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/oci-image-manifest.json"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/SHA256SUMS.txt",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "sha512": "9c95fd327a24cb62e0c7d77b0cc97d01febef5d123cd1ccdb77054d2c2b01fa3b61210a06f210a4d185a32f2f44e7f1910e61397b14474ff490bde9f2b59694c",
+      "size": 469,
+      "blobPath": "v11/files/9c/9c95fd327a24cb62e0c7d77b0cc97d01febef5d123cd1ccdb77054d2c2b01fa3b61210a06f210a4d185a32f2f44e7f1910e61397b14474ff490bde9f2b59694c",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/SHA256SUMS.txt"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/vmlinuz-linux",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "vmlinuz-linux",
+      "target": "linux-x64",
+      "sha512": "55771ee56d8a9c1d80cc089c13829ec062de2d7cd0db88a4b23a4fbc44521769cf178d3d0aa7fd551ed6d927bb246609279963ba39d67fb7b8387ff536b0fea7",
+      "size": 17478144,
+      "blobPath": "v11/files/55/55771ee56d8a9c1d80cc089c13829ec062de2d7cd0db88a4b23a4fbc44521769cf178d3d0aa7fd551ed6d927bb246609279963ba39d67fb7b8387ff536b0fea7-exec",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/vmlinuz-linux"
+    },
+    {
+      "id": "awesome-os/kernel-linux@v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/win32_x86_64-96d8a782.oci.json",
+      "repo": "kernel-linux",
+      "tag": "v0.0.0-t96d8a782.8cd4afeb.714ec0be.0",
+      "filename": "win32_x86_64-96d8a782.oci.json",
+      "target": "any",
+      "sha512": "e9e27985a39e005282b352780b6ded87653ecfbc10894c5e2bca774382fb14d23bf81af3f7307ead3b1600c35097934db3b9de1c9065a63c39a182d09f235543",
+      "size": 18055,
+      "blobPath": "v11/files/e9/e9e27985a39e005282b352780b6ded87653ecfbc10894c5e2bca774382fb14d23bf81af3f7307ead3b1600c35097934db3b9de1c9065a63c39a182d09f235543",
+      "downloadUrl": "https://github.com/awesome-os/kernel-linux/releases/download/v0.0.0-t96d8a782.8cd4afeb.714ec0be.0/win32_x86_64-96d8a782.oci.json"
     },
     {
       "id": "awesome-os/libuv@v0.1.0/libuv-linux-arm64.so",
@@ -3896,6 +4347,105 @@
       "size": 578505,
       "blobPath": "v11/files/ac/acb6fd0452461d497446fb23f5b321f0b9033c21f7867598a416a78691ce196f0cb7171f48ba89f82890324388e11e9ca3911c03da7c0837601463b787365152",
       "downloadUrl": "https://github.com/awesome-os/ts-morph/releases/download/v0.1.0/v11-tree.json"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/BOOTAA64.EFI",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "BOOTAA64.EFI",
+      "target": "any",
+      "sha512": "0abfcb5f9add629fc6c8441043d27c361db22f5a0d9234a108ceabc9796e088ac8eef99a5404623975289075b0953f078e6e03c172cd454aa7a76f583ad3293f",
+      "size": 2560,
+      "blobPath": "v11/files/0a/0abfcb5f9add629fc6c8441043d27c361db22f5a0d9234a108ceabc9796e088ac8eef99a5404623975289075b0953f078e6e03c172cd454aa7a76f583ad3293f",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/BOOTAA64.EFI"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/BOOTX64.EFI",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "BOOTX64.EFI",
+      "target": "any",
+      "sha512": "a1b5caa4cbb1b3dda238823050ed0bbe0b87e416d3fb2f35980ef57484bf411ad13033fd1d4e3ba9c94c99a41a9f4b11f5b5f3966e5d7e401ccd6d670c2d27d0",
+      "size": 2560,
+      "blobPath": "v11/files/a1/a1b5caa4cbb1b3dda238823050ed0bbe0b87e416d3fb2f35980ef57484bf411ad13033fd1d4e3ba9c94c99a41a9f4b11f5b5f3966e5d7e401ccd6d670c2d27d0",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/BOOTX64.EFI"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/darwin_arm64-867ba3d5.oci.json",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "darwin_arm64-867ba3d5.oci.json",
+      "target": "macos-arm64",
+      "sha512": "9a73bfb8b4ef1e3d004bcd26cb12b2361a69e58b33f38afe512bec35d06f061ba77e10f46892b6571f30041f31b84c199f049040dc0d28bdd87ebd1eeab23042",
+      "size": 40011,
+      "blobPath": "v11/files/9a/9a73bfb8b4ef1e3d004bcd26cb12b2361a69e58b33f38afe512bec35d06f061ba77e10f46892b6571f30041f31b84c199f049040dc0d28bdd87ebd1eeab23042",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/darwin_arm64-867ba3d5.oci.json"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/linux_aarch64-867ba3d5.oci.json",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "linux_aarch64-867ba3d5.oci.json",
+      "target": "linux-x64",
+      "sha512": "9a73bfb8b4ef1e3d004bcd26cb12b2361a69e58b33f38afe512bec35d06f061ba77e10f46892b6571f30041f31b84c199f049040dc0d28bdd87ebd1eeab23042",
+      "size": 40011,
+      "blobPath": "v11/files/9a/9a73bfb8b4ef1e3d004bcd26cb12b2361a69e58b33f38afe512bec35d06f061ba77e10f46892b6571f30041f31b84c199f049040dc0d28bdd87ebd1eeab23042",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/linux_aarch64-867ba3d5.oci.json"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/linux_x86_64-867ba3d5.oci.json",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "linux_x86_64-867ba3d5.oci.json",
+      "target": "linux-x64",
+      "sha512": "9a73bfb8b4ef1e3d004bcd26cb12b2361a69e58b33f38afe512bec35d06f061ba77e10f46892b6571f30041f31b84c199f049040dc0d28bdd87ebd1eeab23042",
+      "size": 40011,
+      "blobPath": "v11/files/9a/9a73bfb8b4ef1e3d004bcd26cb12b2361a69e58b33f38afe512bec35d06f061ba77e10f46892b6571f30041f31b84c199f049040dc0d28bdd87ebd1eeab23042",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/linux_x86_64-867ba3d5.oci.json"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/manifest",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "manifest",
+      "target": "any",
+      "sha512": "491f5031d26911886e6c897ea567a0652a9527191d23987476e01c0574851203e4ea6f6a5d3266d31970551e843a5aac2f8e1f69a876cc35f7c8eae4bc057c14",
+      "size": 884,
+      "blobPath": "v11/files/49/491f5031d26911886e6c897ea567a0652a9527191d23987476e01c0574851203e4ea6f6a5d3266d31970551e843a5aac2f8e1f69a876cc35f7c8eae4bc057c14-exec",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/manifest"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/oci-image-manifest.json",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "oci-image-manifest.json",
+      "target": "any",
+      "sha512": "22e7648dc3bfe2789451408f8ac3bae3d2bad2ecbea1a447bcfdc277dd4f96f9ef1db0eccaea3469ccbccaef970586b68cf8cb006f710bc017b871893f39c151",
+      "size": 1744,
+      "blobPath": "v11/files/22/22e7648dc3bfe2789451408f8ac3bae3d2bad2ecbea1a447bcfdc277dd4f96f9ef1db0eccaea3469ccbccaef970586b68cf8cb006f710bc017b871893f39c151",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/oci-image-manifest.json"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/SHA256SUMS.txt",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "sha512": "41e33b92168aa145cd065bd10797005acb453c27e01c18572768d3ec0a300160adc4d4f8b01cf6c5115eceee409aab8cce205591d6cf57c3cc0b399aafd9db92",
+      "size": 546,
+      "blobPath": "v11/files/41/41e33b92168aa145cd065bd10797005acb453c27e01c18572768d3ec0a300160adc4d4f8b01cf6c5115eceee409aab8cce205591d6cf57c3cc0b399aafd9db92",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/SHA256SUMS.txt"
+    },
+    {
+      "id": "awesome-os/ttfx-bootloader@v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/win32_x86_64-867ba3d5.oci.json",
+      "repo": "ttfx-bootloader",
+      "tag": "v0.0.0-t867ba3d5.672d7d3d.94347ca9.0",
+      "filename": "win32_x86_64-867ba3d5.oci.json",
+      "target": "any",
+      "sha512": "9a73bfb8b4ef1e3d004bcd26cb12b2361a69e58b33f38afe512bec35d06f061ba77e10f46892b6571f30041f31b84c199f049040dc0d28bdd87ebd1eeab23042",
+      "size": 40011,
+      "blobPath": "v11/files/9a/9a73bfb8b4ef1e3d004bcd26cb12b2361a69e58b33f38afe512bec35d06f061ba77e10f46892b6571f30041f31b84c199f049040dc0d28bdd87ebd1eeab23042",
+      "downloadUrl": "https://github.com/awesome-os/ttfx-bootloader/releases/download/v0.0.0-t867ba3d5.672d7d3d.94347ca9.0/win32_x86_64-867ba3d5.oci.json"
     },
     {
       "id": "awesome-os/unity-vscode@v0.1.0/SHA256SUMS.txt",
