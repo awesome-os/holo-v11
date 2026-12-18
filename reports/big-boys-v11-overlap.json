@@ -372,7 +372,7 @@
         "npm-top-native",
         "gpu-compute-stack"
       ],
-      "v11MaxVersion": "1.4.371"
+      "v11MaxVersion": "1.4.372"
     },
     {
       "lib": "brotli",
@@ -438,7 +438,7 @@
         "pypi-top-wheels",
         "php-top-native"
       ],
-      "v11MaxVersion": "3.2.1"
+      "v11MaxVersion": "3.2.2"
     },
     {
       "lib": "libpng",
@@ -601,7 +601,7 @@
         "vcpkg-top100",
         "gpu-compute-stack"
       ],
-      "v11MaxVersion": "1.4.371"
+      "v11MaxVersion": "1.4.372"
     },
     {
       "lib": "lz4",

@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-12-17T10:52:31.546Z",
+  "generatedAt": "2026-12-18T10:26:32.995Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
@@ -12,9 +12,9 @@
     "totalLadybirdDeps": 49,
     "coveredInV11": 34,
     "overlapPercent": 69.39,
-    "raisedFromV11": 23,
+    "raisedFromV11": 24,
     "raisedFromLadybird": 0,
-    "equalAtMax": 11,
+    "equalAtMax": 10,
     "ladybirdCustomPins": 15
   },
   "libraries": [
@@ -231,9 +231,9 @@
       "name": "libjpeg-turbo",
       "v11Name": "libjpeg-turbo",
       "ladybirdVersion": "3.2.1#0",
-      "v11Version": "3.2.1",
-      "maxVersion": "3.2.1",
-      "winner": "equal",
+      "v11Version": "3.2.2",
+      "maxVersion": "3.2.2",
+      "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
         "ladybird"
@@ -514,8 +514,8 @@
       "name": "vulkan",
       "v11Name": "vulkan-loader",
       "ladybirdVersion": "2023-12-17#0",
-      "v11Version": "1.4.371",
-      "maxVersion": "1.4.371",
+      "v11Version": "1.4.372",
+      "maxVersion": "1.4.372",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
@@ -526,8 +526,8 @@
       "name": "vulkan-headers",
       "v11Name": "vulkan-headers",
       "ladybirdVersion": "1.4.363.0#0",
-      "v11Version": "1.4.371",
-      "maxVersion": "1.4.371",
+      "v11Version": "1.4.372",
+      "maxVersion": "1.4.372",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
