@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-18T17:16:30.362Z",
+  "generatedAt": "2026-12-18T21:30:44.491Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -99,15 +99,15 @@
       "compiledBinaries": 536,
       "shardReceipts": 58
     },
-    "casForwardHash": "3deab7618cb7426fc56fd1e31e960fe7b40788704085d2c6fd8e08fc9ea6eba5ceb905b5a63afcef2a7801f627406f2e4d4ec0687e173bfff1e025fb76f6c9b1"
+    "casForwardHash": "13fe590a08a802d3d1343b5c1cceb0e0ba11f970a29fbfaa2aaa0a6fb748eff43e89387c8e79b478837de5bd88b622300c919cc41b1b77b164cb80735e55f3b4"
   },
   "dedup": {
     "totalAssets": 958,
     "uniqueSha512Blobs": 929,
     "dedupedBlobs": 29,
-    "rawTotalMb": 2537.51,
-    "uniqueTotalMb": 2462.9,
-    "savedMb": 74.61,
+    "rawTotalMb": 2537.57,
+    "uniqueTotalMb": 2462.92,
+    "savedMb": 74.65,
     "dedupRatioPct": 2.94,
     "dupV8Bytes": 0,
     "b8gGhostRemnants": 0
@@ -122,11 +122,11 @@
       "completedLatestRepos": 12,
       "totalSampledRuns": 120
     },
-    "p50DurationSec": 30,
-    "p95DurationSec": 358,
+    "p50DurationSec": 32,
+    "p95DurationSec": 366,
     "overallPassRatePct": 92.4,
     "latestFleetPassRatePct": 100,
-    "apiRateRemaining": 4852,
+    "apiRateRemaining": 4843,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -230,16 +230,16 @@
         "latestStatus": "completed",
         "latestConclusion": "success",
         "latestWorkflow": "Continuous Ratification & Audit Stack Hub",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50347163411",
-        "latestUpdatedAt": "2026-12-18T17:15:26Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50392256123",
+        "latestUpdatedAt": "2026-12-18T21:29:54Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 9,
         "failingCount": 0,
         "passRatePct": 100,
-        "p50DurationSec": 32,
-        "p95DurationSec": 150,
-        "lastDurationSec": 26
+        "p50DurationSec": 44,
+        "p95DurationSec": 367,
+        "lastDurationSec": 24
       },
       {
         "repo": "maintenance-workflows",
@@ -293,17 +293,17 @@
         "repo": "installer",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50290472914",
-        "latestUpdatedAt": "2026-12-18T11:58:32Z",
+        "latestWorkflow": "Holo-CI",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50390387149",
+        "latestUpdatedAt": "2026-12-18T21:18:24Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 9,
         "failingCount": 1,
         "passRatePct": 90,
-        "p50DurationSec": 24,
-        "p95DurationSec": 28,
-        "lastDurationSec": 24
+        "p50DurationSec": 23,
+        "p95DurationSec": 42,
+        "lastDurationSec": 15
       },
       {
         "repo": "deployment",
