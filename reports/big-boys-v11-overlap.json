@@ -672,7 +672,7 @@
         "pypi-top-wheels",
         "gpu-compute-stack"
       ],
-      "v11MaxVersion": "4.5.1"
+      "v11MaxVersion": "4.5.2"
     },
     {
       "lib": "dav1d",
@@ -823,7 +823,7 @@
         "npm-top-native",
         "pypi-top-wheels"
       ],
-      "v11MaxVersion": "37.0"
+      "v11MaxVersion": "37.1"
     },
     {
       "lib": "simdjson",

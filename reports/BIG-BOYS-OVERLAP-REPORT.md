@@ -56,7 +56,7 @@
 | `v8` | 8/24 | chromium, electron, nwjs, nodejs, deno, lo, npm-top-native, ruby-top-native | `16.0.88+ (awesome-os/libv8_monolith / Chromium 160 Canary)` |
 | `freetype` | 7/24 | chromium, firefox, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `2.15.0` |
 | `simdutf` | 7/24 | electron, nodejs, bun, ladybird, lo, vcpkg-top100, npm-top-native | `9.5.1` |
-| `cmake` | 6/24 | llama-cpp, vllm, rust-cargo, vcpkg-top100, pypi-top-wheels, gpu-compute-stack | `4.5.1` |
+| `cmake` | 6/24 | llama-cpp, vllm, rust-cargo, vcpkg-top100, pypi-top-wheels, gpu-compute-stack | `4.5.2` |
 | `dav1d` | 6/24 | chromium, firefox, electron, nwjs, ladybird, vcpkg-top100 | `1.5.5` |
 | `glslang` | 6/24 | ladybird, colibri, llama-cpp, hyprland-omarchy, vcpkg-top100, gpu-compute-stack | `16.7.0` |
 | `libavif` | 6/24 | chromium, electron, nwjs, ladybird, vcpkg-top100, npm-top-native | `1.4.2` |
@@ -68,7 +68,7 @@
 | `c-ares` | 5/24 | nodejs, bun, vcpkg-top100, npm-top-native, pypi-top-wheels | `1.34.9` |
 | `libxml2` | 5/24 | chromium, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `2.15.4` |
 | `postgresql` | 5/24 | lo, vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `19.0` |
-| `protobuf` | 5/24 | vllm, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels | `37.0` |
+| `protobuf` | 5/24 | vllm, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels | `37.1` |
 | `simdjson` | 5/24 | electron, nodejs, ladybird, vcpkg-top100, npm-top-native | `5.4.1` |
 | `skia` | 5/24 | chromium, electron, nwjs, ladybird, dotnet-11 | `148` |
 | `xz` | 5/24 | rust-cargo, vcpkg-top100, pypi-top-wheels, linux-kernel-boot, php-top-native | `5.8.4` |
