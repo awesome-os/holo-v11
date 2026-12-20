@@ -659,7 +659,7 @@
         "vcpkg-top100",
         "npm-top-native"
       ],
-      "v11MaxVersion": "9.5.1"
+      "v11MaxVersion": "9.6.0"
     },
     {
       "lib": "cmake",
@@ -1135,7 +1135,7 @@
         "php-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "1.9.8"
+      "v11MaxVersion": "2.0.0"
     },
     {
       "lib": "librdkafka",
@@ -1216,7 +1216,7 @@
         "nodejs",
         "vcpkg-top100"
       ],
-      "v11MaxVersion": "1.19.0"
+      "v11MaxVersion": "1.20.0"
     },
     {
       "lib": "ngtcp2",
@@ -1225,7 +1225,7 @@
         "nodejs",
         "vcpkg-top100"
       ],
-      "v11MaxVersion": "1.26.0"
+      "v11MaxVersion": "1.27.0"
     },
     {
       "lib": "nspr",
