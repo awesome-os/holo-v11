@@ -2,11 +2,11 @@
   "schema": "awesome-os-cas-v11-manifest-v1",
   "abiMagic": "0x33564742",
   "version": "v11",
-  "generatedAt": "2026-12-20T16:35:52.349Z",
-  "totalRepos": 73,
-  "totalAssets": 969,
-  "uniqueBlobs": 940,
-  "totalBytes": 2916173972,
+  "generatedAt": "2026-12-20T20:59:19.943Z",
+  "totalRepos": 74,
+  "totalAssets": 971,
+  "uniqueBlobs": 942,
+  "totalBytes": 2916174878,
   "skippedLarge": 1,
   "entries": [
     {
@@ -968,6 +968,30 @@
       "size": 25857,
       "blobPath": "v11/files/c2/c2f40a19eabbb344f8b21e07f3e0a6b7a9fcdd1be08abf0dd5c3bbaef086c87cd8435e236ad25679705ca282a3a491dd12914e555fa936b7b20e7df846ce1310",
       "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tc87a3dd4.c9a425c5.84b6dba8.0/win32_x86_64-c87a3dd4.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-sectium-browser@v0.0.0-t776be93c.27ad4658.19f67fea.0/manifest",
+      "repo": "cap-sectium-browser",
+      "tag": "v0.0.0-t776be93c.27ad4658.19f67fea.0",
+      "filename": "manifest",
+      "target": "any",
+      "executable": true,
+      "sha512": "06ff36c2274c804ff51a789fbda275606edf76900292f12368b36d2d507783a7a83b1cd4c4eb24169fb0e62f250bd7787ac90ac0800c12b04ef29964c99b819a",
+      "size": 749,
+      "blobPath": "v11/files/06/06ff36c2274c804ff51a789fbda275606edf76900292f12368b36d2d507783a7a83b1cd4c4eb24169fb0e62f250bd7787ac90ac0800c12b04ef29964c99b819a-exec",
+      "downloadUrl": "https://github.com/awesome-os/cap-sectium-browser/releases/download/v0.0.0-t776be93c.27ad4658.19f67fea.0/manifest"
+    },
+    {
+      "id": "awesome-os/cap-sectium-browser@v0.0.0-t776be93c.27ad4658.19f67fea.0/SHA256SUMS.txt",
+      "repo": "cap-sectium-browser",
+      "tag": "v0.0.0-t776be93c.27ad4658.19f67fea.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "executable": false,
+      "sha512": "932fa1d98144c12f0a9d74744b3bd2079d9e83ca82d3bc9dd22b6b10b238995611185f2c2fb5f6e2dd9c1aa60c170bd38b58701d142c60660184459442fe1fb5",
+      "size": 157,
+      "blobPath": "v11/files/93/932fa1d98144c12f0a9d74744b3bd2079d9e83ca82d3bc9dd22b6b10b238995611185f2c2fb5f6e2dd9c1aa60c170bd38b58701d142c60660184459442fe1fb5",
+      "downloadUrl": "https://github.com/awesome-os/cap-sectium-browser/releases/download/v0.0.0-t776be93c.27ad4658.19f67fea.0/SHA256SUMS.txt"
     },
     {
       "id": "awesome-os/cap-skia@v0.0.0-t4beeec2f.fc0c2bc9.69f01c62.0/darwin_arm64-4beeec2f.oci.json",
@@ -11642,8 +11666,8 @@
     "scheme": "ed25519-sha512-v1",
     "keyId": "awesomeos-root-v11",
     "publicKeyHex": "8706ca1108354453755a32bc0d450a697b084cb5fb18a9a1ed1f4a31eb82a081",
-    "payloadSha512": "c843eb173e5cbffdfdb8d16d6517406753261c0b9299dfa0857a9dbdb56165af3940e4735078239e322fbfedbb1fffaf64dda9b0c74b92dd401bb2ef3e49b416",
-    "signatureHex": "ca90e1f5ca933036adb4b5ee34abeda3687f5ed542a4edd54fb86cc0dfd31da8224b3150892a62b5638ae1b6be740cc0204d09acf5e29121400ff3f44569b30f",
-    "signedAt": "2026-12-20T16:35:52.350Z"
+    "payloadSha512": "b217ac77595f87b7ee6b59e9b204d246e3aa291eda4e75f94670daf491e9dd0f67ee6ed26800c0fa8daaba0ff3dd379b03eb38777280f7d54e3beb98045554fd",
+    "signatureHex": "0ba272f9bb374b0d52084ec1bfae8634872e2ace2fdb4c0f901e74a2299401b7217abbe5fc5115c8f49e10b4bdea2625df06f34299e7d6c516e709915ca40e04",
+    "signedAt": "2026-12-20T20:59:19.945Z"
   }
 }

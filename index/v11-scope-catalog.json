@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-scope-catalog.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-20T16:35:52.572Z",
+  "generatedAt": "2026-12-20T20:59:20.096Z",
   "taxonomy": [
     "appliance",
     "device",
@@ -109,6 +109,7 @@
       "blender-vscode",
       "blink",
       "bun-neon",
+      "cap-sectium-browser",
       "coreutils",
       "desktop",
       "desktop-omarchy",
@@ -148,6 +149,7 @@
       "b8g-production-rack",
       "blender-vscode",
       "blink",
+      "cap-sectium-browser",
       "cargo",
       "code-oss",
       "coreutils",
@@ -253,6 +255,10 @@
     ],
     "cap-dawn": [
       "terminal-app"
+    ],
+    "cap-sectium-browser": [
+      "folder-structure",
+      "local"
     ],
     "cap-skia": [
       "terminal-app"

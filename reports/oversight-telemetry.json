@@ -1,29 +1,29 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-20T16:35:58.577Z",
+  "generatedAt": "2026-12-20T20:59:29.036Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
     "totalReposMonitored": 12,
     "passingRuns": 11,
-    "activeRuns": 1,
-    "failingRuns": 0,
+    "activeRuns": 0,
+    "failingRuns": 1,
     "upstreamLibsTracked": 68,
     "bigBoysCount": 24,
     "standaloneDiskSavedMb": 15457
   },
   "chromiumCanary": {
     "milestone": 162,
-    "version": "162.0.8228.0",
-    "branchPosition": 1778582,
+    "version": "162.0.8229.0",
+    "branchPosition": 1778655,
     "v8Hash": "8834c1c4e0b1"
   },
   "casGlobal": {
-    "totalRepos": 73,
-    "totalAssets": 969,
-    "uniqueBlobs": 940,
+    "totalRepos": 74,
+    "totalAssets": 971,
+    "uniqueBlobs": 942,
     "totalMb": 2781.1,
-    "warmedAt": "2026-12-20T16:35:52.349Z",
+    "warmedAt": "2026-12-20T20:59:19.943Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
@@ -83,21 +83,21 @@
     },
     {
       "repo": "awesome-os/holo-v11",
-      "workflowName": "Sync Global Holo v11 Registry",
-      "status": "in_progress",
-      "conclusion": "running",
-      "branch": "main",
-      "updatedAt": "2026-12-20T16:34:15Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/50651006948"
-    },
-    {
-      "repo": "awesome-os/maintenance-workflows",
-      "workflowName": "Dependabot Updates",
+      "workflowName": "Continuous Ratification & Audit Stack Hub",
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-18T11:54:17Z",
-      "url": "https://github.com/awesome-os/maintenance-workflows/actions/runs/50289761132"
+      "updatedAt": "2026-12-20T20:59:23Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/50679114186"
+    },
+    {
+      "repo": "awesome-os/maintenance-workflows",
+      "workflowName": "CI",
+      "status": "completed",
+      "conclusion": "failure",
+      "branch": "main",
+      "updatedAt": "2026-12-20T16:56:11Z",
+      "url": "https://github.com/awesome-os/maintenance-workflows/actions/runs/50653327731"
     },
     {
       "repo": "awesome-os/upstream-mirrors",
@@ -123,8 +123,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-20T11:38:06Z",
-      "url": "https://github.com/awesome-os/installer/actions/runs/50620108096"
+      "updatedAt": "2026-12-20T16:49:28Z",
+      "url": "https://github.com/awesome-os/installer/actions/runs/50652606720"
     },
     {
       "repo": "awesome-os/deployment",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-20T16:35:53.555Z",
+    "generatedAt": "2026-12-20T20:59:21.151Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1081,14 +1081,14 @@
       ],
       "virtualPinOnlyLibs": [],
       "receiptKinds": {
-        "compiledBinaries": 536,
+        "compiledBinaries": 537,
         "shardReceipts": 61
       },
-      "casForwardHash": "a06be95fbc3228fb681e8136db3d3bfd8674293e656f818473c62789fe9ab369f4acfd0e3bf50c88750c2ca5f5e3d9ec07985b455be1787a4b9455cdad0c7176"
+      "casForwardHash": "113965896fe13434e4d7d6f14941d99e66dc14489d1d11a26f01e11fd5e5a2c35946bc95839c615265510ca02d2e640d6a55e08dadf91d0dfd22d336dff85870"
     },
     "dedup": {
-      "totalAssets": 969,
-      "uniqueSha512Blobs": 940,
+      "totalAssets": 971,
+      "uniqueSha512Blobs": 942,
       "dedupedBlobs": 29,
       "rawTotalMb": 2781.08,
       "uniqueTotalMb": 2706.42,
@@ -1102,16 +1102,16 @@
       "runnerFleet": {
         "reposMonitored": 12,
         "activeRepos": 1,
-        "passingLatestRepos": 11,
-        "failingLatestRepos": 0,
+        "passingLatestRepos": 10,
+        "failingLatestRepos": 1,
         "completedLatestRepos": 11,
         "totalSampledRuns": 120
       },
-      "p50DurationSec": 33,
+      "p50DurationSec": 32,
       "p95DurationSec": 366,
-      "overallPassRatePct": 95,
-      "latestFleetPassRatePct": 100,
-      "apiRateRemaining": 4837,
+      "overallPassRatePct": 94.1,
+      "latestFleetPassRatePct": 90.9,
+      "apiRateRemaining": 4835,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1214,33 +1214,33 @@
           "repo": "holo-v11",
           "latestStatus": "in_progress",
           "latestConclusion": "running",
-          "latestWorkflow": "Sync Global Holo v11 Registry",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50651006948",
-          "latestUpdatedAt": "2026-12-20T16:34:15Z",
+          "latestWorkflow": "Continuous Ratification & Audit Stack Hub",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50679114186",
+          "latestUpdatedAt": "2026-12-20T20:59:02Z",
           "sampleCount": 10,
-          "completedCount": 9,
-          "passingCount": 9,
+          "completedCount": 8,
+          "passingCount": 8,
           "failingCount": 0,
           "passRatePct": 100,
-          "p50DurationSec": 55,
-          "p95DurationSec": 135,
-          "lastDurationSec": 8
+          "p50DurationSec": 34,
+          "p95DurationSec": 117,
+          "lastDurationSec": 6
         },
         {
           "repo": "maintenance-workflows",
           "latestStatus": "completed",
-          "latestConclusion": "success",
-          "latestWorkflow": "github_actions in /. - Update #1800974552",
-          "latestUrl": "https://github.com/awesome-os/maintenance-workflows/actions/runs/50289761132",
-          "latestUpdatedAt": "2026-12-18T11:54:17Z",
+          "latestConclusion": "failure",
+          "latestWorkflow": "CI",
+          "latestUrl": "https://github.com/awesome-os/maintenance-workflows/actions/runs/50653327731",
+          "latestUpdatedAt": "2026-12-20T16:56:11Z",
           "sampleCount": 10,
           "completedCount": 10,
-          "passingCount": 10,
-          "failingCount": 0,
-          "passRatePct": 100,
+          "passingCount": 9,
+          "failingCount": 1,
+          "passRatePct": 90,
           "p50DurationSec": 25,
           "p95DurationSec": 51,
-          "lastDurationSec": 51
+          "lastDurationSec": 16
         },
         {
           "repo": "upstream-mirrors",
@@ -1279,8 +1279,8 @@
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Clean-Box Stranger E2E",
-          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50620108096",
-          "latestUpdatedAt": "2026-12-20T11:38:06Z",
+          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50652606720",
+          "latestUpdatedAt": "2026-12-20T16:49:28Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
@@ -1288,7 +1288,7 @@
           "passRatePct": 100,
           "p50DurationSec": 25,
           "p95DurationSec": 45,
-          "lastDurationSec": 21
+          "lastDurationSec": 26
         },
         {
           "repo": "deployment",

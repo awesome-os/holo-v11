@@ -884,6 +884,28 @@
       "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tc87a3dd4.c9a425c5.84b6dba8.0/win32_x86_64-c87a3dd4.oci.json"
     },
     {
+      "id": "awesome-os/cap-sectium-browser@v0.0.0-t776be93c.27ad4658.19f67fea.0/manifest",
+      "repo": "cap-sectium-browser",
+      "tag": "v0.0.0-t776be93c.27ad4658.19f67fea.0",
+      "filename": "manifest",
+      "target": "any",
+      "sha512": "06ff36c2274c804ff51a789fbda275606edf76900292f12368b36d2d507783a7a83b1cd4c4eb24169fb0e62f250bd7787ac90ac0800c12b04ef29964c99b819a",
+      "size": 749,
+      "blobPath": "v11/files/06/06ff36c2274c804ff51a789fbda275606edf76900292f12368b36d2d507783a7a83b1cd4c4eb24169fb0e62f250bd7787ac90ac0800c12b04ef29964c99b819a-exec",
+      "downloadUrl": "https://github.com/awesome-os/cap-sectium-browser/releases/download/v0.0.0-t776be93c.27ad4658.19f67fea.0/manifest"
+    },
+    {
+      "id": "awesome-os/cap-sectium-browser@v0.0.0-t776be93c.27ad4658.19f67fea.0/SHA256SUMS.txt",
+      "repo": "cap-sectium-browser",
+      "tag": "v0.0.0-t776be93c.27ad4658.19f67fea.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "sha512": "932fa1d98144c12f0a9d74744b3bd2079d9e83ca82d3bc9dd22b6b10b238995611185f2c2fb5f6e2dd9c1aa60c170bd38b58701d142c60660184459442fe1fb5",
+      "size": 157,
+      "blobPath": "v11/files/93/932fa1d98144c12f0a9d74744b3bd2079d9e83ca82d3bc9dd22b6b10b238995611185f2c2fb5f6e2dd9c1aa60c170bd38b58701d142c60660184459442fe1fb5",
+      "downloadUrl": "https://github.com/awesome-os/cap-sectium-browser/releases/download/v0.0.0-t776be93c.27ad4658.19f67fea.0/SHA256SUMS.txt"
+    },
+    {
       "id": "awesome-os/cap-skia@v0.0.0-t4beeec2f.fc0c2bc9.69f01c62.0/darwin_arm64-4beeec2f.oci.json",
       "repo": "cap-skia",
       "tag": "v0.0.0-t4beeec2f.fc0c2bc9.69f01c62.0",
