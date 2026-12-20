@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-20T11:15:46.602Z",
+  "generatedAt": "2026-12-20T11:27:20.832Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -99,14 +99,14 @@
       "compiledBinaries": 536,
       "shardReceipts": 58
     },
-    "casForwardHash": "268755084e51b661635f3d56042c06a72f8dec0960b05de9d07eb3ca938bd1be86c0ca47a428e96455aab83bd7c129e8793912923b2b0553597ad3ee58f6ed85"
+    "casForwardHash": "b93c4ad3c7054a900f9d9429319bc6a61743168187efbc4c71126f23654820d24b320090887e3ffefd265fe678d814c934ffa3ce3f1e284fe6cdccc2ac8a6ed7"
   },
   "dedup": {
-    "totalAssets": 958,
-    "uniqueSha512Blobs": 929,
+    "totalAssets": 962,
+    "uniqueSha512Blobs": 933,
     "dedupedBlobs": 29,
-    "rawTotalMb": 2537.6,
-    "uniqueTotalMb": 2462.94,
+    "rawTotalMb": 2537.71,
+    "uniqueTotalMb": 2463.05,
     "savedMb": 74.66,
     "dedupRatioPct": 2.94,
     "dupV8Bytes": 0,
@@ -126,7 +126,7 @@
     "p95DurationSec": 358,
     "overallPassRatePct": 95,
     "latestFleetPassRatePct": 100,
-    "apiRateRemaining": 4998,
+    "apiRateRemaining": 4838,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -229,9 +229,9 @@
         "repo": "holo-v11",
         "latestStatus": "in_progress",
         "latestConclusion": "running",
-        "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50617950588",
-        "latestUpdatedAt": "2026-12-20T11:15:33Z",
+        "latestWorkflow": "Sync Global Holo v11 Registry",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50618919805",
+        "latestUpdatedAt": "2026-12-20T11:25:26Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 9,
@@ -239,7 +239,7 @@
         "passRatePct": 100,
         "p50DurationSec": 53,
         "p95DurationSec": 133,
-        "lastDurationSec": 20
+        "lastDurationSec": 8
       },
       {
         "repo": "maintenance-workflows",
