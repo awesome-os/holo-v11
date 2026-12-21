@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-20T20:59:21.151Z",
+  "generatedAt": "2026-12-21T03:21:25.597Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -122,11 +122,11 @@
       "completedLatestRepos": 11,
       "totalSampledRuns": 120
     },
-    "p50DurationSec": 32,
+    "p50DurationSec": 33,
     "p95DurationSec": 366,
     "overallPassRatePct": 94.1,
     "latestFleetPassRatePct": 90.9,
-    "apiRateRemaining": 4835,
+    "apiRateRemaining": 4837,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -229,17 +229,17 @@
         "repo": "holo-v11",
         "latestStatus": "in_progress",
         "latestConclusion": "running",
-        "latestWorkflow": "Continuous Ratification & Audit Stack Hub",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50679114186",
-        "latestUpdatedAt": "2026-12-20T20:59:02Z",
+        "latestWorkflow": "Sync Global Holo v11 Registry",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50720220443",
+        "latestUpdatedAt": "2026-12-21T03:18:40Z",
         "sampleCount": 10,
-        "completedCount": 8,
-        "passingCount": 8,
+        "completedCount": 9,
+        "passingCount": 9,
         "failingCount": 0,
         "passRatePct": 100,
-        "p50DurationSec": 34,
-        "p95DurationSec": 117,
-        "lastDurationSec": 6
+        "p50DurationSec": 59,
+        "p95DurationSec": 182,
+        "lastDurationSec": 22
       },
       {
         "repo": "maintenance-workflows",
@@ -294,8 +294,8 @@
         "latestStatus": "completed",
         "latestConclusion": "success",
         "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50652606720",
-        "latestUpdatedAt": "2026-12-20T16:49:28Z",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50679759162",
+        "latestUpdatedAt": "2026-12-20T21:05:06Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
@@ -303,7 +303,7 @@
         "passRatePct": 100,
         "p50DurationSec": 25,
         "p95DurationSec": 45,
-        "lastDurationSec": 26
+        "lastDurationSec": 23
       },
       {
         "repo": "deployment",
