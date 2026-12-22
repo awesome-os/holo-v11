@@ -1,12 +1,12 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-21T23:58:34.842Z",
+  "generatedAt": "2026-12-22T05:14:28.524Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
     "totalReposMonitored": 12,
-    "passingRuns": 10,
-    "activeRuns": 0,
+    "passingRuns": 9,
+    "activeRuns": 1,
     "failingRuns": 2,
     "upstreamLibsTracked": 68,
     "bigBoysCount": 24,
@@ -23,7 +23,7 @@
     "totalAssets": 971,
     "uniqueBlobs": 942,
     "totalMb": 2781.1,
-    "warmedAt": "2026-12-21T23:58:28.551Z",
+    "warmedAt": "2026-12-22T05:14:20.751Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
@@ -83,12 +83,12 @@
     },
     {
       "repo": "awesome-os/holo-v11",
-      "workflowName": "Continuous Ratification & Audit Stack Hub",
-      "status": "completed",
-      "conclusion": "success",
+      "workflowName": "Sync Global Holo v11 Registry",
+      "status": "in_progress",
+      "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-21T23:58:15Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/50930286847"
+      "updatedAt": "2026-12-22T05:12:25Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/50978781345"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -123,8 +123,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-21T14:14:16Z",
-      "url": "https://github.com/awesome-os/installer/actions/runs/50819475799"
+      "updatedAt": "2026-12-22T00:02:36Z",
+      "url": "https://github.com/awesome-os/installer/actions/runs/50930979548"
     },
     {
       "repo": "awesome-os/deployment",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-21T23:58:29.692Z",
+    "generatedAt": "2026-12-22T05:14:22.252Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1101,17 +1101,17 @@
       "dampingFactor": 0.65,
       "runnerFleet": {
         "reposMonitored": 12,
-        "activeRepos": 0,
-        "passingLatestRepos": 10,
+        "activeRepos": 1,
+        "passingLatestRepos": 9,
         "failingLatestRepos": 2,
-        "completedLatestRepos": 12,
+        "completedLatestRepos": 11,
         "totalSampledRuns": 120
       },
       "p50DurationSec": 32,
       "p95DurationSec": 376,
       "overallPassRatePct": 92.4,
-      "latestFleetPassRatePct": 83.3,
-      "apiRateRemaining": 4834,
+      "latestFleetPassRatePct": 81.8,
+      "apiRateRemaining": 4837,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1212,19 +1212,19 @@
         },
         {
           "repo": "holo-v11",
-          "latestStatus": "completed",
-          "latestConclusion": "success",
-          "latestWorkflow": "Continuous Ratification & Audit Stack Hub",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50930286847",
-          "latestUpdatedAt": "2026-12-21T23:58:15Z",
+          "latestStatus": "in_progress",
+          "latestConclusion": "running",
+          "latestWorkflow": "Sync Global Holo v11 Registry",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/50978781345",
+          "latestUpdatedAt": "2026-12-22T05:12:25Z",
           "sampleCount": 10,
           "completedCount": 9,
           "passingCount": 8,
           "failingCount": 1,
           "passRatePct": 88.9,
-          "p50DurationSec": 27,
-          "p95DurationSec": 161,
-          "lastDurationSec": 21
+          "p50DurationSec": 36,
+          "p95DurationSec": 157,
+          "lastDurationSec": 8
         },
         {
           "repo": "maintenance-workflows",
@@ -1279,16 +1279,16 @@
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Clean-Box Stranger E2E",
-          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50819475799",
-          "latestUpdatedAt": "2026-12-21T14:14:16Z",
+          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/50930979548",
+          "latestUpdatedAt": "2026-12-22T00:02:36Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
           "failingCount": 0,
           "passRatePct": 100,
-          "p50DurationSec": 25,
+          "p50DurationSec": 26,
           "p95DurationSec": 48,
-          "lastDurationSec": 48
+          "lastDurationSec": 27
         },
         {
           "repo": "deployment",
