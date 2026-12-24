@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-scope-catalog.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-24T13:01:54.690Z",
+  "generatedAt": "2026-12-24T22:24:11.182Z",
   "taxonomy": [
     "appliance",
     "device",
@@ -65,6 +65,7 @@
       "buildchain",
       "cap-chromium-content",
       "cap-dawn",
+      "cap-electron",
       "cap-skia",
       "cargo",
       "chromium-baseline",
@@ -254,6 +255,9 @@
       "terminal-app"
     ],
     "cap-dawn": [
+      "terminal-app"
+    ],
+    "cap-electron": [
       "terminal-app"
     ],
     "cap-sectium-browser": [

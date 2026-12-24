@@ -2,11 +2,11 @@
   "schema": "awesome-os-cas-v11-manifest-v1",
   "abiMagic": "0x33564742",
   "version": "v11",
-  "generatedAt": "2026-12-24T13:01:54.508Z",
-  "totalRepos": 74,
-  "totalAssets": 971,
-  "uniqueBlobs": 942,
-  "totalBytes": 2916180167,
+  "generatedAt": "2026-12-24T22:24:10.969Z",
+  "totalRepos": 75,
+  "totalAssets": 978,
+  "uniqueBlobs": 946,
+  "totalBytes": 2916569303,
   "skippedLarge": 1,
   "entries": [
     {
@@ -968,6 +968,90 @@
       "size": 25857,
       "blobPath": "v11/files/c2/c2f40a19eabbb344f8b21e07f3e0a6b7a9fcdd1be08abf0dd5c3bbaef086c87cd8435e236ad25679705ca282a3a491dd12914e555fa936b7b20e7df846ce1310",
       "downloadUrl": "https://github.com/awesome-os/cap-dawn/releases/download/v0.0.0-tc87a3dd4.c9a425c5.84b6dba8.0/win32_x86_64-c87a3dd4.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-electron@v0.0.0-t5f698651.a6393564.8aa131ce.0/darwin_arm64-5f698651.oci.json",
+      "repo": "cap-electron",
+      "tag": "v0.0.0-t5f698651.a6393564.8aa131ce.0",
+      "filename": "darwin_arm64-5f698651.oci.json",
+      "target": "macos-arm64",
+      "executable": false,
+      "sha512": "355dfd3a23a71c9b9568ca149e77dd0e92f1b524817bdd6388ea7839a73b9a2fb71e7666095e068a1cb6fba672c8e37f38a19a6eb0a69ef3dd2238270ca0b3b6",
+      "size": 96565,
+      "blobPath": "v11/files/35/355dfd3a23a71c9b9568ca149e77dd0e92f1b524817bdd6388ea7839a73b9a2fb71e7666095e068a1cb6fba672c8e37f38a19a6eb0a69ef3dd2238270ca0b3b6",
+      "downloadUrl": "https://github.com/awesome-os/cap-electron/releases/download/v0.0.0-t5f698651.a6393564.8aa131ce.0/darwin_arm64-5f698651.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-electron@v0.0.0-t5f698651.a6393564.8aa131ce.0/linux_aarch64-5f698651.oci.json",
+      "repo": "cap-electron",
+      "tag": "v0.0.0-t5f698651.a6393564.8aa131ce.0",
+      "filename": "linux_aarch64-5f698651.oci.json",
+      "target": "linux-x64",
+      "executable": false,
+      "sha512": "355dfd3a23a71c9b9568ca149e77dd0e92f1b524817bdd6388ea7839a73b9a2fb71e7666095e068a1cb6fba672c8e37f38a19a6eb0a69ef3dd2238270ca0b3b6",
+      "size": 96565,
+      "blobPath": "v11/files/35/355dfd3a23a71c9b9568ca149e77dd0e92f1b524817bdd6388ea7839a73b9a2fb71e7666095e068a1cb6fba672c8e37f38a19a6eb0a69ef3dd2238270ca0b3b6",
+      "downloadUrl": "https://github.com/awesome-os/cap-electron/releases/download/v0.0.0-t5f698651.a6393564.8aa131ce.0/linux_aarch64-5f698651.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-electron@v0.0.0-t5f698651.a6393564.8aa131ce.0/linux_x86_64-5f698651.oci.json",
+      "repo": "cap-electron",
+      "tag": "v0.0.0-t5f698651.a6393564.8aa131ce.0",
+      "filename": "linux_x86_64-5f698651.oci.json",
+      "target": "linux-x64",
+      "executable": false,
+      "sha512": "355dfd3a23a71c9b9568ca149e77dd0e92f1b524817bdd6388ea7839a73b9a2fb71e7666095e068a1cb6fba672c8e37f38a19a6eb0a69ef3dd2238270ca0b3b6",
+      "size": 96565,
+      "blobPath": "v11/files/35/355dfd3a23a71c9b9568ca149e77dd0e92f1b524817bdd6388ea7839a73b9a2fb71e7666095e068a1cb6fba672c8e37f38a19a6eb0a69ef3dd2238270ca0b3b6",
+      "downloadUrl": "https://github.com/awesome-os/cap-electron/releases/download/v0.0.0-t5f698651.a6393564.8aa131ce.0/linux_x86_64-5f698651.oci.json"
+    },
+    {
+      "id": "awesome-os/cap-electron@v0.0.0-t5f698651.a6393564.8aa131ce.0/manifest",
+      "repo": "cap-electron",
+      "tag": "v0.0.0-t5f698651.a6393564.8aa131ce.0",
+      "filename": "manifest",
+      "target": "any",
+      "executable": true,
+      "sha512": "1ec3a140578d2bc9493b54539d68d3f75f4f956552630e8519f0ee0144e4cbe43f4ed6d7f14e9c40cc78de34fdf1baf2299390ca348b628eb4d7e5c555f56a27",
+      "size": 723,
+      "blobPath": "v11/files/1e/1ec3a140578d2bc9493b54539d68d3f75f4f956552630e8519f0ee0144e4cbe43f4ed6d7f14e9c40cc78de34fdf1baf2299390ca348b628eb4d7e5c555f56a27-exec",
+      "downloadUrl": "https://github.com/awesome-os/cap-electron/releases/download/v0.0.0-t5f698651.a6393564.8aa131ce.0/manifest"
+    },
+    {
+      "id": "awesome-os/cap-electron@v0.0.0-t5f698651.a6393564.8aa131ce.0/oci-image-manifest.json",
+      "repo": "cap-electron",
+      "tag": "v0.0.0-t5f698651.a6393564.8aa131ce.0",
+      "filename": "oci-image-manifest.json",
+      "target": "any",
+      "executable": false,
+      "sha512": "69850a37e4a54dc713b2e3a2bd3272b51bc27cbd7e2f0ab499bde430b8207bf9ad814d4e0ccf420c0cb9ff45102107564329cc4d916b06e0add7bcdf46621f1a",
+      "size": 1764,
+      "blobPath": "v11/files/69/69850a37e4a54dc713b2e3a2bd3272b51bc27cbd7e2f0ab499bde430b8207bf9ad814d4e0ccf420c0cb9ff45102107564329cc4d916b06e0add7bcdf46621f1a",
+      "downloadUrl": "https://github.com/awesome-os/cap-electron/releases/download/v0.0.0-t5f698651.a6393564.8aa131ce.0/oci-image-manifest.json"
+    },
+    {
+      "id": "awesome-os/cap-electron@v0.0.0-t5f698651.a6393564.8aa131ce.0/SHA256SUMS.txt",
+      "repo": "cap-electron",
+      "tag": "v0.0.0-t5f698651.a6393564.8aa131ce.0",
+      "filename": "SHA256SUMS.txt",
+      "target": "any",
+      "executable": false,
+      "sha512": "9f22dc7e78e723a3901db347533c15ff9904a8e931dcdc20bb03c4125f6283461d142280739212af8101a8a368a4be260a7b818c327429a57fc361b407536194",
+      "size": 389,
+      "blobPath": "v11/files/9f/9f22dc7e78e723a3901db347533c15ff9904a8e931dcdc20bb03c4125f6283461d142280739212af8101a8a368a4be260a7b818c327429a57fc361b407536194",
+      "downloadUrl": "https://github.com/awesome-os/cap-electron/releases/download/v0.0.0-t5f698651.a6393564.8aa131ce.0/SHA256SUMS.txt"
+    },
+    {
+      "id": "awesome-os/cap-electron@v0.0.0-t5f698651.a6393564.8aa131ce.0/win32_x86_64-5f698651.oci.json",
+      "repo": "cap-electron",
+      "tag": "v0.0.0-t5f698651.a6393564.8aa131ce.0",
+      "filename": "win32_x86_64-5f698651.oci.json",
+      "target": "any",
+      "executable": false,
+      "sha512": "355dfd3a23a71c9b9568ca149e77dd0e92f1b524817bdd6388ea7839a73b9a2fb71e7666095e068a1cb6fba672c8e37f38a19a6eb0a69ef3dd2238270ca0b3b6",
+      "size": 96565,
+      "blobPath": "v11/files/35/355dfd3a23a71c9b9568ca149e77dd0e92f1b524817bdd6388ea7839a73b9a2fb71e7666095e068a1cb6fba672c8e37f38a19a6eb0a69ef3dd2238270ca0b3b6",
+      "downloadUrl": "https://github.com/awesome-os/cap-electron/releases/download/v0.0.0-t5f698651.a6393564.8aa131ce.0/win32_x86_64-5f698651.oci.json"
     },
     {
       "id": "awesome-os/cap-sectium-browser@v0.0.0-t776be93c.27ad4658.19f67fea.0/manifest",
@@ -11666,8 +11750,8 @@
     "scheme": "ed25519-sha512-v1",
     "keyId": "awesomeos-root-v11",
     "publicKeyHex": "8706ca1108354453755a32bc0d450a697b084cb5fb18a9a1ed1f4a31eb82a081",
-    "payloadSha512": "3fa1942aa02b06b00957718ef68336eef78a8e22942cbaeffb5331a8fc2ac1a0e68c80fb0c9b76703b06cdc40e739f8e402d5b217ee3e0305603276b5b1f129b",
-    "signatureHex": "0a4e54e1c887fa93f7bee9887766a3d63f74bd623a5fb5b125d7dac3135655246de7c0fea92b34eaebcc5745b12a3304d2a43d1625da35ca8bcd3441978e830e",
-    "signedAt": "2026-12-24T13:01:54.509Z"
+    "payloadSha512": "f918fd1ea9472c43bbed3c382d03b32abbc2b435726ce368b62200ef84c28ec6de613c44a1f02c06cd63339e216eb57fdba6b239fbbf807cae563c3a511e0092",
+    "signatureHex": "1afffb3380a2a4d8491179a4284e727ed354788571e788c23317e00af6a891aea570ad079cea2f9194514841970e47b59f6d9c47e54d67ac14d755f2e0fb0909",
+    "signedAt": "2026-12-24T22:24:10.971Z"
   }
 }
