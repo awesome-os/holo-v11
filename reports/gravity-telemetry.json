@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-23T22:28:42.176Z",
+  "generatedAt": "2026-12-24T04:20:04.610Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -117,16 +117,16 @@
     "runnerFleet": {
       "reposMonitored": 12,
       "activeRepos": 1,
-      "passingLatestRepos": 8,
-      "failingLatestRepos": 3,
+      "passingLatestRepos": 9,
+      "failingLatestRepos": 2,
       "completedLatestRepos": 11,
       "totalSampledRuns": 120
     },
-    "p50DurationSec": 31,
+    "p50DurationSec": 32,
     "p95DurationSec": 385,
     "overallPassRatePct": 85.7,
-    "latestFleetPassRatePct": 72.7,
-    "apiRateRemaining": 4837,
+    "latestFleetPassRatePct": 81.8,
+    "apiRateRemaining": 4838,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -230,16 +230,16 @@
         "latestStatus": "in_progress",
         "latestConclusion": "running",
         "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/51453046568",
-        "latestUpdatedAt": "2026-12-23T22:26:38Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/51507708618",
+        "latestUpdatedAt": "2026-12-24T04:17:19Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 8,
         "failingCount": 1,
         "passRatePct": 88.9,
         "p50DurationSec": 35,
-        "p95DurationSec": 150,
-        "lastDurationSec": 7
+        "p95DurationSec": 143,
+        "lastDurationSec": 8
       },
       {
         "repo": "maintenance-workflows",
@@ -292,10 +292,10 @@
       {
         "repo": "installer",
         "latestStatus": "completed",
-        "latestConclusion": "failure",
-        "latestWorkflow": "Holo-CI",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51354295844",
-        "latestUpdatedAt": "2026-12-23T14:19:46Z",
+        "latestConclusion": "success",
+        "latestWorkflow": "Clean-Box Stranger E2E",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51454372134",
+        "latestUpdatedAt": "2026-12-23T22:34:30Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 8,
@@ -303,7 +303,7 @@
         "passRatePct": 80,
         "p50DurationSec": 24,
         "p95DurationSec": 39,
-        "lastDurationSec": 19
+        "lastDurationSec": 32
       },
       {
         "repo": "deployment",

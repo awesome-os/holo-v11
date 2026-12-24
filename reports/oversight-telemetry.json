@@ -1,13 +1,13 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-23T22:28:48.583Z",
+  "generatedAt": "2026-12-24T04:20:12.740Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
     "totalReposMonitored": 12,
-    "passingRuns": 8,
+    "passingRuns": 9,
     "activeRuns": 1,
-    "failingRuns": 3,
+    "failingRuns": 2,
     "upstreamLibsTracked": 68,
     "bigBoysCount": 24,
     "standaloneDiskSavedMb": 15457
@@ -23,7 +23,7 @@
     "totalAssets": 971,
     "uniqueBlobs": 942,
     "totalMb": 2781.1,
-    "warmedAt": "2026-12-23T22:28:40.956Z",
+    "warmedAt": "2026-12-24T04:20:03.145Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
@@ -87,8 +87,8 @@
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-23T22:26:38Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/51453046568"
+      "updatedAt": "2026-12-24T04:17:19Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/51507708618"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -119,12 +119,12 @@
     },
     {
       "repo": "awesome-os/installer",
-      "workflowName": "Holo-CI",
+      "workflowName": "Clean-Box Stranger E2E",
       "status": "completed",
-      "conclusion": "failure",
+      "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-23T14:19:46Z",
-      "url": "https://github.com/awesome-os/installer/actions/runs/51354295844"
+      "updatedAt": "2026-12-23T22:34:30Z",
+      "url": "https://github.com/awesome-os/installer/actions/runs/51454372134"
     },
     {
       "repo": "awesome-os/deployment",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-23T22:28:42.176Z",
+    "generatedAt": "2026-12-24T04:20:04.610Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1102,16 +1102,16 @@
       "runnerFleet": {
         "reposMonitored": 12,
         "activeRepos": 1,
-        "passingLatestRepos": 8,
-        "failingLatestRepos": 3,
+        "passingLatestRepos": 9,
+        "failingLatestRepos": 2,
         "completedLatestRepos": 11,
         "totalSampledRuns": 120
       },
-      "p50DurationSec": 31,
+      "p50DurationSec": 32,
       "p95DurationSec": 385,
       "overallPassRatePct": 85.7,
-      "latestFleetPassRatePct": 72.7,
-      "apiRateRemaining": 4837,
+      "latestFleetPassRatePct": 81.8,
+      "apiRateRemaining": 4838,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1215,16 +1215,16 @@
           "latestStatus": "in_progress",
           "latestConclusion": "running",
           "latestWorkflow": "Sync Global Holo v11 Registry",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/51453046568",
-          "latestUpdatedAt": "2026-12-23T22:26:38Z",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/51507708618",
+          "latestUpdatedAt": "2026-12-24T04:17:19Z",
           "sampleCount": 10,
           "completedCount": 9,
           "passingCount": 8,
           "failingCount": 1,
           "passRatePct": 88.9,
           "p50DurationSec": 35,
-          "p95DurationSec": 150,
-          "lastDurationSec": 7
+          "p95DurationSec": 143,
+          "lastDurationSec": 8
         },
         {
           "repo": "maintenance-workflows",
@@ -1277,10 +1277,10 @@
         {
           "repo": "installer",
           "latestStatus": "completed",
-          "latestConclusion": "failure",
-          "latestWorkflow": "Holo-CI",
-          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51354295844",
-          "latestUpdatedAt": "2026-12-23T14:19:46Z",
+          "latestConclusion": "success",
+          "latestWorkflow": "Clean-Box Stranger E2E",
+          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51454372134",
+          "latestUpdatedAt": "2026-12-23T22:34:30Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 8,
@@ -1288,7 +1288,7 @@
           "passRatePct": 80,
           "p50DurationSec": 24,
           "p95DurationSec": 39,
-          "lastDurationSec": 19
+          "lastDurationSec": 32
         },
         {
           "repo": "deployment",
