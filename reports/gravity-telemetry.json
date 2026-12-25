@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-24T22:24:12.313Z",
+  "generatedAt": "2026-12-25T03:59:33.591Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -117,33 +117,33 @@
     "runnerFleet": {
       "reposMonitored": 12,
       "activeRepos": 1,
-      "passingLatestRepos": 10,
-      "failingLatestRepos": 1,
+      "passingLatestRepos": 9,
+      "failingLatestRepos": 2,
       "completedLatestRepos": 11,
       "totalSampledRuns": 120
     },
     "p50DurationSec": 31,
     "p95DurationSec": 385,
-    "overallPassRatePct": 88.2,
-    "latestFleetPassRatePct": 90.9,
-    "apiRateRemaining": 4836,
+    "overallPassRatePct": 86.6,
+    "latestFleetPassRatePct": 81.8,
+    "apiRateRemaining": 4830,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
         "repo": "awesome-os",
         "latestStatus": "completed",
-        "latestConclusion": "success",
-        "latestWorkflow": "Holo Upgrade — Continuous Ecosystem Pinning, Dedup & Telemetry Check",
-        "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/51580310662",
-        "latestUpdatedAt": "2026-12-24T11:59:24Z",
+        "latestConclusion": "failure",
+        "latestWorkflow": "Holo-CI",
+        "latestUrl": "https://github.com/awesome-os/awesome-os/actions/runs/51684598623",
+        "latestUpdatedAt": "2026-12-24T23:15:04Z",
         "sampleCount": 10,
         "completedCount": 10,
-        "passingCount": 10,
-        "failingCount": 0,
-        "passRatePct": 100,
+        "passingCount": 9,
+        "failingCount": 1,
+        "passRatePct": 90,
         "p50DurationSec": 15,
-        "p95DurationSec": 47,
-        "lastDurationSec": 13
+        "p95DurationSec": 38,
+        "lastDurationSec": 14
       },
       {
         "repo": "t2linux-baseline",
@@ -165,9 +165,9 @@
         "repo": "chromium-baseline",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "github_actions in /. - Update #1799690735",
-        "latestUrl": "https://github.com/awesome-os/chromium-baseline/actions/runs/50196404705",
-        "latestUpdatedAt": "2026-12-18T00:54:22Z",
+        "latestWorkflow": "github_actions in /. - Update #1822336717",
+        "latestUrl": "https://github.com/awesome-os/chromium-baseline/actions/runs/51697337072",
+        "latestUpdatedAt": "2026-12-25T00:53:53Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 9,
@@ -175,7 +175,7 @@
         "passRatePct": 90,
         "p50DurationSec": 24,
         "p95DurationSec": 53,
-        "lastDurationSec": 53
+        "lastDurationSec": 36
       },
       {
         "repo": "agent-platform",
@@ -230,15 +230,15 @@
         "latestStatus": "in_progress",
         "latestConclusion": "running",
         "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/51677595301",
-        "latestUpdatedAt": "2026-12-24T22:22:27Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/51720771037",
+        "latestUpdatedAt": "2026-12-25T03:58:05Z",
         "sampleCount": 10,
         "completedCount": 9,
-        "passingCount": 9,
-        "failingCount": 0,
-        "passRatePct": 100,
-        "p50DurationSec": 45,
-        "p95DurationSec": 189,
+        "passingCount": 8,
+        "failingCount": 1,
+        "passRatePct": 88.9,
+        "p50DurationSec": 42,
+        "p95DurationSec": 124,
         "lastDurationSec": 8
       },
       {
@@ -294,8 +294,8 @@
         "latestStatus": "completed",
         "latestConclusion": "success",
         "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51592435506",
-        "latestUpdatedAt": "2026-12-24T13:14:22Z",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51678458834",
+        "latestUpdatedAt": "2026-12-24T22:29:10Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 8,
@@ -303,7 +303,7 @@
         "passRatePct": 80,
         "p50DurationSec": 25,
         "p95DurationSec": 39,
-        "lastDurationSec": 22
+        "lastDurationSec": 25
       },
       {
         "repo": "deployment",
