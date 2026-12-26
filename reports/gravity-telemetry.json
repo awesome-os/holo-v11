@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-25T22:22:28.034Z",
+  "generatedAt": "2026-12-26T03:58:08.378Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -197,9 +197,9 @@
         "repo": "devtools",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "github_actions in /. - Update #1802085184",
-        "latestUrl": "https://github.com/awesome-os/devtools/actions/runs/50404054045",
-        "latestUpdatedAt": "2026-12-18T22:44:07Z",
+        "latestWorkflow": "github_actions in /. - Update #1824451519",
+        "latestUrl": "https://github.com/awesome-os/devtools/actions/runs/51859191385",
+        "latestUpdatedAt": "2026-12-25T22:43:52Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
@@ -207,7 +207,7 @@
         "passRatePct": 100,
         "p50DurationSec": 32,
         "p95DurationSec": 47,
-        "lastDurationSec": 35
+        "lastDurationSec": 40
       },
       {
         "repo": "wordpress-ecosystem",
@@ -230,15 +230,15 @@
         "latestStatus": "in_progress",
         "latestConclusion": "running",
         "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/51856562512",
-        "latestUpdatedAt": "2026-12-25T22:20:11Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/51893404695",
+        "latestUpdatedAt": "2026-12-26T03:56:37Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 9,
         "failingCount": 0,
         "passRatePct": 100,
         "p50DurationSec": 43,
-        "p95DurationSec": 127,
+        "p95DurationSec": 158,
         "lastDurationSec": 8
       },
       {
@@ -261,9 +261,9 @@
         "repo": "upstream-mirrors",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "Holo 5-OS Tier-6 Shards — Runtime Libraries, Tools & GPU/NPU ABI Probes",
-        "latestUrl": "https://github.com/awesome-os/upstream-mirrors/actions/runs/50647134106",
-        "latestUpdatedAt": "2026-12-20T16:19:08Z",
+        "latestWorkflow": "github_actions in /. - Update #1824435298",
+        "latestUrl": "https://github.com/awesome-os/upstream-mirrors/actions/runs/51858063984",
+        "latestUpdatedAt": "2026-12-25T22:33:59Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 8,
@@ -271,7 +271,7 @@
         "passRatePct": 80,
         "p50DurationSec": 174,
         "p95DurationSec": 1241,
-        "lastDurationSec": 1241
+        "lastDurationSec": 45
       },
       {
         "repo": "dockerimages",
@@ -293,17 +293,17 @@
         "repo": "installer",
         "latestStatus": "completed",
         "latestConclusion": "success",
-        "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51789244360",
-        "latestUpdatedAt": "2026-12-25T13:03:09Z",
+        "latestWorkflow": "github_actions in /. - Update #1824540086",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51865926642",
+        "latestUpdatedAt": "2026-12-25T23:43:47Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 8,
         "failingCount": 2,
         "passRatePct": 80,
         "p50DurationSec": 24,
-        "p95DurationSec": 32,
-        "lastDurationSec": 24
+        "p95DurationSec": 40,
+        "lastDurationSec": 40
       },
       {
         "repo": "deployment",
