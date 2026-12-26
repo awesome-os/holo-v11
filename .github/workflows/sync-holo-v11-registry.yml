@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -59,15 +60,34 @@ jobs:
           node scripts/gravity-pin-dedup-telemetry.mts
           node scripts/collect-oversight-telemetry.mts
 
-      - name: Commit updated v11 index manifests & telemetry reports to main
+      - name: Commit updated v11 index manifests & telemetry reports to main (or PR on branch protection)
         working-directory: holo-v11
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "awesome-os-cas-bot"
           git config user.email "cas@awesome-os.com"
           if ! git diff --quiet -- index/ reports/ 2>/dev/null || [ -n "$(git status --porcelain index/ reports/)" ]; then
             git add index/ reports/gravity-telemetry.json reports/gravity-telemetry.ndjson reports/oversight-telemetry.json
-            git commit -m "chore(v11-index): sync global holo v11 CAS manifests, overrides, scope tags & gravity telemetry"
-            git push origin HEAD:main
+            COMMIT_MSG="chore(v11-index): sync global holo v11 CAS manifests, overrides, scope tags & gravity telemetry"
+            git commit -m "$COMMIT_MSG"
+            if git push origin HEAD:main; then
+              echo "Pushed directly to main."
+            else
+              BRANCH="auto-sync/v11-registry"
+              echo "Direct push to main failed (e.g. GH006 branch protection); pushing to $BRANCH and opening/updating PR."
+              git fetch origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH" 2>/dev/null || true
+              git push --force-with-lease origin "HEAD:refs/heads/$BRANCH"
+              if gh pr list --head "$BRANCH" --state open --json number -q '.[0].number' | grep -qE '^[0-9]+$'; then
+                echo "Updated existing open PR for $BRANCH."
+              else
+                gh pr create \
+                  --base main \
+                  --head "$BRANCH" \
+                  --title "$COMMIT_MSG" \
+                  --body "Automated sync from \`Sync Global Holo v11 Registry\`. Direct push to \`main\` was blocked by branch protection (\`GH006\`)."
+              fi
+            fi
           else
             echo "index/ and reports/ unchanged — skipping empty commit."
           fi
