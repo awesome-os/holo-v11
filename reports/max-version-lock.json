@@ -2,7 +2,7 @@
   "schema": "awesome-os.max-version-lock.v1",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
-  "generatedAt": "2026-12-20T10:00:02.223Z",
+  "generatedAt": "2026-12-27T11:01:03.027Z",
   "sources": {
     "v11Universe": "catalog/v11-package-universe.json",
     "ladybirdVcpkg": "/home/runner/work/t2linux-baseline/t2linux-baseline/ladybird/vcpkg.json",
@@ -12,9 +12,9 @@
     "totalLadybirdDeps": 49,
     "coveredInV11": 34,
     "overlapPercent": 69.39,
-    "raisedFromV11": 24,
+    "raisedFromV11": 25,
     "raisedFromLadybird": 0,
-    "equalAtMax": 10,
+    "equalAtMax": 9,
     "ladybirdCustomPins": 15
   },
   "libraries": [
@@ -68,8 +68,8 @@
       "name": "dav1d",
       "v11Name": "dav1d",
       "ladybirdVersion": "1.5.4#0",
-      "v11Version": "1.5.5",
-      "maxVersion": "1.5.5",
+      "v11Version": "1.6.0",
+      "maxVersion": "1.6.0",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
@@ -103,8 +103,8 @@
       "name": "fast-float",
       "v11Name": "fast_float",
       "ladybirdVersion": "8.3.3#0",
-      "v11Version": "9.0.1",
-      "maxVersion": "9.0.1",
+      "v11Version": "9.0.2",
+      "maxVersion": "9.0.2",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
@@ -302,8 +302,8 @@
       "name": "mimalloc",
       "v11Name": "mimalloc",
       "ladybirdVersion": "2.2.7#1",
-      "v11Version": "3.7.2",
-      "maxVersion": "3.7.2",
+      "v11Version": "3.7.3",
+      "maxVersion": "3.7.3",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
@@ -325,9 +325,9 @@
       "name": "nghttp2",
       "v11Name": "nghttp2",
       "ladybirdVersion": "1.71.0#0",
-      "v11Version": "1.71.0",
-      "maxVersion": "1.71.0",
-      "winner": "equal",
+      "v11Version": "1.72.0",
+      "maxVersion": "1.72.0",
+      "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
         "ladybird"
@@ -431,8 +431,8 @@
       "name": "simdjson",
       "v11Name": "simdjson",
       "ladybirdVersion": "5.1.1#0",
-      "v11Version": "5.4.1",
-      "maxVersion": "5.4.1",
+      "v11Version": "5.6.0",
+      "maxVersion": "5.6.0",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",
@@ -502,8 +502,8 @@
       "name": "vcpkg-tool-meson",
       "v11Name": "meson",
       "ladybirdVersion": "1.9.0#10",
-      "v11Version": "1.12.1",
-      "maxVersion": "1.12.1",
+      "v11Version": "1.13.1",
+      "maxVersion": "1.13.1",
       "winner": "v11-universe",
       "sharedBy": [
         "t2linux-v11",

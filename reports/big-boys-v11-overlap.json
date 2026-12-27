@@ -536,7 +536,7 @@
         "npm-top-native",
         "pypi-top-wheels"
       ],
-      "v11MaxVersion": "1.71.0"
+      "v11MaxVersion": "1.72.0"
     },
     {
       "lib": "libuv",
@@ -616,7 +616,7 @@
         "php-top-native",
         "ruby-top-native"
       ],
-      "v11MaxVersion": "1.11.1"
+      "v11MaxVersion": "1.12.0"
     },
     {
       "lib": "v8",
@@ -685,7 +685,7 @@
         "ladybird",
         "vcpkg-top100"
       ],
-      "v11MaxVersion": "1.5.5"
+      "v11MaxVersion": "1.6.0"
     },
     {
       "lib": "glslang",
@@ -835,7 +835,7 @@
         "vcpkg-top100",
         "npm-top-native"
       ],
-      "v11MaxVersion": "5.4.1"
+      "v11MaxVersion": "5.6.0"
     },
     {
       "lib": "skia",
@@ -1022,7 +1022,7 @@
         "rust-cargo",
         "vcpkg-top100"
       ],
-      "v11MaxVersion": "3.8.11"
+      "v11MaxVersion": "3.8.12"
     },
     {
       "lib": "libevent",
