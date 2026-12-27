@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-27T12:11:45.566Z",
+  "generatedAt": "2026-12-27T12:26:13.035Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -99,14 +99,14 @@
       "compiledBinaries": 538,
       "shardReceipts": 61
     },
-    "casForwardHash": "1f585041c4c9d466f89774e958c79a7bfbd0c6500097493a50f5c5fa6dfb5c87b5d424c5ea2753d572884f9f46920127fe41989aea09cb46e2f798335f3accff"
+    "casForwardHash": "e4f8c8e9739eede3dbe71d3f080372f79fca2c13cdfa0e832b1987fe45b6157cc572891ff2c568a8969c9639ef0c369bde14cdf35a0d2f031d815ce3163f63e1"
   },
   "dedup": {
     "totalAssets": 978,
     "uniqueSha512Blobs": 946,
     "dedupedBlobs": 32,
     "rawTotalMb": 2781.46,
-    "uniqueTotalMb": 2706.52,
+    "uniqueTotalMb": 2706.53,
     "savedMb": 74.94,
     "dedupRatioPct": 2.69,
     "dupV8Bytes": 0,
@@ -126,7 +126,7 @@
     "p95DurationSec": 379,
     "overallPassRatePct": 89.9,
     "latestFleetPassRatePct": 100,
-    "apiRateRemaining": 4998,
+    "apiRateRemaining": 4826,
     "apiRateLimit": 5000,
     "perRepoTelemetry": [
       {
@@ -229,17 +229,17 @@
         "repo": "holo-v11",
         "latestStatus": "in_progress",
         "latestConclusion": "running",
-        "latestWorkflow": "Update Awesome-OS v11 Ecosystem Reports",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/52106551648",
-        "latestUpdatedAt": "2026-12-27T12:11:35Z",
+        "latestWorkflow": "Sync Global Holo v11 Registry",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/52108099643",
+        "latestUpdatedAt": "2026-12-27T12:24:44Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 9,
         "failingCount": 0,
         "passRatePct": 100,
-        "p50DurationSec": 60,
+        "p50DurationSec": 37,
         "p95DurationSec": 169,
-        "lastDurationSec": 14
+        "lastDurationSec": 8
       },
       {
         "repo": "maintenance-workflows",
