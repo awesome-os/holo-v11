@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.oversight-telemetry.v1",
-  "generatedAt": "2026-12-26T21:16:27.316Z",
+  "generatedAt": "2026-12-27T03:41:10.245Z",
   "abiMagic": "0x33564742",
   "casLayout": "v11",
   "summary": {
@@ -23,7 +23,7 @@
     "totalAssets": 978,
     "uniqueBlobs": 946,
     "totalMb": 2781.5,
-    "warmedAt": "2026-12-26T21:16:18.415Z",
+    "warmedAt": "2026-12-27T03:41:02.615Z",
     "planetaryEndpoint": "https://raw.githubusercontent.com/awesome-os/holo-v11/main/index/cas-v11-global-manifest.json"
   },
   "runners": [
@@ -87,8 +87,8 @@
       "status": "in_progress",
       "conclusion": "running",
       "branch": "main",
-      "updatedAt": "2026-12-26T21:14:50Z",
-      "url": "https://github.com/awesome-os/holo-v11/actions/runs/52009643483"
+      "updatedAt": "2026-12-27T03:38:35Z",
+      "url": "https://github.com/awesome-os/holo-v11/actions/runs/52051746968"
     },
     {
       "repo": "awesome-os/maintenance-workflows",
@@ -123,8 +123,8 @@
       "status": "completed",
       "conclusion": "success",
       "branch": "main",
-      "updatedAt": "2026-12-26T12:26:15Z",
-      "url": "https://github.com/awesome-os/installer/actions/runs/51947456078"
+      "updatedAt": "2026-12-26T21:23:25Z",
+      "url": "https://github.com/awesome-os/installer/actions/runs/52010630401"
     },
     {
       "repo": "awesome-os/deployment",
@@ -985,7 +985,7 @@
   },
   "gravityTelemetry": {
     "schema": "awesome-os.gravity-telemetry.v1",
-    "generatedAt": "2026-12-26T21:16:20.654Z",
+    "generatedAt": "2026-12-27T03:41:03.953Z",
     "abiMagic": "0x33564742",
     "pinning": {
       "trackedUpstreamLibs": 68,
@@ -1109,9 +1109,9 @@
       },
       "p50DurationSec": 31,
       "p95DurationSec": 379,
-      "overallPassRatePct": 84.9,
+      "overallPassRatePct": 87.4,
       "latestFleetPassRatePct": 90.9,
-      "apiRateRemaining": 4829,
+      "apiRateRemaining": 4828,
       "apiRateLimit": 5000,
       "perRepoTelemetry": [
         {
@@ -1215,15 +1215,15 @@
           "latestStatus": "in_progress",
           "latestConclusion": "running",
           "latestWorkflow": "Sync Global Holo v11 Registry",
-          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/52009643483",
-          "latestUpdatedAt": "2026-12-26T21:14:50Z",
+          "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/52051746968",
+          "latestUpdatedAt": "2026-12-27T03:38:35Z",
           "sampleCount": 10,
           "completedCount": 9,
-          "passingCount": 5,
-          "failingCount": 2,
-          "passRatePct": 55.6,
-          "p50DurationSec": 27,
-          "p95DurationSec": 105,
+          "passingCount": 8,
+          "failingCount": 1,
+          "passRatePct": 88.9,
+          "p50DurationSec": 33,
+          "p95DurationSec": 110,
           "lastDurationSec": 8
         },
         {
@@ -1279,8 +1279,8 @@
           "latestStatus": "completed",
           "latestConclusion": "success",
           "latestWorkflow": "Clean-Box Stranger E2E",
-          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/51947456078",
-          "latestUpdatedAt": "2026-12-26T12:26:15Z",
+          "latestUrl": "https://github.com/awesome-os/installer/actions/runs/52010630401",
+          "latestUpdatedAt": "2026-12-26T21:23:25Z",
           "sampleCount": 10,
           "completedCount": 10,
           "passingCount": 10,
@@ -1288,7 +1288,7 @@
           "passRatePct": 100,
           "p50DurationSec": 24,
           "p95DurationSec": 40,
-          "lastDurationSec": 24
+          "lastDurationSec": 26
         },
         {
           "repo": "deployment",
