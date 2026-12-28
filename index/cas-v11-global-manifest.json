@@ -2,11 +2,11 @@
   "schema": "awesome-os-cas-v11-manifest-v1",
   "abiMagic": "0x33564742",
   "version": "v11",
-  "generatedAt": "2026-12-27T21:45:39.212Z",
+  "generatedAt": "2026-12-28T04:02:13.972Z",
   "totalRepos": 75,
-  "totalAssets": 977,
-  "uniqueBlobs": 944,
-  "totalBytes": 2917226113,
+  "totalAssets": 978,
+  "uniqueBlobs": 945,
+  "totalBytes": 2917228227,
   "skippedLarge": 1,
   "entries": [
     {
@@ -9334,6 +9334,18 @@
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libvulkan-macos-arm64.dylib"
     },
     {
+      "id": "awesome-os/upstream-mirrors@v11-max-5os-latest/libvulkan-receipt.json",
+      "repo": "upstream-mirrors",
+      "tag": "v11-max-5os-latest",
+      "filename": "libvulkan-receipt.json",
+      "target": "any",
+      "executable": false,
+      "sha512": "4cb97904f256f72f3e41f2cf69e43e3c98bbef40a92e90525a26a064aeae2cfe827130f06120a19ccc893a196de65042d6ba8d5c207242d47389fed0b3016dfd",
+      "size": 2114,
+      "blobPath": "v11/files/4c/4cb97904f256f72f3e41f2cf69e43e3c98bbef40a92e90525a26a064aeae2cfe827130f06120a19ccc893a196de65042d6ba8d5c207242d47389fed0b3016dfd",
+      "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libvulkan-receipt.json"
+    },
+    {
       "id": "awesome-os/upstream-mirrors@v11-max-5os-latest/libvulkan-win64.dll",
       "repo": "upstream-mirrors",
       "tag": "v11-max-5os-latest",
@@ -11738,8 +11750,8 @@
     "scheme": "ed25519-sha512-v1",
     "keyId": "awesomeos-root-v11",
     "publicKeyHex": "8706ca1108354453755a32bc0d450a697b084cb5fb18a9a1ed1f4a31eb82a081",
-    "payloadSha512": "1a46a105bd3e9db35ee0ed9b5c93b0f34796341c8b195c150ee01b6540dbeee84d7ffa688bb7f1585e90505207e51145a88c199bbacad38aa11d18d312c183e5",
-    "signatureHex": "bd09fd6d28fe0c0dc4c38bcb1b51579dc967735f5031ada08d2f5470ee51dcb3e6e2ce6ae9e30ef90eeac33e647022a1c66641fcbb51fee857f6734335ca3503",
-    "signedAt": "2026-12-27T21:45:39.213Z"
+    "payloadSha512": "783b7c17a10dc9b67e91bc80a8bae4e9ae91145e26728730d807163841c5103b326bc148590dc4d189243145d40452a82333f30ff123f3bad8611472c0b662ad",
+    "signatureHex": "7a70b2c4ca7de3a3ea24158d3ba9b73559b43baa3d84d9290e58624f8e267380a34b6e516c9588c8843083a9ad3b45292a3ae03bf62ebeb08b646ddc67fcd300",
+    "signedAt": "2026-12-28T04:02:13.974Z"
   }
 }

@@ -8551,6 +8551,17 @@
       "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libvulkan-macos-arm64.dylib"
     },
     {
+      "id": "awesome-os/upstream-mirrors@v11-max-5os-latest/libvulkan-receipt.json",
+      "repo": "upstream-mirrors",
+      "tag": "v11-max-5os-latest",
+      "filename": "libvulkan-receipt.json",
+      "target": "any",
+      "sha512": "4cb97904f256f72f3e41f2cf69e43e3c98bbef40a92e90525a26a064aeae2cfe827130f06120a19ccc893a196de65042d6ba8d5c207242d47389fed0b3016dfd",
+      "size": 2114,
+      "blobPath": "v11/files/4c/4cb97904f256f72f3e41f2cf69e43e3c98bbef40a92e90525a26a064aeae2cfe827130f06120a19ccc893a196de65042d6ba8d5c207242d47389fed0b3016dfd",
+      "downloadUrl": "https://github.com/awesome-os/upstream-mirrors/releases/download/v11-max-5os-latest/libvulkan-receipt.json"
+    },
+    {
       "id": "awesome-os/upstream-mirrors@v11-max-5os-latest/libvulkan-win64.dll",
       "repo": "upstream-mirrors",
       "tag": "v11-max-5os-latest",
