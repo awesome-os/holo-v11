@@ -108,7 +108,7 @@
 | `mariadb` | 2/24 | php-top-native, ruby-top-native | `3.4.12` |
 | `md4c` | 2/24 | lo, vcpkg-top100 | `0.6.0` |
 | `nghttp3` | 2/24 | nodejs, vcpkg-top100 | `1.20.0` |
-| `ngtcp2` | 2/24 | nodejs, vcpkg-top100 | `1.27.0` |
+| `ngtcp2` | 2/24 | nodejs, vcpkg-top100 | `1.27.1` |
 | `nspr` | 2/24 | firefox, vcpkg-top100 | `4.41` |
 | `nss` | 2/24 | firefox, vcpkg-top100 | `3.131.1` |
 | `opencv` | 2/24 | vcpkg-top100, pypi-top-wheels | `5.1.0` |

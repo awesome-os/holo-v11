@@ -1225,7 +1225,7 @@
         "nodejs",
         "vcpkg-top100"
       ],
-      "v11MaxVersion": "1.27.0"
+      "v11MaxVersion": "1.27.1"
     },
     {
       "lib": "nspr",
