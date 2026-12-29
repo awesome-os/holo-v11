@@ -757,9 +757,9 @@
       "tag": "v0.0.0-t56151f95.02b571c0.95b40cc2.0",
       "filename": "manifest",
       "target": "any",
-      "sha512": "7710e4262d307cf91e863d8fbcb3d7fb76c2a4465431ee72d9024d6340670da0a75d76c4a506e75b63e6f43b54b4ff359ef3c362aad5d0ac53ecbcee55fd11a2",
+      "sha512": "8fa8ddcebe09c9e8eb49a7b0fb40511a877390c73c3c98b9a4cd5297d153e3998115043fb2818cd5c7cd31cf861639dc06d47bcd0951762e44966d05ee024dc9",
       "size": 739,
-      "blobPath": "v11/files/77/7710e4262d307cf91e863d8fbcb3d7fb76c2a4465431ee72d9024d6340670da0a75d76c4a506e75b63e6f43b54b4ff359ef3c362aad5d0ac53ecbcee55fd11a2-exec",
+      "blobPath": "v11/files/8f/8fa8ddcebe09c9e8eb49a7b0fb40511a877390c73c3c98b9a4cd5297d153e3998115043fb2818cd5c7cd31cf861639dc06d47bcd0951762e44966d05ee024dc9-exec",
       "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t56151f95.02b571c0.95b40cc2.0/manifest"
     },
     {
@@ -768,9 +768,9 @@
       "tag": "v0.0.0-t56151f95.02b571c0.95b40cc2.0",
       "filename": "oci-image-manifest.json",
       "target": "any",
-      "sha512": "fdd42ac89a8c6bc9e8a0c43a0768c6be0b53d98d0d406b062bee7a3cc91f6f970b63f19bfd84e6c0795c9ffb2642b05d9a9d04f2f745f4bf4b7490da15c69827",
+      "sha512": "af526bb6e1883a4cd1faa3920490ac996b3a583bbc77a541448c41e06c3e943ec25c17bcd375c41a1f298f5062af4cf3733629f78518af600f4850adda9abc10",
       "size": 1766,
-      "blobPath": "v11/files/fd/fdd42ac89a8c6bc9e8a0c43a0768c6be0b53d98d0d406b062bee7a3cc91f6f970b63f19bfd84e6c0795c9ffb2642b05d9a9d04f2f745f4bf4b7490da15c69827",
+      "blobPath": "v11/files/af/af526bb6e1883a4cd1faa3920490ac996b3a583bbc77a541448c41e06c3e943ec25c17bcd375c41a1f298f5062af4cf3733629f78518af600f4850adda9abc10",
       "downloadUrl": "https://github.com/awesome-os/cap-chromium-content/releases/download/v0.0.0-t56151f95.02b571c0.95b40cc2.0/oci-image-manifest.json"
     },
     {
@@ -1043,9 +1043,9 @@
       "tag": "v0.0.0-tb88f333d.fc0c2bc9.1155420d.0",
       "filename": "manifest",
       "target": "any",
-      "sha512": "26e72f5027292656cee41a66ccd9ef4f68b4cf1d6175077ed139d84a9fe1cc2c72f3e0f2519cbd40838750f4a85b3bf7cfccb18e5f22c1209c860bd1174b341f",
+      "sha512": "d21b718410a45bd55cdc95c810ba8e49b5813858670d3dd92fd9edb8625e660ae1828dc134bb9f8f8f06aa36891a1d57433a891356217d6e30e6246a9bde065a",
       "size": 791,
-      "blobPath": "v11/files/26/26e72f5027292656cee41a66ccd9ef4f68b4cf1d6175077ed139d84a9fe1cc2c72f3e0f2519cbd40838750f4a85b3bf7cfccb18e5f22c1209c860bd1174b341f-exec",
+      "blobPath": "v11/files/d2/d21b718410a45bd55cdc95c810ba8e49b5813858670d3dd92fd9edb8625e660ae1828dc134bb9f8f8f06aa36891a1d57433a891356217d6e30e6246a9bde065a-exec",
       "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-tb88f333d.fc0c2bc9.1155420d.0/manifest"
     },
     {
@@ -1054,9 +1054,9 @@
       "tag": "v0.0.0-tb88f333d.fc0c2bc9.1155420d.0",
       "filename": "oci-image-manifest.json",
       "target": "any",
-      "sha512": "9bced3fe459731597409f38f701b29bdeeae0549d206a87e73d24ab04534d3a8fa1c21648c80a5b2f2d9bb3aa2229f733cc853e7081505f685cc41d954154f29",
+      "sha512": "2ec819a779ba82f8d034d692b284cf61a105c6e4a207a8704779913c4ef2dc38e6bfc06c787cf473d176061a897861bbcd7af1d5836f7e667312c3ed92061020",
       "size": 1758,
-      "blobPath": "v11/files/9b/9bced3fe459731597409f38f701b29bdeeae0549d206a87e73d24ab04534d3a8fa1c21648c80a5b2f2d9bb3aa2229f733cc853e7081505f685cc41d954154f29",
+      "blobPath": "v11/files/2e/2ec819a779ba82f8d034d692b284cf61a105c6e4a207a8704779913c4ef2dc38e6bfc06c787cf473d176061a897861bbcd7af1d5836f7e667312c3ed92061020",
       "downloadUrl": "https://github.com/awesome-os/cap-skia/releases/download/v0.0.0-tb88f333d.fc0c2bc9.1155420d.0/oci-image-manifest.json"
     },
     {
