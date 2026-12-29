@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-scope-catalog.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-29T01:25:36.155Z",
+  "generatedAt": "2026-12-29T14:20:14.529Z",
   "taxonomy": [
     "appliance",
     "device",
@@ -90,6 +90,7 @@
       "node",
       "nodeman",
       "obs",
+      "Osmium",
       "osmium-browser",
       "pnpm",
       "powershell",
@@ -97,6 +98,7 @@
       "sectium-browser",
       "skia",
       "ttfx-bootloader",
+      "UGDF",
       "upstream-mirrors",
       "uv",
       "wasi-host",
@@ -409,6 +411,9 @@
     "ory-polis": [
       "folder-structure"
     ],
+    "Osmium": [
+      "terminal-app"
+    ],
     "osmium-browser": [
       "terminal-app"
     ],
@@ -475,6 +480,9 @@
       "folder-structure"
     ],
     "ttfx-bootloader": [
+      "terminal-app"
+    ],
+    "UGDF": [
       "terminal-app"
     ],
     "unity-vscode": [
