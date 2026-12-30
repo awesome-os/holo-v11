@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-scope-catalog.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-30T04:21:51.554Z",
+  "generatedAt": "2026-12-30T13:29:42.901Z",
   "taxonomy": [
     "appliance",
     "device",
@@ -69,7 +69,6 @@
       "cap-skia",
       "cap-uv-arena",
       "cargo",
-      "chromium-baseline",
       "code-oss",
       "colibri",
       "coreutils",
@@ -114,6 +113,7 @@
       "blink",
       "bun-neon",
       "cap-sectium-browser",
+      "chromium-baseline",
       "coreutils",
       "desktop",
       "desktop-omarchy",
@@ -155,6 +155,7 @@
       "blink",
       "cap-sectium-browser",
       "cargo",
+      "chromium-baseline",
       "code-oss",
       "coreutils",
       "desktop",
@@ -279,7 +280,8 @@
       "remote"
     ],
     "chromium-baseline": [
-      "terminal-app"
+      "folder-structure",
+      "local"
     ],
     "code-oss": [
       "monitor",
