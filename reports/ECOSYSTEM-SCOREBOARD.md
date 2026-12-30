@@ -1,6 +1,6 @@
 # AwesomeOS `v11` Ecosystem Scoreboard (`v1.0-v11`)
 
-> Auto-updated by [`os/bootstrap/holo-distro-bootstrap.mts`](https://github.com/awesome-os/awesome-os/blob/main/os/bootstrap/holo-distro-bootstrap.mts) · Last sync: `2026-12-29T14:02:08.613Z`
+> Auto-updated by [`os/bootstrap/holo-distro-bootstrap.mts`](https://github.com/awesome-os/awesome-os/blob/main/os/bootstrap/holo-distro-bootstrap.mts) · Last sync: `2026-12-30T13:14:30.903Z`
 
 ## 1. 24-Runtime Big Boys `v11` CAS Coverage
 

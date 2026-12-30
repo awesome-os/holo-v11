@@ -78,7 +78,7 @@
 | `fontconfig` | 4/24 | chromium, firefox, vcpkg-top100, npm-top-native | `2.17.1` |
 | `libdeflate` | 4/24 | bun, lo, rust-cargo, vcpkg-top100 | `1.27` |
 | `libtiff` | 4/24 | ladybird, vcpkg-top100, npm-top-native, pypi-top-wheels | `4.7.2` |
-| `liburing` | 4/24 | colibri, rust-cargo, vcpkg-top100, linux-kernel-boot | `2.15` |
+| `liburing` | 4/24 | colibri, rust-cargo, vcpkg-top100, linux-kernel-boot | `2.16` |
 | `libxslt` | 4/24 | vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `1.1.45` |
 | `libyaml` | 4/24 | vcpkg-top100, pypi-top-wheels, php-top-native, ruby-top-native | `0.2.6` |
 | `llhttp` | 4/24 | nodejs, vcpkg-top100, npm-top-native, ruby-top-native | `9.5.0` |

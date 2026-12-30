@@ -936,7 +936,7 @@
         "vcpkg-top100",
         "linux-kernel-boot"
       ],
-      "v11MaxVersion": "2.15"
+      "v11MaxVersion": "2.16"
     },
     {
       "lib": "libxslt",
