@@ -1263,9 +1263,9 @@
       "tag": "atomic-tu-45445dc8-160.0.8187.0",
       "filename": "SHA512SUMS.txt",
       "target": "any",
-      "sha512": "ce71c6e1df4459c9ac2069ba9ac57492c28ba5efd68ca8a788046f1cd7343c263592c252b0a2785396b17e8c774111bdcd097e0e1b958137c68c5e9d7e4f162e",
-      "size": 172,
-      "blobPath": "v11/files/ce/ce71c6e1df4459c9ac2069ba9ac57492c28ba5efd68ca8a788046f1cd7343c263592c252b0a2785396b17e8c774111bdcd097e0e1b958137c68c5e9d7e4f162e",
+      "sha512": "8dd159a963fffe71a29f23cfcd2cfff820c94c1f0986c87d90ac1d1d9db8ea45620cb1f228ea83dd936c1db8bb85cbef6945b98af109fcff2d67d62d6b357d16",
+      "size": 171,
+      "blobPath": "v11/files/8d/8dd159a963fffe71a29f23cfcd2cfff820c94c1f0986c87d90ac1d1d9db8ea45620cb1f228ea83dd936c1db8bb85cbef6945b98af109fcff2d67d62d6b357d16",
       "downloadUrl": "https://github.com/awesome-os/chromium-baseline/releases/download/atomic-tu-45445dc8-160.0.8187.0/SHA512SUMS.txt"
     },
     {
@@ -1278,6 +1278,17 @@
       "size": 23482317,
       "blobPath": "v11/files/ff/ffeb7ff3078dae8e99e99f71ff1a8ee20d7094179040a61e0311b9d810745d13a5aaa8aa8af4a41df861e16a0c604ca97fd278026568257a6533af0fdb3ac5b5",
       "downloadUrl": "https://github.com/awesome-os/chromium-baseline/releases/download/atomic-tu-45445dc8-160.0.8187.0/tu-base-net-45445dc8-160.0.8187.0.tar.zst"
+    },
+    {
+      "id": "awesome-os/chromium-baseline@atomic-tu-45445dc8-160.0.8187.0/tu-gpu-ipc-45445dc8-160.0.8187.0.tar.zst",
+      "repo": "chromium-baseline",
+      "tag": "atomic-tu-45445dc8-160.0.8187.0",
+      "filename": "tu-gpu-ipc-45445dc8-160.0.8187.0.tar.zst",
+      "target": "any",
+      "sha512": "8cec645430e697f5c6576da9638add6d781450322c231452fcbaad192c255fad6542689db68f3e6b47a8b88fe58f56480e6fe92baa2e256fa30f865752277cd0",
+      "size": 55489441,
+      "blobPath": "v11/files/8c/8cec645430e697f5c6576da9638add6d781450322c231452fcbaad192c255fad6542689db68f3e6b47a8b88fe58f56480e6fe92baa2e256fa30f865752277cd0",
+      "downloadUrl": "https://github.com/awesome-os/chromium-baseline/releases/download/atomic-tu-45445dc8-160.0.8187.0/tu-gpu-ipc-45445dc8-160.0.8187.0.tar.zst"
     },
     {
       "id": "awesome-os/chromium-baseline@atomic-tu-45445dc8-160.0.8187.0/tu-mojo-45445dc8-160.0.8187.0.tar.zst",

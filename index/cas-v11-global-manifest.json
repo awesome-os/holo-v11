@@ -2,11 +2,11 @@
   "schema": "awesome-os-cas-v11-manifest-v1",
   "abiMagic": "0x33564742",
   "version": "v11",
-  "generatedAt": "2026-12-31T13:44:44.228Z",
+  "generatedAt": "2026-12-31T23:00:53.776Z",
   "totalRepos": 79,
-  "totalAssets": 1001,
-  "uniqueBlobs": 965,
-  "totalBytes": 2977661776,
+  "totalAssets": 1002,
+  "uniqueBlobs": 966,
+  "totalBytes": 3033151216,
   "skippedLarge": 1,
   "entries": [
     {
@@ -1384,9 +1384,9 @@
       "filename": "SHA512SUMS.txt",
       "target": "any",
       "executable": false,
-      "sha512": "ce71c6e1df4459c9ac2069ba9ac57492c28ba5efd68ca8a788046f1cd7343c263592c252b0a2785396b17e8c774111bdcd097e0e1b958137c68c5e9d7e4f162e",
-      "size": 172,
-      "blobPath": "v11/files/ce/ce71c6e1df4459c9ac2069ba9ac57492c28ba5efd68ca8a788046f1cd7343c263592c252b0a2785396b17e8c774111bdcd097e0e1b958137c68c5e9d7e4f162e",
+      "sha512": "8dd159a963fffe71a29f23cfcd2cfff820c94c1f0986c87d90ac1d1d9db8ea45620cb1f228ea83dd936c1db8bb85cbef6945b98af109fcff2d67d62d6b357d16",
+      "size": 171,
+      "blobPath": "v11/files/8d/8dd159a963fffe71a29f23cfcd2cfff820c94c1f0986c87d90ac1d1d9db8ea45620cb1f228ea83dd936c1db8bb85cbef6945b98af109fcff2d67d62d6b357d16",
       "downloadUrl": "https://github.com/awesome-os/chromium-baseline/releases/download/atomic-tu-45445dc8-160.0.8187.0/SHA512SUMS.txt"
     },
     {
@@ -1400,6 +1400,18 @@
       "size": 23482317,
       "blobPath": "v11/files/ff/ffeb7ff3078dae8e99e99f71ff1a8ee20d7094179040a61e0311b9d810745d13a5aaa8aa8af4a41df861e16a0c604ca97fd278026568257a6533af0fdb3ac5b5",
       "downloadUrl": "https://github.com/awesome-os/chromium-baseline/releases/download/atomic-tu-45445dc8-160.0.8187.0/tu-base-net-45445dc8-160.0.8187.0.tar.zst"
+    },
+    {
+      "id": "awesome-os/chromium-baseline@atomic-tu-45445dc8-160.0.8187.0/tu-gpu-ipc-45445dc8-160.0.8187.0.tar.zst",
+      "repo": "chromium-baseline",
+      "tag": "atomic-tu-45445dc8-160.0.8187.0",
+      "filename": "tu-gpu-ipc-45445dc8-160.0.8187.0.tar.zst",
+      "target": "any",
+      "executable": false,
+      "sha512": "8cec645430e697f5c6576da9638add6d781450322c231452fcbaad192c255fad6542689db68f3e6b47a8b88fe58f56480e6fe92baa2e256fa30f865752277cd0",
+      "size": 55489441,
+      "blobPath": "v11/files/8c/8cec645430e697f5c6576da9638add6d781450322c231452fcbaad192c255fad6542689db68f3e6b47a8b88fe58f56480e6fe92baa2e256fa30f865752277cd0",
+      "downloadUrl": "https://github.com/awesome-os/chromium-baseline/releases/download/atomic-tu-45445dc8-160.0.8187.0/tu-gpu-ipc-45445dc8-160.0.8187.0.tar.zst"
     },
     {
       "id": "awesome-os/chromium-baseline@atomic-tu-45445dc8-160.0.8187.0/tu-mojo-45445dc8-160.0.8187.0.tar.zst",
@@ -12026,8 +12038,8 @@
     "scheme": "ed25519-sha512-v1",
     "keyId": "awesomeos-root-v11",
     "publicKeyHex": "8706ca1108354453755a32bc0d450a697b084cb5fb18a9a1ed1f4a31eb82a081",
-    "payloadSha512": "abbc885b4c0f4d6bd1abc3d7020cbe5b50cffd9ba3fd1c773eb4e1fd3144b42ee87804973b7a8d165d720d39ae74d3952f66f52c96724c487f93857a1b548aa5",
-    "signatureHex": "b0fb352bade396e4c6adba8521a80469397a7b28266be9570b1f80723f1ba0bdd722def2d9903c8e77c0d55651c251a62ce499d3cd42274d18238cc3b4342201",
-    "signedAt": "2026-12-31T13:44:44.229Z"
+    "payloadSha512": "829b2daa6d05e84a6a4db79d8dad7fb5443cce037a50ac2e57be959b082ae29edf0414efc85b3345045ed4a32a1e83ba78b779fda971c60b96ddb590b04e01a1",
+    "signatureHex": "f67af1e4c4c91e456014345503134227fa8fb312549e7c668580074b4e08b5e0fc8fd50f824ef9800e3822031d262f7c43db1feff0c1f0cf78fc5f3602262002",
+    "signedAt": "2026-12-31T23:00:53.777Z"
   }
 }
