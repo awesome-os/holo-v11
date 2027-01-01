@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.v11-active-overrides.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2027-01-01T04:47:39.200Z",
+  "generatedAt": "2027-01-01T14:17:30.644Z",
   "adoptedRepos": [
     {
       "repo": "b8g-ide",
@@ -167,7 +167,6 @@
   ],
   "pendingTarRepos": [
     "cap-core-libs",
-    "chromium-baseline",
     "colibri",
     "devtools",
     "dockerimages",
@@ -178,5 +177,5 @@
     "win-omarchy"
   ],
   "adoptionCount": 23,
-  "legacyTarRepoCount": 10
+  "legacyTarRepoCount": 9
 }
