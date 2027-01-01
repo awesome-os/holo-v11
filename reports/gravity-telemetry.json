@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.gravity-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-31T23:00:55.108Z",
+  "generatedAt": "2027-01-01T04:47:40.333Z",
   "pinning": {
     "trackedUpstreamLibs": 68,
     "atMaxCount": 68,
@@ -166,16 +166,16 @@
         "latestStatus": "completed",
         "latestConclusion": "success",
         "latestWorkflow": "Holo-CI",
-        "latestUrl": "https://github.com/awesome-os/chromium-baseline/actions/runs/53044350655",
-        "latestUpdatedAt": "2026-12-31T21:54:49Z",
+        "latestUrl": "https://github.com/awesome-os/chromium-baseline/actions/runs/53089828177",
+        "latestUpdatedAt": "2027-01-01T04:41:45Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 8,
         "failingCount": 1,
         "passRatePct": 88.9,
-        "p50DurationSec": 34,
-        "p95DurationSec": 7428,
-        "lastDurationSec": 40
+        "p50DurationSec": 31,
+        "p95DurationSec": 7688,
+        "lastDurationSec": 21
       },
       {
         "repo": "agent-platform",
@@ -230,16 +230,16 @@
         "latestStatus": "in_progress",
         "latestConclusion": "running",
         "latestWorkflow": "Sync Global Holo v11 Registry",
-        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/53052078604",
-        "latestUpdatedAt": "2026-12-31T22:59:05Z",
+        "latestUrl": "https://github.com/awesome-os/holo-v11/actions/runs/53090289639",
+        "latestUpdatedAt": "2027-01-01T04:46:11Z",
         "sampleCount": 10,
         "completedCount": 9,
         "passingCount": 9,
         "failingCount": 0,
         "passRatePct": 100,
-        "p50DurationSec": 31,
+        "p50DurationSec": 58,
         "p95DurationSec": 163,
-        "lastDurationSec": 8
+        "lastDurationSec": 7
       },
       {
         "repo": "maintenance-workflows",
@@ -294,8 +294,8 @@
         "latestStatus": "completed",
         "latestConclusion": "success",
         "latestWorkflow": "Clean-Box Stranger E2E",
-        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/52976680348",
-        "latestUpdatedAt": "2026-12-31T13:53:38Z",
+        "latestUrl": "https://github.com/awesome-os/installer/actions/runs/53053291616",
+        "latestUpdatedAt": "2026-12-31T23:09:30Z",
         "sampleCount": 10,
         "completedCount": 10,
         "passingCount": 10,
@@ -303,7 +303,7 @@
         "passRatePct": 100,
         "p50DurationSec": 27,
         "p95DurationSec": 61,
-        "lastDurationSec": 25
+        "lastDurationSec": 21
       },
       {
         "repo": "deployment",
