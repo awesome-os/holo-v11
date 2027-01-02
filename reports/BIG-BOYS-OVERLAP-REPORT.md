@@ -55,7 +55,7 @@
 | `lz4` | 8/24 | lo, rust-cargo, vcpkg-top100, npm-top-native, pypi-top-wheels, linux-kernel-boot, php-top-native, ruby-top-native | `1.12.0` |
 | `v8` | 8/24 | chromium, electron, nwjs, nodejs, deno, lo, npm-top-native, ruby-top-native | `16.0.88+ (awesome-os/libv8_monolith / Chromium 160 Canary)` |
 | `freetype` | 7/24 | chromium, firefox, dotnet-11, vcpkg-top100, npm-top-native, pypi-top-wheels, php-top-native | `2.15.0` |
-| `simdutf` | 7/24 | electron, nodejs, bun, ladybird, lo, vcpkg-top100, npm-top-native | `9.6.0` |
+| `simdutf` | 7/24 | electron, nodejs, bun, ladybird, lo, vcpkg-top100, npm-top-native | `9.7.0` |
 | `cmake` | 6/24 | llama-cpp, vllm, rust-cargo, vcpkg-top100, pypi-top-wheels, gpu-compute-stack | `4.5.2` |
 | `dav1d` | 6/24 | chromium, firefox, electron, nwjs, ladybird, vcpkg-top100 | `1.6.0` |
 | `glslang` | 6/24 | ladybird, colibri, llama-cpp, hyprland-omarchy, vcpkg-top100, gpu-compute-stack | `16.7.0` |

@@ -659,7 +659,7 @@
         "vcpkg-top100",
         "npm-top-native"
       ],
-      "v11MaxVersion": "9.6.0"
+      "v11MaxVersion": "9.7.0"
     },
     {
       "lib": "cmake",
